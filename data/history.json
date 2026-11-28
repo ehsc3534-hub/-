@@ -492,7 +492,12 @@
 "9bf5eb4645d17bd61632b7bf591998e21375c4dc",
 "2133bab69b38565cbaf3bc4836c308e891cb30e6",
 "3074df36351f5d26539d8884e98dc0d76e5d1ab8",
-"eb047a37a0a04d64f708015918bb2d4a81f42bc6"
+"eb047a37a0a04d64f708015918bb2d4a81f42bc6",
+"96446d229da781c22aee44bee911f195d7c63f3a",
+"40302dcd090b814d21e520315b7d9192b4c2a0d4",
+"0d1bcc87a683480f06434b34da4c8f7dac46674b",
+"2ab0fa831d08efb4f0bae37af6c4a301e7d37a36",
+"331aca5837819f9d7cb404ef62408fc80f11adc9"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -987,7 +992,12 @@
 "What symbol represents the Japanese word for 'rice' in shogi?",
 "What type of building is a fountain?",
 "Which key on a piano produces a dominant 7th chord?",
-"What is Sweden's capital?"
+"What is Sweden's capital?",
+"What is the sum of the first 5 positive integers?",
+"What type of tree is the desert-adapted Welwitschia?",
+"What shape does a ski jump slope take?",
+"What is the chemical formula for sodium oxide?",
+"What material was the Knot Bridge originally made of?"
 ],
 "answers": [
 "picasso",
@@ -1472,7 +1482,12 @@
 "r",
 "architectural landmark",
 "bb",
-"stockholm"
+"stockholm",
+"15",
+"desert tree",
+"vshaped",
+"na2o",
+"wood"
 ],
 "subjects": [
 "cubism",
@@ -1957,18 +1972,23 @@
 "japanese shogi",
 "fountains",
 "vocals",
-"sweden"
+"sweden",
+"lacandon tribe",
+"oasis oasis",
+"ski jump slope",
+"sodium oxide",
+"knot bridge"
 ],
 "subtopics": {
 "World History": 13,
 "Business and Trade": 1,
 "Art and Painting": 13,
-"Mathematics": 53,
+"Mathematics": 54,
 "Languages and Alphabets": 18,
-"Sports and Olympics": 26,
-"Chemistry": 8,
+"Sports and Olympics": 27,
+"Chemistry": 9,
 "Oceans, Rivers and Mountains": 14,
-"Plants and Trees": 17,
+"Plants and Trees": 18,
 "Transport and Vehicles": 18,
 "Currencies and Flags": 13,
 "Everyday Science": 9,
@@ -1977,7 +1997,7 @@
 "World Records": 27,
 "Weather and Climate": 18,
 "Music": 14,
-"Architecture and Landmarks": 18,
+"Architecture and Landmarks": 19,
 "Animals and Wildlife": 18,
 "Human Body": 9,
 "Technology and Computers": 18,
@@ -1996,12 +2016,12 @@
 "History": 54,
 "Finance": 1,
 "Pop Culture": 54,
-"Math": 53,
+"Math": 54,
 "Food & Culture": 54,
-"Sports": 53,
-"Science": 53,
+"Sports": 54,
+"Science": 54,
 "Geography": 54,
-"Nature": 53,
-"Technology": 54
+"Nature": 54,
+"Technology": 55
 }
 }
