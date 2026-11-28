@@ -502,7 +502,12 @@
 "251f58c325a47129274aa7f13d9f87d2a9f1ae02",
 "c23b70292017a5d6fd53ece8d036923a738a131f",
 "804c0959e702e32b7e449f9c8bd670bdd5350534",
-"8c0172255c2c8654f64616b808d39e4e85f2b408"
+"8c0172255c2c8654f64616b808d39e4e85f2b408",
+"22ce018866f789a9fa0a8101f8dfe23aa4bd6c15",
+"60302f1a53bd80760663499f6c2a576194024a50",
+"75fe7300fda4af2f545e07d998cbeb19c83eee34",
+"d1be43439b713a9d5f2b9015e7de2f625fd59a0e",
+"29b5d95fd67cd5e27582292bf726a1c3df674c8d"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1007,7 +1012,12 @@
 "What does alchemist do with mercury?",
 "What type of vegetation grows in the Gobi Desert?",
 "What famous artist painted Monet Water Lilies?",
-"What Tasmanian tiger record was broken in 2010?"
+"What Tasmanian tiger record was broken in 2010?",
+"Who was the scientist that conducted the gold foil experiment?",
+"What negative number is 1 less than -3?",
+"What do ginkgo trees produce in autumn?",
+"What is the main purpose of a cycling helmet?",
+"What crosses rivers to transport people?"
 ],
 "answers": [
 "picasso",
@@ -1502,7 +1512,12 @@
 "turns it into gold",
 "cactus",
 "claude monet",
-"9 meters long"
+"9 meters long",
+"rutherford",
+"4",
+"ginkgo leaves",
+"protect the head",
+"ferry"
 ],
 "subjects": [
 "cubism",
@@ -1997,19 +2012,24 @@
 "alchemist",
 "gobi desert",
 "monet water lilies",
-"tasmanian tiger"
+"tasmanian tiger",
+"rutherford gold foil experiment",
+"negative numbers",
+"ginkgo",
+"cycling helmet",
+"ferry"
 ],
 "subtopics": {
 "World History": 13,
 "Business and Trade": 1,
 "Art and Painting": 14,
-"Mathematics": 54,
+"Mathematics": 55,
 "Languages and Alphabets": 19,
-"Sports and Olympics": 27,
+"Sports and Olympics": 28,
 "Chemistry": 10,
 "Oceans, Rivers and Mountains": 14,
-"Plants and Trees": 18,
-"Transport and Vehicles": 18,
+"Plants and Trees": 19,
+"Transport and Vehicles": 19,
 "Currencies and Flags": 13,
 "Everyday Science": 9,
 "Famous Inventions": 14,
@@ -2021,7 +2041,7 @@
 "Animals and Wildlife": 18,
 "Human Body": 9,
 "Technology and Computers": 18,
-"Famous Scientists": 13,
+"Famous Scientists": 14,
 "World Geography": 14,
 "Literature and Authors": 13,
 "Mythology": 18,
@@ -2033,15 +2053,15 @@
 "Biology": 9
 },
 "cats": {
-"History": 54,
+"History": 55,
 "Finance": 1,
 "Pop Culture": 55,
-"Math": 54,
+"Math": 55,
 "Food & Culture": 55,
-"Sports": 55,
+"Sports": 56,
 "Science": 55,
 "Geography": 55,
-"Nature": 54,
-"Technology": 55
+"Nature": 55,
+"Technology": 56
 }
 }
