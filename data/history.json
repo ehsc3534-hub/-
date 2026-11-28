@@ -497,7 +497,12 @@
 "40302dcd090b814d21e520315b7d9192b4c2a0d4",
 "0d1bcc87a683480f06434b34da4c8f7dac46674b",
 "2ab0fa831d08efb4f0bae37af6c4a301e7d37a36",
-"331aca5837819f9d7cb404ef62408fc80f11adc9"
+"331aca5837819f9d7cb404ef62408fc80f11adc9",
+"d51f52062fecd4ad5647bc1a35f0271b7e70e8d3",
+"251f58c325a47129274aa7f13d9f87d2a9f1ae02",
+"c23b70292017a5d6fd53ece8d036923a738a131f",
+"804c0959e702e32b7e449f9c8bd670bdd5350534",
+"8c0172255c2c8654f64616b808d39e4e85f2b408"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -997,7 +1002,12 @@
 "What type of tree is the desert-adapted Welwitschia?",
 "What shape does a ski jump slope take?",
 "What is the chemical formula for sodium oxide?",
-"What material was the Knot Bridge originally made of?"
+"What material was the Knot Bridge originally made of?",
+"What ancient symbols represent hieroglyphics?",
+"What does alchemist do with mercury?",
+"What type of vegetation grows in the Gobi Desert?",
+"What famous artist painted Monet Water Lilies?",
+"What Tasmanian tiger record was broken in 2010?"
 ],
 "answers": [
 "picasso",
@@ -1487,7 +1497,12 @@
 "desert tree",
 "vshaped",
 "na2o",
-"wood"
+"wood",
+"egyptian",
+"turns it into gold",
+"cactus",
+"claude monet",
+"9 meters long"
 ],
 "subjects": [
 "cubism",
@@ -1977,16 +1992,21 @@
 "oasis oasis",
 "ski jump slope",
 "sodium oxide",
-"knot bridge"
+"knot bridge",
+"hieroglyphics",
+"alchemist",
+"gobi desert",
+"monet water lilies",
+"tasmanian tiger"
 ],
 "subtopics": {
 "World History": 13,
 "Business and Trade": 1,
-"Art and Painting": 13,
+"Art and Painting": 14,
 "Mathematics": 54,
-"Languages and Alphabets": 18,
+"Languages and Alphabets": 19,
 "Sports and Olympics": 27,
-"Chemistry": 9,
+"Chemistry": 10,
 "Oceans, Rivers and Mountains": 14,
 "Plants and Trees": 18,
 "Transport and Vehicles": 18,
@@ -1994,7 +2014,7 @@
 "Everyday Science": 9,
 "Famous Inventions": 14,
 "Food and Drinks": 18,
-"World Records": 27,
+"World Records": 28,
 "Weather and Climate": 18,
 "Music": 14,
 "Architecture and Landmarks": 19,
@@ -2002,7 +2022,7 @@
 "Human Body": 9,
 "Technology and Computers": 18,
 "Famous Scientists": 13,
-"World Geography": 13,
+"World Geography": 14,
 "Literature and Authors": 13,
 "Mythology": 18,
 "Countries and Capitals": 14,
@@ -2015,12 +2035,12 @@
 "cats": {
 "History": 54,
 "Finance": 1,
-"Pop Culture": 54,
+"Pop Culture": 55,
 "Math": 54,
-"Food & Culture": 54,
-"Sports": 54,
-"Science": 54,
-"Geography": 54,
+"Food & Culture": 55,
+"Sports": 55,
+"Science": 55,
+"Geography": 55,
 "Nature": 54,
 "Technology": 55
 }
