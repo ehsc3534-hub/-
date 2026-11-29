@@ -517,7 +517,12 @@
 "71eaf7b597ec9e7615bbfbdce0a3a2cae2d1e7f0",
 "ca348792d13de35f183090a99c5ff165e078da14",
 "0b2c515e916fbc9473e14fb5ae690586e27000ed",
-"ca358f3c15d0e1c13cad5d6d7a34ebcb958b0e2c"
+"ca358f3c15d0e1c13cad5d6d7a34ebcb958b0e2c",
+"bbcb52d043fe610b20b6895c182d83ba36c6b099",
+"3ba628dfab0f93626a600797d6da3d29c00e1ae5",
+"46d77b4f826e65863caed8ff1ecfcc412547a4e7",
+"c5ef14d4f6101ebd18462c6a6ccdfa57dccd122b",
+"d7bf162f6844b0081da02d7b2ee069be124ae995"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1037,7 +1042,12 @@
 "What currency is on the reverse side of the 500 ruble note?",
 "What did the Edict of Milan decree?",
 "Who composed the St. Matthew Passion?",
-"What is the density of a neutron star compared to Earth's density?"
+"What is the density of a neutron star compared to Earth's density?",
+"What are Euclid's famous axioms?",
+"How many steps does the Great Pyramid of Giza have?",
+"What country uses the Finnish krona?",
+"What does the GPIO pin stand for?",
+"What triggered the Bardarbunga eruption in 2014?"
 ],
 "answers": [
 "picasso",
@@ -1547,7 +1557,12 @@
 "france",
 "religious freedom",
 "js bach",
-"higher"
+"higher",
+"postulates",
+"65000",
+"finland",
+"general purpose input output",
+"magma movement"
 ],
 "subjects": [
 "cubism",
@@ -2057,30 +2072,35 @@
 "ruble banknote",
 "edict of milan",
 "baroque composers",
-"neutron star"
+"neutron star",
+"euclids elements",
+"great pyramids",
+"finnish krona",
+"raspberry pi",
+"iceland volcano"
 ],
 "subtopics": {
 "World History": 15,
 "Business and Trade": 1,
 "Art and Painting": 14,
-"Mathematics": 56,
+"Mathematics": 57,
 "Languages and Alphabets": 19,
 "Sports and Olympics": 28,
 "Chemistry": 10,
 "Oceans, Rivers and Mountains": 14,
 "Plants and Trees": 19,
 "Transport and Vehicles": 19,
-"Currencies and Flags": 14,
+"Currencies and Flags": 15,
 "Everyday Science": 9,
 "Famous Inventions": 14,
 "Food and Drinks": 18,
-"World Records": 28,
-"Weather and Climate": 18,
+"World Records": 29,
+"Weather and Climate": 19,
 "Music": 15,
 "Architecture and Landmarks": 19,
 "Animals and Wildlife": 19,
 "Human Body": 10,
-"Technology and Computers": 18,
+"Technology and Computers": 19,
 "Famous Scientists": 14,
 "World Geography": 14,
 "Literature and Authors": 14,
@@ -2096,12 +2116,12 @@
 "History": 57,
 "Finance": 1,
 "Pop Culture": 57,
-"Math": 56,
+"Math": 57,
 "Food & Culture": 56,
-"Sports": 56,
+"Sports": 57,
 "Science": 57,
-"Geography": 56,
-"Nature": 56,
-"Technology": 56
+"Geography": 57,
+"Nature": 57,
+"Technology": 57
 }
 }
