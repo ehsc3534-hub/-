@@ -507,7 +507,12 @@
 "60302f1a53bd80760663499f6c2a576194024a50",
 "75fe7300fda4af2f545e07d998cbeb19c83eee34",
 "d1be43439b713a9d5f2b9015e7de2f625fd59a0e",
-"29b5d95fd67cd5e27582292bf726a1c3df674c8d"
+"29b5d95fd67cd5e27582292bf726a1c3df674c8d",
+"feff83c792d782fcc63653de248d062e64bfd63d",
+"5660fc2a6f05202b29d5659787c4cce046f9a81e",
+"5119ae660485d03510db895fb038fa2456a6f8e4",
+"f2d4a0ce603792eb10d31054da0526e156256af5",
+"8585a147b90e5c1ba756ad775329eb601563b9f3"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1017,7 +1022,12 @@
 "What negative number is 1 less than -3?",
 "What do ginkgo trees produce in autumn?",
 "What is the main purpose of a cycling helmet?",
-"What crosses rivers to transport people?"
+"What crosses rivers to transport people?",
+"Who is the author of 'Alice in Wonderland'?",
+"Who gave birth to Aphrodite?",
+"What part of the body performs tai chi movements?",
+"What does a negative exponent represent?",
+"What did Alfred the Great do to protect England's borders?"
 ],
 "answers": [
 "picasso",
@@ -1517,7 +1527,12 @@
 "4",
 "ginkgo leaves",
 "protect the head",
-"ferry"
+"ferry",
+"lewis carroll",
+"zeus",
+"fingers",
+"a positive fraction",
+"reconstructed the wall"
 ],
 "subjects": [
 "cubism",
@@ -2017,13 +2032,18 @@
 "negative numbers",
 "ginkgo",
 "cycling helmet",
-"ferry"
+"ferry",
+"alice in wonderland",
+"aphrodite birth",
+"tai chi movement",
+"chaos theory",
+"anglosaxon england"
 ],
 "subtopics": {
-"World History": 13,
+"World History": 14,
 "Business and Trade": 1,
 "Art and Painting": 14,
-"Mathematics": 55,
+"Mathematics": 56,
 "Languages and Alphabets": 19,
 "Sports and Olympics": 28,
 "Chemistry": 10,
@@ -2039,12 +2059,12 @@
 "Music": 14,
 "Architecture and Landmarks": 19,
 "Animals and Wildlife": 18,
-"Human Body": 9,
+"Human Body": 10,
 "Technology and Computers": 18,
 "Famous Scientists": 14,
 "World Geography": 14,
-"Literature and Authors": 13,
-"Mythology": 18,
+"Literature and Authors": 14,
+"Mythology": 19,
 "Countries and Capitals": 14,
 "Movies and Cinema (general)": 14,
 "Ancient Civilizations": 14,
@@ -2053,13 +2073,13 @@
 "Biology": 9
 },
 "cats": {
-"History": 55,
+"History": 56,
 "Finance": 1,
-"Pop Culture": 55,
-"Math": 55,
-"Food & Culture": 55,
+"Pop Culture": 56,
+"Math": 56,
+"Food & Culture": 56,
 "Sports": 56,
-"Science": 55,
+"Science": 56,
 "Geography": 55,
 "Nature": 55,
 "Technology": 56
