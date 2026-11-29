@@ -512,7 +512,12 @@
 "5660fc2a6f05202b29d5659787c4cce046f9a81e",
 "5119ae660485d03510db895fb038fa2456a6f8e4",
 "f2d4a0ce603792eb10d31054da0526e156256af5",
-"8585a147b90e5c1ba756ad775329eb601563b9f3"
+"8585a147b90e5c1ba756ad775329eb601563b9f3",
+"4b37d346c8f4bd3c7b88b7be29f8c5013013dc81",
+"71eaf7b597ec9e7615bbfbdce0a3a2cae2d1e7f0",
+"ca348792d13de35f183090a99c5ff165e078da14",
+"0b2c515e916fbc9473e14fb5ae690586e27000ed",
+"ca358f3c15d0e1c13cad5d6d7a34ebcb958b0e2c"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1027,7 +1032,12 @@
 "Who gave birth to Aphrodite?",
 "What part of the body performs tai chi movements?",
 "What does a negative exponent represent?",
-"What did Alfred the Great do to protect England's borders?"
+"What did Alfred the Great do to protect England's borders?",
+"What kind of plant is a liana?",
+"What currency is on the reverse side of the 500 ruble note?",
+"What did the Edict of Milan decree?",
+"Who composed the St. Matthew Passion?",
+"What is the density of a neutron star compared to Earth's density?"
 ],
 "answers": [
 "picasso",
@@ -1532,7 +1542,12 @@
 "zeus",
 "fingers",
 "a positive fraction",
-"reconstructed the wall"
+"reconstructed the wall",
+"jungle vine",
+"france",
+"religious freedom",
+"js bach",
+"higher"
 ],
 "subjects": [
 "cubism",
@@ -2037,10 +2052,15 @@
 "aphrodite birth",
 "tai chi movement",
 "chaos theory",
-"anglosaxon england"
+"anglosaxon england",
+"jungle vines",
+"ruble banknote",
+"edict of milan",
+"baroque composers",
+"neutron star"
 ],
 "subtopics": {
-"World History": 14,
+"World History": 15,
 "Business and Trade": 1,
 "Art and Painting": 14,
 "Mathematics": 56,
@@ -2050,15 +2070,15 @@
 "Oceans, Rivers and Mountains": 14,
 "Plants and Trees": 19,
 "Transport and Vehicles": 19,
-"Currencies and Flags": 13,
+"Currencies and Flags": 14,
 "Everyday Science": 9,
 "Famous Inventions": 14,
 "Food and Drinks": 18,
 "World Records": 28,
 "Weather and Climate": 18,
-"Music": 14,
+"Music": 15,
 "Architecture and Landmarks": 19,
-"Animals and Wildlife": 18,
+"Animals and Wildlife": 19,
 "Human Body": 10,
 "Technology and Computers": 18,
 "Famous Scientists": 14,
@@ -2068,20 +2088,20 @@
 "Countries and Capitals": 14,
 "Movies and Cinema (general)": 14,
 "Ancient Civilizations": 14,
-"Space and Astronomy": 9,
+"Space and Astronomy": 10,
 "Physics": 9,
 "Biology": 9
 },
 "cats": {
-"History": 56,
+"History": 57,
 "Finance": 1,
-"Pop Culture": 56,
+"Pop Culture": 57,
 "Math": 56,
 "Food & Culture": 56,
 "Sports": 56,
-"Science": 56,
-"Geography": 55,
-"Nature": 55,
+"Science": 57,
+"Geography": 56,
+"Nature": 56,
 "Technology": 56
 }
 }
