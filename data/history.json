@@ -547,7 +547,12 @@
 "ff80147adce88db92f20e1e8042295d44e953716",
 "da1ae5d5a7188e6cfa01a322ac15711b4cad8824",
 "8764b462ac289e91b3326364cdb3d4b003c1f913",
-"dc87532ed3e5358c0a0d4887c2f04e224632f788"
+"dc87532ed3e5358c0a0d4887c2f04e224632f788",
+"b57e557829aab56cb6a624cc94e7eb1f959d699b",
+"6fe770cfe8d32328fcdf44944059f159656aaa0d",
+"2f889307d8990d96a5cb0b2fd94bba6d7eb9aaac",
+"8deff3054630c9d370f2060607676bf19ffbde44",
+"7f3560c844ccebc6ae8da9a588183d76e99edd8c"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1097,7 +1102,12 @@
 "What did the ancient Greeks believe caused Cupid's arrows?",
 "What type of coating is commonly used on iPhone screens?",
 "What did Dmitri Mendeleev's table predict?",
-"What country has the Budapest Parliament as its capital?"
+"What country has the Budapest Parliament as its capital?",
+"What do tulips require to bloom in cold climates?",
+"How many hit songs did Britney Spears have?",
+"What does Aquaman's trident do?",
+"What do Chinese dumplings traditionally contain?",
+"What separates the Himalayas from the Indian Ocean?"
 ],
 "answers": [
 "picasso",
@@ -1637,7 +1647,12 @@
 "mistakes",
 "screen protector",
 "element positions",
-"hungary"
+"hungary",
+"cold weather",
+"30",
+"open gates",
+"minced meat",
+"mediterranean sea"
 ],
 "subjects": [
 "cubism",
@@ -2177,7 +2192,12 @@
 "cupid arrow",
 "iphone screen",
 "dmitri mendeleev",
-"budapest parliament"
+"budapest parliament",
+"tulip flower",
+"entertainer britney spears",
+"aquaman",
+"chinese dumpling",
+"himalayas"
 ],
 "subtopics": {
 "World History": 15,
@@ -2187,14 +2207,14 @@
 "Languages and Alphabets": 20,
 "Sports and Olympics": 30,
 "Chemistry": 10,
-"Oceans, Rivers and Mountains": 15,
-"Plants and Trees": 19,
+"Oceans, Rivers and Mountains": 16,
+"Plants and Trees": 20,
 "Transport and Vehicles": 20,
 "Currencies and Flags": 15,
-"Everyday Science": 9,
+"Everyday Science": 10,
 "Famous Inventions": 15,
-"Food and Drinks": 20,
-"World Records": 29,
+"Food and Drinks": 21,
+"World Records": 30,
 "Weather and Climate": 20,
 "Music": 15,
 "Architecture and Landmarks": 20,
@@ -2217,11 +2237,11 @@
 "Finance": 1,
 "Pop Culture": 60,
 "Math": 60,
-"Food & Culture": 60,
-"Sports": 59,
-"Science": 59,
-"Geography": 60,
-"Nature": 59,
+"Food & Culture": 61,
+"Sports": 60,
+"Science": 60,
+"Geography": 61,
+"Nature": 60,
 "Technology": 60
 }
 }
