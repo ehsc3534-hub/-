@@ -532,7 +532,12 @@
 "dc6050e4415824e5ebb33d00a353a444d3b59e90",
 "4cd8d6942d06015e6bb64f03f0436cbd4cf15db3",
 "1b6807049600365cf297f3dceda1597dd4e8590a",
-"ed99298a5d57c089af379b66a39bb5df363a6f21"
+"ed99298a5d57c089af379b66a39bb5df363a6f21",
+"a9691bbfa0b8dd276950b3dd703f260bd9221480",
+"93ac2c4f6bc96b43adfcd152504ea0bd2095862f",
+"16796de55bbaa9f6ad55b4370d7e71170cbf4972",
+"85e004c07cd4c8d4b34320b58746213179ad6888",
+"1784664663c4c0f371bf24bd809e5d7a821bfe62"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1067,7 +1072,12 @@
 "What material was used to create fresco walls?",
 "What material is used for canals in Venice?",
 "What type of bus operates in a fleet named 'Chimney Rock'?",
-"What ancient civilization used the Ouroboros symbol?"
+"What ancient civilization used the Ouroboros symbol?",
+"What does caviar made from?",
+"What does a flying lemur use its patagium for?",
+"What author wrote 'Jane Eyre'?",
+"What species of elephants are Indian elephants?",
+"What is the Great Wall's main purpose?"
 ],
 "answers": [
 "picasso",
@@ -1592,7 +1602,12 @@
 "mortar and plaster",
 "masonary",
 "interstate",
-"ancient greeks"
+"ancient greeks",
+"sturgeon eggs",
+"glide",
+"austen",
+"elephas maximus",
+"defend"
 ],
 "subjects": [
 "cubism",
@@ -2117,7 +2132,12 @@
 "fresco wall",
 "venice canals",
 "autobus",
-"ouroboros symbol"
+"ouroboros symbol",
+"russian caviar",
+"flying lemur",
+"janeayre",
+"indian elephants",
+"great wall"
 ],
 "subtopics": {
 "World History": 15,
@@ -2133,35 +2153,35 @@
 "Currencies and Flags": 15,
 "Everyday Science": 9,
 "Famous Inventions": 14,
-"Food and Drinks": 19,
+"Food and Drinks": 20,
 "World Records": 29,
 "Weather and Climate": 20,
 "Music": 15,
-"Architecture and Landmarks": 19,
+"Architecture and Landmarks": 20,
 "Animals and Wildlife": 19,
 "Human Body": 10,
 "Technology and Computers": 19,
 "Famous Scientists": 14,
-"World Geography": 14,
-"Literature and Authors": 14,
+"World Geography": 15,
+"Literature and Authors": 15,
 "Mythology": 19,
 "Countries and Capitals": 14,
 "Movies and Cinema (general)": 14,
 "Ancient Civilizations": 15,
 "Space and Astronomy": 10,
 "Physics": 10,
-"Biology": 9
+"Biology": 10
 },
 "cats": {
 "History": 58,
 "Finance": 1,
-"Pop Culture": 58,
+"Pop Culture": 59,
 "Math": 58,
-"Food & Culture": 58,
+"Food & Culture": 59,
 "Sports": 58,
-"Science": 58,
-"Geography": 58,
+"Science": 59,
+"Geography": 59,
 "Nature": 58,
-"Technology": 58
+"Technology": 59
 }
 }
