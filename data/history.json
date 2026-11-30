@@ -527,7 +527,12 @@
 "53b17729a0cf71a640a6c226cd35a0bb25cb59bf",
 "d2ba040110bea200cae39ab53b4ef39b732c7767",
 "bcc3d4ac9b2d81bb54805d69c2bb1cc66457eaa9",
-"81bcf798da88ba2d5a7fa620c38cb590ca0e20e4"
+"81bcf798da88ba2d5a7fa620c38cb590ca0e20e4",
+"9e042f97ae879342c07b7937b49a18fda9498774",
+"dc6050e4415824e5ebb33d00a353a444d3b59e90",
+"4cd8d6942d06015e6bb64f03f0436cbd4cf15db3",
+"1b6807049600365cf297f3dceda1597dd4e8590a",
+"ed99298a5d57c089af379b66a39bb5df363a6f21"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1057,7 +1062,12 @@
 "What is the material of a shuttlecock?",
 "What does Þingvellir mean in Old Norse?",
 "What causes the formation of a polar vortex?",
-"What is the principle behind nuclear fusion?"
+"What is the principle behind nuclear fusion?",
+"What is the smallest prime number greater than 10?",
+"What material was used to create fresco walls?",
+"What material is used for canals in Venice?",
+"What type of bus operates in a fleet named 'Chimney Rock'?",
+"What ancient civilization used the Ouroboros symbol?"
 ],
 "answers": [
 "picasso",
@@ -1577,7 +1587,12 @@
 "feather and foam",
 "thing place",
 "cold air currents",
-"nuclear binding energy"
+"nuclear binding energy",
+"11",
+"mortar and plaster",
+"masonary",
+"interstate",
+"ancient greeks"
 ],
 "subjects": [
 "cubism",
@@ -2097,19 +2112,24 @@
 "badminton shuttlecock",
 "norse sagas",
 "polar vortex",
-"nuclear power"
+"nuclear power",
+"eratosthenes sieve",
+"fresco wall",
+"venice canals",
+"autobus",
+"ouroboros symbol"
 ],
 "subtopics": {
 "World History": 15,
 "Business and Trade": 1,
-"Art and Painting": 14,
-"Mathematics": 57,
-"Languages and Alphabets": 19,
+"Art and Painting": 15,
+"Mathematics": 58,
+"Languages and Alphabets": 20,
 "Sports and Olympics": 29,
 "Chemistry": 10,
-"Oceans, Rivers and Mountains": 14,
+"Oceans, Rivers and Mountains": 15,
 "Plants and Trees": 19,
-"Transport and Vehicles": 19,
+"Transport and Vehicles": 20,
 "Currencies and Flags": 15,
 "Everyday Science": 9,
 "Famous Inventions": 14,
@@ -2135,13 +2155,13 @@
 "cats": {
 "History": 58,
 "Finance": 1,
-"Pop Culture": 57,
-"Math": 57,
-"Food & Culture": 57,
+"Pop Culture": 58,
+"Math": 58,
+"Food & Culture": 58,
 "Sports": 58,
 "Science": 58,
-"Geography": 57,
+"Geography": 58,
 "Nature": 58,
-"Technology": 57
+"Technology": 58
 }
 }
