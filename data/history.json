@@ -537,7 +537,12 @@
 "93ac2c4f6bc96b43adfcd152504ea0bd2095862f",
 "16796de55bbaa9f6ad55b4370d7e71170cbf4972",
 "85e004c07cd4c8d4b34320b58746213179ad6888",
-"1784664663c4c0f371bf24bd809e5d7a821bfe62"
+"1784664663c4c0f371bf24bd809e5d7a821bfe62",
+"562cab7d47a5787cc9c820be4b4336af3b7fea77",
+"1c991a9cfc5598791c874ecedd68511b406d50e9",
+"9cf69ee3d7a0c1d3d160f5ef052004a02df69b13",
+"1ab10514a41bdc0645c868ec8c6f8319f749b3b9",
+"34baf7410daa4819ff2b10ef272c95e945426ebd"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1077,7 +1082,12 @@
 "What does a flying lemur use its patagium for?",
 "What author wrote 'Jane Eyre'?",
 "What species of elephants are Indian elephants?",
-"What is the Great Wall's main purpose?"
+"What is the Great Wall's main purpose?",
+"What do humpback whales use to communicate?",
+"What Fermat prime is also a Mersenne prime?",
+"What did Michael Schumacher win the most championships in?",
+"What is carved on ivory chess pieces?",
+"What did Kubrick use the Cube structure for in his films?"
 ],
 "answers": [
 "picasso",
@@ -1607,7 +1617,12 @@
 "glide",
 "austen",
 "elephas maximus",
-"defend"
+"defend",
+"whale song",
+"3",
+"f1",
+"a kings head",
+"shadows and lighting"
 ],
 "subjects": [
 "cubism",
@@ -2137,28 +2152,33 @@
 "flying lemur",
 "janeayre",
 "indian elephants",
-"great wall"
+"great wall",
+"whale song",
+"fermat prime",
+"ferrari f1",
+"ivory chess",
+"kubricks cube"
 ],
 "subtopics": {
 "World History": 15,
 "Business and Trade": 1,
 "Art and Painting": 15,
-"Mathematics": 58,
+"Mathematics": 59,
 "Languages and Alphabets": 20,
-"Sports and Olympics": 29,
+"Sports and Olympics": 30,
 "Chemistry": 10,
 "Oceans, Rivers and Mountains": 15,
 "Plants and Trees": 19,
 "Transport and Vehicles": 20,
 "Currencies and Flags": 15,
 "Everyday Science": 9,
-"Famous Inventions": 14,
+"Famous Inventions": 15,
 "Food and Drinks": 20,
 "World Records": 29,
 "Weather and Climate": 20,
 "Music": 15,
 "Architecture and Landmarks": 20,
-"Animals and Wildlife": 19,
+"Animals and Wildlife": 20,
 "Human Body": 10,
 "Technology and Computers": 19,
 "Famous Scientists": 14,
@@ -2166,22 +2186,22 @@
 "Literature and Authors": 15,
 "Mythology": 19,
 "Countries and Capitals": 14,
-"Movies and Cinema (general)": 14,
+"Movies and Cinema (general)": 15,
 "Ancient Civilizations": 15,
 "Space and Astronomy": 10,
 "Physics": 10,
 "Biology": 10
 },
 "cats": {
-"History": 58,
+"History": 59,
 "Finance": 1,
-"Pop Culture": 59,
-"Math": 58,
+"Pop Culture": 60,
+"Math": 59,
 "Food & Culture": 59,
-"Sports": 58,
+"Sports": 59,
 "Science": 59,
 "Geography": 59,
-"Nature": 58,
+"Nature": 59,
 "Technology": 59
 }
 }
