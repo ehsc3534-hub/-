@@ -557,7 +557,12 @@
 "c8c353d95366575ab1e7dede618dd0e1a487ece1",
 "000ba6141420865750de41718593f8e9c90c925f",
 "3840044ccb1c52a23e5e88ccd2ddcecc689f22ba",
-"3a67a4f4a8dde8ca064ee4fd31ff840087130b2e"
+"3a67a4f4a8dde8ca064ee4fd31ff840087130b2e",
+"0da3ad02a3d5bdcb9fe513feb5039481d665fd39",
+"a24113fb7600e45600141c701f55763d1067978e",
+"d7929a99275eb4fa87ad787d51ae7356023914c6",
+"bdeec6a39c91f192f3a7bfb48307c3681702f214",
+"e3614e91adb9bedf153d3f27a3f33e00ae70bde4"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1117,7 +1122,12 @@
 "What do macaques use to cool off during hot days?",
 "Which AI system was founded by Andrew Ng?",
 "What does the Shenzhou spacecraft launch from?",
-"What fraction of a circle is the base of a Greek amphitheater?"
+"What fraction of a circle is the base of a Greek amphitheater?",
+"What color are the Olympic Rings traditionally?",
+"What note is A in standard guitar tuning?",
+"What causes the Arctic ice cap to melt?",
+"What plant has a deep root system in a lotus pond?",
+"What does the F-15 use to detect airspeed?"
 ],
 "answers": [
 "picasso",
@@ -1667,7 +1677,12 @@
 "spray water",
 "d2",
 "launchpad",
-"14"
+"14",
+"blue",
+"e2",
+"warm temperatures",
+"water lily",
+"tire pressure sensors"
 ],
 "subjects": [
 "cubism",
@@ -2217,7 +2232,12 @@
 "macaque monkey",
 "ai chat",
 "shenzhou spacecraft",
-"greek amphitheater"
+"greek amphitheater",
+"olympic rings",
+"guitar tuning",
+"polar ice cap",
+"lotus pond",
+"f15 fighter"
 ],
 "subtopics": {
 "World History": 15,
@@ -2225,24 +2245,24 @@
 "Art and Painting": 15,
 "Mathematics": 61,
 "Languages and Alphabets": 20,
-"Sports and Olympics": 30,
+"Sports and Olympics": 31,
 "Chemistry": 10,
 "Oceans, Rivers and Mountains": 16,
-"Plants and Trees": 20,
-"Transport and Vehicles": 20,
+"Plants and Trees": 21,
+"Transport and Vehicles": 21,
 "Currencies and Flags": 15,
 "Everyday Science": 11,
 "Famous Inventions": 16,
 "Food and Drinks": 21,
 "World Records": 30,
 "Weather and Climate": 20,
-"Music": 15,
+"Music": 16,
 "Architecture and Landmarks": 20,
 "Animals and Wildlife": 21,
 "Human Body": 10,
 "Technology and Computers": 21,
 "Famous Scientists": 15,
-"World Geography": 15,
+"World Geography": 16,
 "Literature and Authors": 15,
 "Mythology": 20,
 "Countries and Capitals": 15,
@@ -2255,13 +2275,13 @@
 "cats": {
 "History": 61,
 "Finance": 1,
-"Pop Culture": 60,
+"Pop Culture": 61,
 "Math": 61,
 "Food & Culture": 61,
-"Sports": 60,
+"Sports": 61,
 "Science": 61,
-"Geography": 61,
-"Nature": 61,
-"Technology": 61
+"Geography": 62,
+"Nature": 62,
+"Technology": 62
 }
 }
