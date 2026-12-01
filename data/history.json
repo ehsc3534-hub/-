@@ -552,7 +552,12 @@
 "6fe770cfe8d32328fcdf44944059f159656aaa0d",
 "2f889307d8990d96a5cb0b2fd94bba6d7eb9aaac",
 "8deff3054630c9d370f2060607676bf19ffbde44",
-"7f3560c844ccebc6ae8da9a588183d76e99edd8c"
+"7f3560c844ccebc6ae8da9a588183d76e99edd8c",
+"c95ca36e93f80a2ec8fb49454e6fba4b8557f54e",
+"c8c353d95366575ab1e7dede618dd0e1a487ece1",
+"000ba6141420865750de41718593f8e9c90c925f",
+"3840044ccb1c52a23e5e88ccd2ddcecc689f22ba",
+"3a67a4f4a8dde8ca064ee4fd31ff840087130b2e"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1107,7 +1112,12 @@
 "How many hit songs did Britney Spears have?",
 "What does Aquaman's trident do?",
 "What do Chinese dumplings traditionally contain?",
-"What separates the Himalayas from the Indian Ocean?"
+"What separates the Himalayas from the Indian Ocean?",
+"What do helium balloons float due to?",
+"What do macaques use to cool off during hot days?",
+"Which AI system was founded by Andrew Ng?",
+"What does the Shenzhou spacecraft launch from?",
+"What fraction of a circle is the base of a Greek amphitheater?"
 ],
 "answers": [
 "picasso",
@@ -1652,7 +1662,12 @@
 "30",
 "open gates",
 "minced meat",
-"mediterranean sea"
+"mediterranean sea",
+"inertness",
+"spray water",
+"d2",
+"launchpad",
+"14"
 ],
 "subjects": [
 "cubism",
@@ -2197,13 +2212,18 @@
 "entertainer britney spears",
 "aquaman",
 "chinese dumpling",
-"himalayas"
+"himalayas",
+"helium balloons",
+"macaque monkey",
+"ai chat",
+"shenzhou spacecraft",
+"greek amphitheater"
 ],
 "subtopics": {
 "World History": 15,
 "Business and Trade": 1,
 "Art and Painting": 15,
-"Mathematics": 60,
+"Mathematics": 61,
 "Languages and Alphabets": 20,
 "Sports and Olympics": 30,
 "Chemistry": 10,
@@ -2211,16 +2231,16 @@
 "Plants and Trees": 20,
 "Transport and Vehicles": 20,
 "Currencies and Flags": 15,
-"Everyday Science": 10,
-"Famous Inventions": 15,
+"Everyday Science": 11,
+"Famous Inventions": 16,
 "Food and Drinks": 21,
 "World Records": 30,
 "Weather and Climate": 20,
 "Music": 15,
 "Architecture and Landmarks": 20,
-"Animals and Wildlife": 20,
+"Animals and Wildlife": 21,
 "Human Body": 10,
-"Technology and Computers": 20,
+"Technology and Computers": 21,
 "Famous Scientists": 15,
 "World Geography": 15,
 "Literature and Authors": 15,
@@ -2233,15 +2253,15 @@
 "Biology": 10
 },
 "cats": {
-"History": 60,
+"History": 61,
 "Finance": 1,
 "Pop Culture": 60,
-"Math": 60,
+"Math": 61,
 "Food & Culture": 61,
 "Sports": 60,
-"Science": 60,
+"Science": 61,
 "Geography": 61,
-"Nature": 60,
-"Technology": 60
+"Nature": 61,
+"Technology": 61
 }
 }
