@@ -567,7 +567,12 @@
 "96296a0a0e5377c483dbeed62d298fb3c082f32a",
 "71bf390fbc6b3ac6892ea7cc460bc9f743438841",
 "11759a2300047e2bffe466b985603ca0e3cde68d",
-"440443fb5a79660181713e19608451017375c63d"
+"440443fb5a79660181713e19608451017375c63d",
+"f893d502c73bd69414522984fb996f961d27ff50",
+"4b181dc315033e6bc33f18a5239111c6dbbed448",
+"0aee877e9583e3334041960786afcbbd43819633",
+"d9a109de3a483eb290cd22a61533ce24a00ae563",
+"0220182b1e0eb585126cb66cdf1cb19e3f869ef0"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1137,7 +1142,12 @@
 "What ancient city was the ziggurat of Ur built in?",
 "Which quarterback threw the most touchdown passes in a season?",
 "What celestial body does an astronaut orbit during a low-Earth orbit?",
-"What shape are the Mandelbrot set's most recognizable features?"
+"What shape are the Mandelbrot set's most recognizable features?",
+"Which letter of the Sanskrit alphabet represents the god Vishnu?",
+"What is the total number of windows in Buckingham Palace?",
+"What country uses 'fries' as a dish name?",
+"What property of quicksort is crucial for its efficient performance?",
+"Which team won the first Polar Plunge challenge?"
 ],
 "answers": [
 "picasso",
@@ -1697,7 +1707,12 @@
 "ur",
 "elias",
 "moon",
-"circle"
+"circle",
+"v",
+"10000",
+"netherlands",
+"divide and conquer",
+"team usa"
 ],
 "subjects": [
 "cubism",
@@ -2257,15 +2272,20 @@
 "sumerian ziggurat",
 "football quarterback",
 "astronaut training",
-"mandelbrot set"
+"mandelbrot set",
+"sanskrit alphabet",
+"buckingham palace",
+"netherland fries",
+"quicksort logic",
+"polar plunge"
 ],
 "subtopics": {
 "World History": 15,
 "Business and Trade": 1,
 "Art and Painting": 15,
-"Mathematics": 62,
-"Languages and Alphabets": 20,
-"Sports and Olympics": 31,
+"Mathematics": 63,
+"Languages and Alphabets": 21,
+"Sports and Olympics": 32,
 "Chemistry": 10,
 "Oceans, Rivers and Mountains": 16,
 "Plants and Trees": 21,
@@ -2277,7 +2297,7 @@
 "World Records": 31,
 "Weather and Climate": 20,
 "Music": 16,
-"Architecture and Landmarks": 20,
+"Architecture and Landmarks": 21,
 "Animals and Wildlife": 21,
 "Human Body": 10,
 "Technology and Computers": 21,
@@ -2285,7 +2305,7 @@
 "World Geography": 16,
 "Literature and Authors": 16,
 "Mythology": 20,
-"Countries and Capitals": 15,
+"Countries and Capitals": 16,
 "Movies and Cinema (general)": 15,
 "Ancient Civilizations": 16,
 "Space and Astronomy": 11,
@@ -2296,12 +2316,12 @@
 "History": 62,
 "Finance": 1,
 "Pop Culture": 62,
-"Math": 62,
-"Food & Culture": 61,
-"Sports": 62,
+"Math": 63,
+"Food & Culture": 62,
+"Sports": 63,
 "Science": 62,
-"Geography": 62,
+"Geography": 63,
 "Nature": 62,
-"Technology": 62
+"Technology": 63
 }
 }
