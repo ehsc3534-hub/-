@@ -562,7 +562,12 @@
 "a24113fb7600e45600141c701f55763d1067978e",
 "d7929a99275eb4fa87ad787d51ae7356023914c6",
 "bdeec6a39c91f192f3a7bfb48307c3681702f214",
-"e3614e91adb9bedf153d3f27a3f33e00ae70bde4"
+"e3614e91adb9bedf153d3f27a3f33e00ae70bde4",
+"8cf41b94df62d870a555f604d9da599f2ec6e2a6",
+"96296a0a0e5377c483dbeed62d298fb3c082f32a",
+"71bf390fbc6b3ac6892ea7cc460bc9f743438841",
+"11759a2300047e2bffe466b985603ca0e3cde68d",
+"440443fb5a79660181713e19608451017375c63d"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1127,7 +1132,12 @@
 "What note is A in standard guitar tuning?",
 "What causes the Arctic ice cap to melt?",
 "What plant has a deep root system in a lotus pond?",
-"What does the F-15 use to detect airspeed?"
+"What does the F-15 use to detect airspeed?",
+"Who wrote 'Gargantua and Pantagruel'??",
+"What ancient city was the ziggurat of Ur built in?",
+"Which quarterback threw the most touchdown passes in a season?",
+"What celestial body does an astronaut orbit during a low-Earth orbit?",
+"What shape are the Mandelbrot set's most recognizable features?"
 ],
 "answers": [
 "picasso",
@@ -1682,7 +1692,12 @@
 "e2",
 "warm temperatures",
 "water lily",
-"tire pressure sensors"
+"tire pressure sensors",
+"rabelais",
+"ur",
+"elias",
+"moon",
+"circle"
 ],
 "subjects": [
 "cubism",
@@ -2237,13 +2252,18 @@
 "guitar tuning",
 "polar ice cap",
 "lotus pond",
-"f15 fighter"
+"f15 fighter",
+"rabelais banquet",
+"sumerian ziggurat",
+"football quarterback",
+"astronaut training",
+"mandelbrot set"
 ],
 "subtopics": {
 "World History": 15,
 "Business and Trade": 1,
 "Art and Painting": 15,
-"Mathematics": 61,
+"Mathematics": 62,
 "Languages and Alphabets": 20,
 "Sports and Olympics": 31,
 "Chemistry": 10,
@@ -2254,7 +2274,7 @@
 "Everyday Science": 11,
 "Famous Inventions": 16,
 "Food and Drinks": 21,
-"World Records": 30,
+"World Records": 31,
 "Weather and Climate": 20,
 "Music": 16,
 "Architecture and Landmarks": 20,
@@ -2263,23 +2283,23 @@
 "Technology and Computers": 21,
 "Famous Scientists": 15,
 "World Geography": 16,
-"Literature and Authors": 15,
+"Literature and Authors": 16,
 "Mythology": 20,
 "Countries and Capitals": 15,
 "Movies and Cinema (general)": 15,
-"Ancient Civilizations": 15,
-"Space and Astronomy": 10,
+"Ancient Civilizations": 16,
+"Space and Astronomy": 11,
 "Physics": 10,
 "Biology": 10
 },
 "cats": {
-"History": 61,
+"History": 62,
 "Finance": 1,
-"Pop Culture": 61,
-"Math": 61,
+"Pop Culture": 62,
+"Math": 62,
 "Food & Culture": 61,
-"Sports": 61,
-"Science": 61,
+"Sports": 62,
+"Science": 62,
 "Geography": 62,
 "Nature": 62,
 "Technology": 62
