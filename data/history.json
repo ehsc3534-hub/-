@@ -597,7 +597,12 @@
 "f1c2141a84f8507bdbc1b8201da96e79889e05b1",
 "18e4ab31b857062c694e4a09cb117aaf37c5a272",
 "86c941de48ce9dac1c678ea3893ef4b136069fe0",
-"1cce2b3b8af8f97d7dffe1e81ab0f8bc9cf0d59c"
+"1cce2b3b8af8f97d7dffe1e81ab0f8bc9cf0d59c",
+"c98a898499822930622c484b8296bd410eeb28dc",
+"2175324a4c00b3de29d196390ec11c4d102788e1",
+"f409bc90a90104eeb566c8009088da642ce4e40e",
+"d646e729a9d6bda2693f1354711101661d89e992",
+"19c230766696841a6f4b9a2a466eb0e967c4034a"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1197,7 +1202,12 @@
 "Who painted 'The Allegory of Good and Evil'?",
 "What rain dance record is the longest?",
 "What causes the airlock in a diving bell?",
-"What causes the release of toxins in coral during bleaching?"
+"What causes the release of toxins in coral during bleaching?",
+"What does a beam in a gymnastics floor routine consist of?",
+"What part of the olive tree produces olive oil?",
+"Which note in a C-major scale is the highest?",
+"What does 'A' represent in the Vietnamese alphabet?",
+"Which Hilbert problem deals with the consistency of arithmetic?"
 ],
 "answers": [
 "picasso",
@@ -1787,7 +1797,12 @@
 "velazquez",
 "12hour record",
 "pressure difference",
-"algal symbionts loss"
+"algal symbionts loss",
+"bars",
+"olive fruit",
+"g",
+"a",
+"hilbert 2nd"
 ],
 "subjects": [
 "cubism",
@@ -2377,18 +2392,23 @@
 "flemish school",
 "rain dance",
 "submarine diving bell",
-"coral bleaching"
+"coral bleaching",
+"gymnastics floor",
+"olive tree",
+"pop melody",
+"vietnamese alphabet",
+"hilberts problems"
 ],
 "subtopics": {
 "World History": 16,
 "Business and Trade": 1,
 "Art and Painting": 17,
-"Mathematics": 65,
-"Languages and Alphabets": 21,
-"Sports and Olympics": 32,
+"Mathematics": 66,
+"Languages and Alphabets": 22,
+"Sports and Olympics": 33,
 "Chemistry": 10,
 "Oceans, Rivers and Mountains": 17,
-"Plants and Trees": 21,
+"Plants and Trees": 22,
 "Transport and Vehicles": 22,
 "Currencies and Flags": 16,
 "Everyday Science": 11,
@@ -2396,7 +2416,7 @@
 "Food and Drinks": 22,
 "World Records": 33,
 "Weather and Climate": 22,
-"Music": 16,
+"Music": 17,
 "Architecture and Landmarks": 22,
 "Animals and Wildlife": 22,
 "Human Body": 11,
@@ -2415,13 +2435,13 @@
 "cats": {
 "History": 65,
 "Finance": 1,
-"Pop Culture": 65,
-"Math": 65,
-"Food & Culture": 65,
-"Sports": 65,
+"Pop Culture": 66,
+"Math": 66,
+"Food & Culture": 66,
+"Sports": 66,
 "Science": 65,
 "Geography": 66,
-"Nature": 65,
+"Nature": 66,
 "Technology": 66
 }
 }
