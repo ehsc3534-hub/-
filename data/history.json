@@ -592,7 +592,12 @@
 "2c98ed957f36202a8d0e2c3235991604093c2d22",
 "f908cad201271241a09b7d38bf4293b2af9b129c",
 "d790c10cb2b1fd993512f93a9458606ab6516400",
-"fa38f4ea6087f0da29b060c91cb18a98f3052eae"
+"fa38f4ea6087f0da29b060c91cb18a98f3052eae",
+"aeacf086d884066e3d5ba986d99cb337a5a83fad",
+"f1c2141a84f8507bdbc1b8201da96e79889e05b1",
+"18e4ab31b857062c694e4a09cb117aaf37c5a272",
+"86c941de48ce9dac1c678ea3893ef4b136069fe0",
+"1cce2b3b8af8f97d7dffe1e81ab0f8bc9cf0d59c"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1187,7 +1192,12 @@
 "What do kangaroos do in Australian zoos?",
 "What mathematical formula calculates π?",
 "What feature on a weather map represents high pressure areas?",
-"What type of construction did the builders of the Torre de Pisa face?"
+"What type of construction did the builders of the Torre de Pisa face?",
+"What type of ecosystem does a coral reef belong to?",
+"Who painted 'The Allegory of Good and Evil'?",
+"What rain dance record is the longest?",
+"What causes the airlock in a diving bell?",
+"What causes the release of toxins in coral during bleaching?"
 ],
 "answers": [
 "picasso",
@@ -1772,7 +1782,12 @@
 "sleep",
 "leibniz formula",
 "h",
-"geometric irregularity"
+"geometric irregularity",
+"marine",
+"velazquez",
+"12hour record",
+"pressure difference",
+"algal symbionts loss"
 ],
 "subjects": [
 "cubism",
@@ -2357,24 +2372,29 @@
 "australian koala",
 "leibniz formula",
 "weather map",
-"torres de pisa"
+"torres de pisa",
+"coral reef",
+"flemish school",
+"rain dance",
+"submarine diving bell",
+"coral bleaching"
 ],
 "subtopics": {
 "World History": 16,
 "Business and Trade": 1,
-"Art and Painting": 16,
+"Art and Painting": 17,
 "Mathematics": 65,
 "Languages and Alphabets": 21,
 "Sports and Olympics": 32,
 "Chemistry": 10,
-"Oceans, Rivers and Mountains": 16,
+"Oceans, Rivers and Mountains": 17,
 "Plants and Trees": 21,
-"Transport and Vehicles": 21,
+"Transport and Vehicles": 22,
 "Currencies and Flags": 16,
 "Everyday Science": 11,
 "Famous Inventions": 17,
 "Food and Drinks": 22,
-"World Records": 32,
+"World Records": 33,
 "Weather and Climate": 22,
 "Music": 16,
 "Architecture and Landmarks": 22,
@@ -2390,18 +2410,18 @@
 "Ancient Civilizations": 16,
 "Space and Astronomy": 11,
 "Physics": 11,
-"Biology": 10
+"Biology": 11
 },
 "cats": {
 "History": 65,
 "Finance": 1,
-"Pop Culture": 64,
+"Pop Culture": 65,
 "Math": 65,
 "Food & Culture": 65,
-"Sports": 64,
-"Science": 64,
-"Geography": 65,
+"Sports": 65,
+"Science": 65,
+"Geography": 66,
 "Nature": 65,
-"Technology": 65
+"Technology": 66
 }
 }
