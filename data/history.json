@@ -572,7 +572,12 @@
 "4b181dc315033e6bc33f18a5239111c6dbbed448",
 "0aee877e9583e3334041960786afcbbd43819633",
 "d9a109de3a483eb290cd22a61533ce24a00ae563",
-"0220182b1e0eb585126cb66cdf1cb19e3f869ef0"
+"0220182b1e0eb585126cb66cdf1cb19e3f869ef0",
+"f4071c0ed3e722a834ff0b21cc8a21eabc463944",
+"1501de513679decd0569332f3c11f34f91ef9829",
+"ac130c9fcd028df79ee159031cc1736b5da82d65",
+"d8fc9aec681acc369a51555e0390fa2bcd107654",
+"b2d3f4607af6794cc68c142f29d9c4fb72044562"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1147,7 +1152,12 @@
 "What is the total number of windows in Buckingham Palace?",
 "What country uses 'fries' as a dish name?",
 "What property of quicksort is crucial for its efficient performance?",
-"Which team won the first Polar Plunge challenge?"
+"Which team won the first Polar Plunge challenge?",
+"Which ancient civilization used the Phoenician alphabet?",
+"Who directed the 'Wachowsky Brain' film?",
+"What does a Galilean projectile trajectory look like?",
+"What causes the temperature drop in Sunny Valley during autumn?",
+"What animal was the source of Hercules' hydra's nine heads?"
 ],
 "answers": [
 "picasso",
@@ -1712,7 +1722,12 @@
 "10000",
 "netherlands",
 "divide and conquer",
-"team usa"
+"team usa",
+"ancient egyptians",
+"lana wachowski",
+"parabolic",
+"fall",
+"lizard"
 ],
 "subjects": [
 "cubism",
@@ -2277,10 +2292,15 @@
 "buckingham palace",
 "netherland fries",
 "quicksort logic",
-"polar plunge"
+"polar plunge",
+"phoenician alphabet",
+"wachowsky brain",
+"galilei projectile",
+"sunny valley",
+"hercules quest"
 ],
 "subtopics": {
-"World History": 15,
+"World History": 16,
 "Business and Trade": 1,
 "Art and Painting": 15,
 "Mathematics": 63,
@@ -2295,7 +2315,7 @@
 "Famous Inventions": 16,
 "Food and Drinks": 21,
 "World Records": 31,
-"Weather and Climate": 20,
+"Weather and Climate": 21,
 "Music": 16,
 "Architecture and Landmarks": 21,
 "Animals and Wildlife": 21,
@@ -2304,24 +2324,24 @@
 "Famous Scientists": 15,
 "World Geography": 16,
 "Literature and Authors": 16,
-"Mythology": 20,
+"Mythology": 21,
 "Countries and Capitals": 16,
-"Movies and Cinema (general)": 15,
+"Movies and Cinema (general)": 16,
 "Ancient Civilizations": 16,
 "Space and Astronomy": 11,
-"Physics": 10,
+"Physics": 11,
 "Biology": 10
 },
 "cats": {
-"History": 62,
+"History": 63,
 "Finance": 1,
-"Pop Culture": 62,
+"Pop Culture": 63,
 "Math": 63,
-"Food & Culture": 62,
+"Food & Culture": 63,
 "Sports": 63,
-"Science": 62,
+"Science": 63,
 "Geography": 63,
-"Nature": 62,
+"Nature": 63,
 "Technology": 63
 }
 }
