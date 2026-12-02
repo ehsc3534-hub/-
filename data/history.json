@@ -587,7 +587,12 @@
 "0173971f9fb010657e3e8910ff334f23c903ff92",
 "c7c0cb03a9c08e84387e96518e43e13aa425d6ef",
 "e4cfa87d0b7211e3c1ccb3bfb3a896b6da7a5136",
-"1e6dbad0499afaa878fc30f6f26a6d7ca85256df"
+"1e6dbad0499afaa878fc30f6f26a6d7ca85256df",
+"788c14ebc4765ac14d2f6ef410242de371de4e48",
+"2c98ed957f36202a8d0e2c3235991604093c2d22",
+"f908cad201271241a09b7d38bf4293b2af9b129c",
+"d790c10cb2b1fd993512f93a9458606ab6516400",
+"fa38f4ea6087f0da29b060c91cb18a98f3052eae"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1177,7 +1182,12 @@
 "What symbol represents the British Pound?",
 "What type of water does a tea kettle boil?",
 "What artist created the iconic painting 'Guernica'??",
-"Who invented gunpowder?"
+"Who invented gunpowder?",
+"What was Frigga's loom made of?",
+"What do kangaroos do in Australian zoos?",
+"What mathematical formula calculates π?",
+"What feature on a weather map represents high pressure areas?",
+"What type of construction did the builders of the Torre de Pisa face?"
 ],
 "answers": [
 "picasso",
@@ -1757,7 +1767,12 @@
 "gbp",
 "boiling water",
 "pablo picasso",
-"chinese"
+"chinese",
+"wool",
+"sleep",
+"leibniz formula",
+"h",
+"geometric irregularity"
 ],
 "subjects": [
 "cubism",
@@ -2337,13 +2352,18 @@
 "british pound sign",
 "tea kettle",
 "artistic impressions",
-"gunpowder"
+"gunpowder",
+"friggas loom",
+"australian koala",
+"leibniz formula",
+"weather map",
+"torres de pisa"
 ],
 "subtopics": {
 "World History": 16,
 "Business and Trade": 1,
 "Art and Painting": 16,
-"Mathematics": 64,
+"Mathematics": 65,
 "Languages and Alphabets": 21,
 "Sports and Olympics": 32,
 "Chemistry": 10,
@@ -2355,17 +2375,17 @@
 "Famous Inventions": 17,
 "Food and Drinks": 22,
 "World Records": 32,
-"Weather and Climate": 21,
+"Weather and Climate": 22,
 "Music": 16,
-"Architecture and Landmarks": 21,
+"Architecture and Landmarks": 22,
 "Animals and Wildlife": 22,
 "Human Body": 11,
 "Technology and Computers": 22,
 "Famous Scientists": 16,
 "World Geography": 16,
 "Literature and Authors": 16,
-"Mythology": 21,
-"Countries and Capitals": 16,
+"Mythology": 22,
+"Countries and Capitals": 17,
 "Movies and Cinema (general)": 16,
 "Ancient Civilizations": 16,
 "Space and Astronomy": 11,
@@ -2376,12 +2396,12 @@
 "History": 65,
 "Finance": 1,
 "Pop Culture": 64,
-"Math": 64,
-"Food & Culture": 64,
+"Math": 65,
+"Food & Culture": 65,
 "Sports": 64,
 "Science": 64,
-"Geography": 64,
-"Nature": 64,
-"Technology": 64
+"Geography": 65,
+"Nature": 65,
+"Technology": 65
 }
 }
