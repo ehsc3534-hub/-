@@ -577,7 +577,12 @@
 "1501de513679decd0569332f3c11f34f91ef9829",
 "ac130c9fcd028df79ee159031cc1736b5da82d65",
 "d8fc9aec681acc369a51555e0390fa2bcd107654",
-"b2d3f4607af6794cc68c142f29d9c4fb72044562"
+"b2d3f4607af6794cc68c142f29d9c4fb72044562",
+"28b79b3398662a3dd4acc75c68e8e86ef1e7904a",
+"7dfc515066333c057cf828d4e71464f1854e1345",
+"50efb2f0f6c19b512429e3c95bfad52c8dad6511",
+"dc4fab972f71975053e9ecc9b4d37cefd8c85dec",
+"33673a6ca1c8330a980844f18cb36dfcdfb26ec5"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1157,7 +1162,12 @@
 "Who directed the 'Wachowsky Brain' film?",
 "What does a Galilean projectile trajectory look like?",
 "What causes the temperature drop in Sunny Valley during autumn?",
-"What animal was the source of Hercules' hydra's nine heads?"
+"What animal was the source of Hercules' hydra's nine heads?",
+"What Unix command lists all files in a directory?",
+"What caused the Chernobyl disaster?",
+"What part of the body is the chess set traditionally said to represent?",
+"What does a sloth use its prehensile tail to?",
+"What theory did Einstein publish in 1905?"
 ],
 "answers": [
 "picasso",
@@ -1727,7 +1737,12 @@
 "lana wachowski",
 "parabolic",
 "fall",
-"lizard"
+"lizard",
+"ls",
+"a nuclear reaction failure",
+"brain",
+"hang from branches",
+"special relativity"
 ],
 "subjects": [
 "cubism",
@@ -2297,7 +2312,12 @@
 "wachowsky brain",
 "galilei projectile",
 "sunny valley",
-"hercules quest"
+"hercules quest",
+"unix system",
+"chernobyl disaster",
+"chess set",
+"sloth",
+"albert einstein further details"
 ],
 "subtopics": {
 "World History": 16,
@@ -2314,14 +2334,14 @@
 "Everyday Science": 11,
 "Famous Inventions": 16,
 "Food and Drinks": 21,
-"World Records": 31,
+"World Records": 32,
 "Weather and Climate": 21,
 "Music": 16,
 "Architecture and Landmarks": 21,
-"Animals and Wildlife": 21,
-"Human Body": 10,
-"Technology and Computers": 21,
-"Famous Scientists": 15,
+"Animals and Wildlife": 22,
+"Human Body": 11,
+"Technology and Computers": 22,
+"Famous Scientists": 16,
 "World Geography": 16,
 "Literature and Authors": 16,
 "Mythology": 21,
@@ -2333,15 +2353,15 @@
 "Biology": 10
 },
 "cats": {
-"History": 63,
+"History": 64,
 "Finance": 1,
 "Pop Culture": 63,
 "Math": 63,
 "Food & Culture": 63,
-"Sports": 63,
-"Science": 63,
+"Sports": 64,
+"Science": 64,
 "Geography": 63,
-"Nature": 63,
-"Technology": 63
+"Nature": 64,
+"Technology": 64
 }
 }
