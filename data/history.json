@@ -582,7 +582,12 @@
 "7dfc515066333c057cf828d4e71464f1854e1345",
 "50efb2f0f6c19b512429e3c95bfad52c8dad6511",
 "dc4fab972f71975053e9ecc9b4d37cefd8c85dec",
-"33673a6ca1c8330a980844f18cb36dfcdfb26ec5"
+"33673a6ca1c8330a980844f18cb36dfcdfb26ec5",
+"d973d27ed8e655d2b0bb7eae664641cc24ca76b7",
+"0173971f9fb010657e3e8910ff334f23c903ff92",
+"c7c0cb03a9c08e84387e96518e43e13aa425d6ef",
+"e4cfa87d0b7211e3c1ccb3bfb3a896b6da7a5136",
+"1e6dbad0499afaa878fc30f6f26a6d7ca85256df"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1167,7 +1172,12 @@
 "What caused the Chernobyl disaster?",
 "What part of the body is the chess set traditionally said to represent?",
 "What does a sloth use its prehensile tail to?",
-"What theory did Einstein publish in 1905?"
+"What theory did Einstein publish in 1905?",
+"What Pythagorean triple includes 5?",
+"What symbol represents the British Pound?",
+"What type of water does a tea kettle boil?",
+"What artist created the iconic painting 'Guernica'??",
+"Who invented gunpowder?"
 ],
 "answers": [
 "picasso",
@@ -1742,7 +1752,12 @@
 "a nuclear reaction failure",
 "brain",
 "hang from branches",
-"special relativity"
+"special relativity",
+"12 13",
+"gbp",
+"boiling water",
+"pablo picasso",
+"chinese"
 ],
 "subjects": [
 "cubism",
@@ -2317,23 +2332,28 @@
 "chernobyl disaster",
 "chess set",
 "sloth",
-"albert einstein further details"
+"albert einstein further details",
+"pythagorean triples",
+"british pound sign",
+"tea kettle",
+"artistic impressions",
+"gunpowder"
 ],
 "subtopics": {
 "World History": 16,
 "Business and Trade": 1,
-"Art and Painting": 15,
-"Mathematics": 63,
+"Art and Painting": 16,
+"Mathematics": 64,
 "Languages and Alphabets": 21,
 "Sports and Olympics": 32,
 "Chemistry": 10,
 "Oceans, Rivers and Mountains": 16,
 "Plants and Trees": 21,
 "Transport and Vehicles": 21,
-"Currencies and Flags": 15,
+"Currencies and Flags": 16,
 "Everyday Science": 11,
-"Famous Inventions": 16,
-"Food and Drinks": 21,
+"Famous Inventions": 17,
+"Food and Drinks": 22,
 "World Records": 32,
 "Weather and Climate": 21,
 "Music": 16,
@@ -2353,14 +2373,14 @@
 "Biology": 10
 },
 "cats": {
-"History": 64,
+"History": 65,
 "Finance": 1,
-"Pop Culture": 63,
-"Math": 63,
-"Food & Culture": 63,
+"Pop Culture": 64,
+"Math": 64,
+"Food & Culture": 64,
 "Sports": 64,
 "Science": 64,
-"Geography": 63,
+"Geography": 64,
 "Nature": 64,
 "Technology": 64
 }
