@@ -622,7 +622,12 @@
 "0c545e52a3301c7003f4b9a70130a7114abb8a48",
 "caca48b2f69e0856c38629a4b8d53c5224634a71",
 "6f58c60c79f36c6d9021b8dee57dc18bd08f8a7f",
-"842e4cd7f5c7c499b1696ce9b005b2e33fe3627b"
+"842e4cd7f5c7c499b1696ce9b005b2e33fe3627b",
+"656eb57fab45e0c86e9c148348ac6810252d8b49",
+"fbacc39b407962213f6308651c134024841755e2",
+"bbe4d33a170a3905046cfba92c86b118fa1399f5",
+"d276f4dfe1b303b606445e03159ead403eff5e08",
+"574e7f34efe19e43e51908c48eb759e884de99ed"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1247,7 +1252,12 @@
 "What records are stored in blockchain transactions?",
 "Which author wrote 'The Haunting of Hill House'?",
 "What engine does the 488 GTB use?",
-"What happened during the 2018 heatwave in Mexico?"
+"What happened during the 2018 heatwave in Mexico?",
+"Who wrote 'Madame Bovary'?",
+"What sequence does Fermat's spiral follow?",
+"How many earthquakes are recorded globally in a day?",
+"What was the original purpose of the bathroom scale?",
+"What does a flying saucer do when it lands?"
 ],
 "answers": [
 "picasso",
@@ -1862,7 +1872,12 @@
 "transaction history",
 "stevenson",
 "v8",
-"death toll"
+"death toll",
+"saulnier",
+"hyperbola",
+"over 1000",
+"weighing people",
+"stops"
 ],
 "subjects": [
 "cubism",
@@ -2477,24 +2492,29 @@
 "blockchain transactions",
 "haunted heart",
 "ferrari car",
-"heatwave mexico"
+"heatwave mexico",
+"madame bovary",
+"fermats spiral",
+"most earthquakes in a day",
+"bathroom scale",
+"flying saucer ufo"
 ],
 "subtopics": {
 "World History": 17,
 "Business and Trade": 1,
 "Art and Painting": 17,
-"Mathematics": 68,
+"Mathematics": 69,
 "Languages and Alphabets": 23,
 "Sports and Olympics": 34,
 "Chemistry": 11,
 "Oceans, Rivers and Mountains": 17,
 "Plants and Trees": 22,
-"Transport and Vehicles": 22,
+"Transport and Vehicles": 23,
 "Currencies and Flags": 17,
 "Everyday Science": 11,
-"Famous Inventions": 17,
+"Famous Inventions": 18,
 "Food and Drinks": 23,
-"World Records": 34,
+"World Records": 35,
 "Weather and Climate": 23,
 "Music": 17,
 "Architecture and Landmarks": 23,
@@ -2503,7 +2523,7 @@
 "Technology and Computers": 23,
 "Famous Scientists": 17,
 "World Geography": 17,
-"Literature and Authors": 17,
+"Literature and Authors": 18,
 "Mythology": 22,
 "Countries and Capitals": 17,
 "Movies and Cinema (general)": 17,
@@ -2513,15 +2533,15 @@
 "Biology": 11
 },
 "cats": {
-"History": 68,
+"History": 69,
 "Finance": 1,
-"Pop Culture": 68,
-"Math": 68,
+"Pop Culture": 69,
+"Math": 69,
 "Food & Culture": 68,
-"Sports": 68,
+"Sports": 69,
 "Science": 68,
 "Geography": 68,
 "Nature": 68,
-"Technology": 68
+"Technology": 69
 }
 }
