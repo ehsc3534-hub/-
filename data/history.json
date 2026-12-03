@@ -607,7 +607,12 @@
 "8802d987422f1f50d12b3145d2295b4c113de09c",
 "c752d0b3e0629371b06e5e9996a047fb74d4666d",
 "c3f9475428f3d095ab6626ce8c158719cc434024",
-"f961593ebf55e64d155e362705cd7b9f3dc84b09"
+"f961593ebf55e64d155e362705cd7b9f3dc84b09",
+"a921083ec6b13ae9d3d1cc93b82c2ab2ebbec61c",
+"092eb8a83c0b510772f19d16f10b35935fe33968",
+"d423641bfbd1cabd19fc6704d6fb88001510e34a",
+"0e03f3628cfd18426ada3160390e89035c49c82a",
+"6b1de78a0faab189b5fb2b3fef7c2e97cc8737df"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1217,7 +1222,12 @@
 "What did Kepler use to calculate planetary orbits?",
 "What Superbowl record is held by the Green Bay Packers?",
 "Which architect designed Cristo de Lebona?",
-"What do young kangaroos use their pouch for?"
+"What do young kangaroos use their pouch for?",
+"What do tea leaves look like under a microscope?",
+"What is 27 + 35 in Vedic Mathematics?",
+"What do cancer cells continuously divide to?",
+"What does 'Lac' mean in Lake Superior's name?",
+"What did the ancient Champa people primarily worship?"
 ],
 "answers": [
 "picasso",
@@ -1817,7 +1827,12 @@
 "tycho brahes data",
 "6 superbowls",
 "antonio gaudi",
-"carry joeys"
+"carry joeys",
+"leaf cells",
+"62",
+"infinitely",
+"puddle",
+"buddha"
 ],
 "subjects": [
 "cubism",
@@ -2417,13 +2432,18 @@
 "johannes kepler",
 "superbowl",
 "cristo de lebona",
-"kangaroo pouch"
+"kangaroo pouch",
+"tea leaves",
+"vedic mathematics",
+"cancer cells",
+"great lakes",
+"champa"
 ],
 "subtopics": {
-"World History": 16,
+"World History": 17,
 "Business and Trade": 1,
 "Art and Painting": 17,
-"Mathematics": 66,
+"Mathematics": 67,
 "Languages and Alphabets": 22,
 "Sports and Olympics": 33,
 "Chemistry": 11,
@@ -2433,16 +2453,16 @@
 "Currencies and Flags": 16,
 "Everyday Science": 11,
 "Famous Inventions": 17,
-"Food and Drinks": 22,
+"Food and Drinks": 23,
 "World Records": 34,
 "Weather and Climate": 22,
 "Music": 17,
 "Architecture and Landmarks": 23,
 "Animals and Wildlife": 23,
-"Human Body": 11,
+"Human Body": 12,
 "Technology and Computers": 22,
 "Famous Scientists": 17,
-"World Geography": 16,
+"World Geography": 17,
 "Literature and Authors": 16,
 "Mythology": 22,
 "Countries and Capitals": 17,
@@ -2453,14 +2473,14 @@
 "Biology": 11
 },
 "cats": {
-"History": 66,
+"History": 67,
 "Finance": 1,
 "Pop Culture": 66,
-"Math": 66,
-"Food & Culture": 66,
+"Math": 67,
+"Food & Culture": 67,
 "Sports": 67,
-"Science": 66,
-"Geography": 66,
+"Science": 67,
+"Geography": 67,
 "Nature": 67,
 "Technology": 67
 }
