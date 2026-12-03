@@ -617,7 +617,12 @@
 "5163a7f6f5bd002956d3c1fc3386a4dfcec6028a",
 "9a453f4d4782319c61b3cbdb6a0975401e969eb0",
 "3b023814e8b6dc4b36851f5fbbf87f5b21efe77b",
-"641f079fa57a015d990d694b65fafb8a11bccdbf"
+"641f079fa57a015d990d694b65fafb8a11bccdbf",
+"e33ba3ef3fe87d2b422eb83827afbd717cc03fb6",
+"0c545e52a3301c7003f4b9a70130a7114abb8a48",
+"caca48b2f69e0856c38629a4b8d53c5224634a71",
+"6f58c60c79f36c6d9021b8dee57dc18bd08f8a7f",
+"842e4cd7f5c7c499b1696ce9b005b2e33fe3627b"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1237,7 +1242,12 @@
 "What is Phobos made of?",
 "What currency uses the lira symbol?",
 "What ancient Greek helmet was made of bronze?",
-"What letter is used in botany to represent a flower?"
+"What letter is used in botany to represent a flower?",
+"What property do all polynomials of degree 3 have?",
+"What records are stored in blockchain transactions?",
+"Which author wrote 'The Haunting of Hill House'?",
+"What engine does the 488 GTB use?",
+"What happened during the 2018 heatwave in Mexico?"
 ],
 "answers": [
 "picasso",
@@ -1847,7 +1857,12 @@
 "metallic ice",
 "turkish lira",
 "achilleus helmet",
-"p"
+"p",
+"three zeros",
+"transaction history",
+"stevenson",
+"v8",
+"death toll"
 ],
 "subjects": [
 "cubism",
@@ -2457,15 +2472,20 @@
 "phobos",
 "lira coin",
 "ancient greek helmet",
-"botany plant life"
+"botany plant life",
+"zeros of polynomials",
+"blockchain transactions",
+"haunted heart",
+"ferrari car",
+"heatwave mexico"
 ],
 "subtopics": {
 "World History": 17,
 "Business and Trade": 1,
 "Art and Painting": 17,
-"Mathematics": 67,
+"Mathematics": 68,
 "Languages and Alphabets": 23,
-"Sports and Olympics": 33,
+"Sports and Olympics": 34,
 "Chemistry": 11,
 "Oceans, Rivers and Mountains": 17,
 "Plants and Trees": 22,
@@ -2475,15 +2495,15 @@
 "Famous Inventions": 17,
 "Food and Drinks": 23,
 "World Records": 34,
-"Weather and Climate": 22,
+"Weather and Climate": 23,
 "Music": 17,
 "Architecture and Landmarks": 23,
 "Animals and Wildlife": 23,
 "Human Body": 12,
-"Technology and Computers": 22,
+"Technology and Computers": 23,
 "Famous Scientists": 17,
 "World Geography": 17,
-"Literature and Authors": 16,
+"Literature and Authors": 17,
 "Mythology": 22,
 "Countries and Capitals": 17,
 "Movies and Cinema (general)": 17,
@@ -2495,13 +2515,13 @@
 "cats": {
 "History": 68,
 "Finance": 1,
-"Pop Culture": 67,
-"Math": 67,
+"Pop Culture": 68,
+"Math": 68,
 "Food & Culture": 68,
-"Sports": 67,
+"Sports": 68,
 "Science": 68,
 "Geography": 68,
-"Nature": 67,
-"Technology": 67
+"Nature": 68,
+"Technology": 68
 }
 }
