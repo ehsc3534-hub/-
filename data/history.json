@@ -612,7 +612,12 @@
 "092eb8a83c0b510772f19d16f10b35935fe33968",
 "d423641bfbd1cabd19fc6704d6fb88001510e34a",
 "0e03f3628cfd18426ada3160390e89035c49c82a",
-"6b1de78a0faab189b5fb2b3fef7c2e97cc8737df"
+"6b1de78a0faab189b5fb2b3fef7c2e97cc8737df",
+"d861e206dc58c6ee06ef05a6f76e3b656f1e5399",
+"5163a7f6f5bd002956d3c1fc3386a4dfcec6028a",
+"9a453f4d4782319c61b3cbdb6a0975401e969eb0",
+"3b023814e8b6dc4b36851f5fbbf87f5b21efe77b",
+"641f079fa57a015d990d694b65fafb8a11bccdbf"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1227,7 +1232,12 @@
 "What is 27 + 35 in Vedic Mathematics?",
 "What do cancer cells continuously divide to?",
 "What does 'Lac' mean in Lake Superior's name?",
-"What did the ancient Champa people primarily worship?"
+"What did the ancient Champa people primarily worship?",
+"What year did Nolan direct the Inception prequel?",
+"What is Phobos made of?",
+"What currency uses the lira symbol?",
+"What ancient Greek helmet was made of bronze?",
+"What letter is used in botany to represent a flower?"
 ],
 "answers": [
 "picasso",
@@ -1832,7 +1842,12 @@
 "62",
 "infinitely",
 "puddle",
-"buddha"
+"buddha",
+"2017",
+"metallic ice",
+"turkish lira",
+"achilleus helmet",
+"p"
 ],
 "subjects": [
 "cubism",
@@ -2437,20 +2452,25 @@
 "vedic mathematics",
 "cancer cells",
 "great lakes",
-"champa"
+"champa",
+"inception",
+"phobos",
+"lira coin",
+"ancient greek helmet",
+"botany plant life"
 ],
 "subtopics": {
 "World History": 17,
 "Business and Trade": 1,
 "Art and Painting": 17,
 "Mathematics": 67,
-"Languages and Alphabets": 22,
+"Languages and Alphabets": 23,
 "Sports and Olympics": 33,
 "Chemistry": 11,
 "Oceans, Rivers and Mountains": 17,
 "Plants and Trees": 22,
 "Transport and Vehicles": 22,
-"Currencies and Flags": 16,
+"Currencies and Flags": 17,
 "Everyday Science": 11,
 "Famous Inventions": 17,
 "Food and Drinks": 23,
@@ -2466,21 +2486,21 @@
 "Literature and Authors": 16,
 "Mythology": 22,
 "Countries and Capitals": 17,
-"Movies and Cinema (general)": 16,
-"Ancient Civilizations": 16,
-"Space and Astronomy": 11,
+"Movies and Cinema (general)": 17,
+"Ancient Civilizations": 17,
+"Space and Astronomy": 12,
 "Physics": 11,
 "Biology": 11
 },
 "cats": {
-"History": 67,
+"History": 68,
 "Finance": 1,
-"Pop Culture": 66,
+"Pop Culture": 67,
 "Math": 67,
-"Food & Culture": 67,
+"Food & Culture": 68,
 "Sports": 67,
-"Science": 67,
-"Geography": 67,
+"Science": 68,
+"Geography": 68,
 "Nature": 67,
 "Technology": 67
 }
