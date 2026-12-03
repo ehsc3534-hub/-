@@ -602,7 +602,12 @@
 "2175324a4c00b3de29d196390ec11c4d102788e1",
 "f409bc90a90104eeb566c8009088da642ce4e40e",
 "d646e729a9d6bda2693f1354711101661d89e992",
-"19c230766696841a6f4b9a2a466eb0e967c4034a"
+"19c230766696841a6f4b9a2a466eb0e967c4034a",
+"f67fe948d17b1f3176cd2257a7b73306244db91b",
+"8802d987422f1f50d12b3145d2295b4c113de09c",
+"c752d0b3e0629371b06e5e9996a047fb74d4666d",
+"c3f9475428f3d095ab6626ce8c158719cc434024",
+"f961593ebf55e64d155e362705cd7b9f3dc84b09"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1207,7 +1212,12 @@
 "What part of the olive tree produces olive oil?",
 "Which note in a C-major scale is the highest?",
 "What does 'A' represent in the Vietnamese alphabet?",
-"Which Hilbert problem deals with the consistency of arithmetic?"
+"Which Hilbert problem deals with the consistency of arithmetic?",
+"Which chemist synthesized urea?",
+"What did Kepler use to calculate planetary orbits?",
+"What Superbowl record is held by the Green Bay Packers?",
+"Which architect designed Cristo de Lebona?",
+"What do young kangaroos use their pouch for?"
 ],
 "answers": [
 "picasso",
@@ -1802,7 +1812,12 @@
 "olive fruit",
 "g",
 "a",
-"hilbert 2nd"
+"hilbert 2nd",
+"whler",
+"tycho brahes data",
+"6 superbowls",
+"antonio gaudi",
+"carry joeys"
 ],
 "subjects": [
 "cubism",
@@ -2397,7 +2412,12 @@
 "olive tree",
 "pop melody",
 "vietnamese alphabet",
-"hilberts problems"
+"hilberts problems",
+"famous chemist",
+"johannes kepler",
+"superbowl",
+"cristo de lebona",
+"kangaroo pouch"
 ],
 "subtopics": {
 "World History": 16,
@@ -2406,7 +2426,7 @@
 "Mathematics": 66,
 "Languages and Alphabets": 22,
 "Sports and Olympics": 33,
-"Chemistry": 10,
+"Chemistry": 11,
 "Oceans, Rivers and Mountains": 17,
 "Plants and Trees": 22,
 "Transport and Vehicles": 22,
@@ -2414,14 +2434,14 @@
 "Everyday Science": 11,
 "Famous Inventions": 17,
 "Food and Drinks": 22,
-"World Records": 33,
+"World Records": 34,
 "Weather and Climate": 22,
 "Music": 17,
-"Architecture and Landmarks": 22,
-"Animals and Wildlife": 22,
+"Architecture and Landmarks": 23,
+"Animals and Wildlife": 23,
 "Human Body": 11,
 "Technology and Computers": 22,
-"Famous Scientists": 16,
+"Famous Scientists": 17,
 "World Geography": 16,
 "Literature and Authors": 16,
 "Mythology": 22,
@@ -2433,15 +2453,15 @@
 "Biology": 11
 },
 "cats": {
-"History": 65,
+"History": 66,
 "Finance": 1,
 "Pop Culture": 66,
 "Math": 66,
 "Food & Culture": 66,
-"Sports": 66,
-"Science": 65,
+"Sports": 67,
+"Science": 66,
 "Geography": 66,
-"Nature": 66,
-"Technology": 66
+"Nature": 67,
+"Technology": 67
 }
 }
