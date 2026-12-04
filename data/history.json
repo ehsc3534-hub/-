@@ -632,7 +632,12 @@
 "2bf240e3833eb14c5851bc5d1b066d67f428bcff",
 "352b74e4e822e250e6d9db7a1088cc9d3fe9739c",
 "20a783581ec8d8c54d17e1d2d00a4f4eb1bcd24f",
-"baa6e39cc01b2b66bacb41b143161a23378d9f08"
+"baa6e39cc01b2b66bacb41b143161a23378d9f08",
+"a8dfd774ba7719aacad51e4f4700584cb496e347",
+"9b0a38258a91fde258a7aab6b108425918791d17",
+"1968cb8517d44e2300c2ff7dfb2c09414707d5ee",
+"e41b968442658584b9b2f2d085b2e34fba1427b8",
+"6d06a07b5f0a522d6fde514e0697b5837f725a66"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1267,7 +1272,12 @@
 "What element is represented by the symbol on the trident's head?",
 "What do European alpine plants need to survive winter?",
 "What type of soil does a ficus elastica prefer?",
-"What does a VR headset do during teleportation?"
+"What does a VR headset do during teleportation?",
+"What did Hatshepsut achieve in Egypt?",
+"What sport was first played on Tokyo Tower?",
+"What does durian emit?",
+"What causes sinkholes in karst terrain?",
+"What mathematical problem does Gödel’s incompleteness theorem address?"
 ],
 "answers": [
 "picasso",
@@ -1892,7 +1902,12 @@
 "o",
 "cold tolerance",
 "loamy",
-"transports users"
+"transports users",
+"built temples",
+"ski jumping",
+"malodorous gas",
+"water erosion",
+"formal arithmetic"
 ],
 "subjects": [
 "cubism",
@@ -2517,15 +2532,20 @@
 "poseidons trident",
 "european alps",
 "ficus elastica",
-"vr headset"
+"vr headset",
+"pharaoh hatshepsut",
+"tokyo tower",
+"durian fruit",
+"karst",
+"gdel incompleteness theorems"
 ],
 "subtopics": {
 "World History": 17,
 "Business and Trade": 1,
 "Art and Painting": 17,
-"Mathematics": 69,
+"Mathematics": 70,
 "Languages and Alphabets": 23,
-"Sports and Olympics": 34,
+"Sports and Olympics": 35,
 "Chemistry": 11,
 "Oceans, Rivers and Mountains": 17,
 "Plants and Trees": 23,
@@ -2533,7 +2553,7 @@
 "Currencies and Flags": 18,
 "Everyday Science": 11,
 "Famous Inventions": 18,
-"Food and Drinks": 23,
+"Food and Drinks": 24,
 "World Records": 35,
 "Weather and Climate": 23,
 "Music": 17,
@@ -2547,19 +2567,19 @@
 "Mythology": 23,
 "Countries and Capitals": 17,
 "Movies and Cinema (general)": 17,
-"Ancient Civilizations": 17,
+"Ancient Civilizations": 18,
 "Space and Astronomy": 12,
-"Physics": 11,
+"Physics": 12,
 "Biology": 12
 },
 "cats": {
-"History": 69,
+"History": 70,
 "Finance": 1,
 "Pop Culture": 69,
-"Math": 69,
-"Food & Culture": 69,
-"Sports": 69,
-"Science": 69,
+"Math": 70,
+"Food & Culture": 70,
+"Sports": 70,
+"Science": 70,
 "Geography": 69,
 "Nature": 69,
 "Technology": 70
