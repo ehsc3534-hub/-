@@ -637,7 +637,12 @@
 "9b0a38258a91fde258a7aab6b108425918791d17",
 "1968cb8517d44e2300c2ff7dfb2c09414707d5ee",
 "e41b968442658584b9b2f2d085b2e34fba1427b8",
-"6d06a07b5f0a522d6fde514e0697b5837f725a66"
+"6d06a07b5f0a522d6fde514e0697b5837f725a66",
+"b4c9d8c667bc2e64b887ed54bb162f27d5d42acf",
+"07d2449b8143f21d4902657270368db729c0dec4",
+"2b2614cef5365cffdc9a70d5b047b6bc44309bf6",
+"1babfc8db35d08dc0135a76547157187481733b8",
+"5497f9521b9c6c45dc2e654311b9e125389b9a2c"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1277,7 +1282,12 @@
 "What sport was first played on Tokyo Tower?",
 "What does durian emit?",
 "What causes sinkholes in karst terrain?",
-"What mathematical problem does Gödel’s incompleteness theorem address?"
+"What mathematical problem does Gödel’s incompleteness theorem address?",
+"Who directed the 2017 film 'Hannibal'?",
+"What happens to sand in desert heat?",
+"What is the capital of South Africa?",
+"What are the two main types of railroad tracks?",
+"What judo grand prix record is held by Kato?"
 ],
 "answers": [
 "picasso",
@@ -1907,7 +1917,12 @@
 "ski jumping",
 "malodorous gas",
 "water erosion",
-"formal arithmetic"
+"formal arithmetic",
+"alfred molina",
+"melts",
+"pretoria",
+"steel and wooden",
+"5 gold medals"
 ],
 "subjects": [
 "cubism",
@@ -2537,7 +2552,12 @@
 "tokyo tower",
 "durian fruit",
 "karst",
-"gdel incompleteness theorems"
+"gdel incompleteness theorems",
+"hannibal",
+"desert heat",
+"karoo",
+"railroad tracks",
+"judo grand prix"
 ],
 "subtopics": {
 "World History": 17,
@@ -2549,24 +2569,24 @@
 "Chemistry": 11,
 "Oceans, Rivers and Mountains": 17,
 "Plants and Trees": 23,
-"Transport and Vehicles": 23,
+"Transport and Vehicles": 24,
 "Currencies and Flags": 18,
 "Everyday Science": 11,
 "Famous Inventions": 18,
 "Food and Drinks": 24,
-"World Records": 35,
-"Weather and Climate": 23,
+"World Records": 36,
+"Weather and Climate": 24,
 "Music": 17,
 "Architecture and Landmarks": 23,
 "Animals and Wildlife": 23,
 "Human Body": 12,
 "Technology and Computers": 24,
 "Famous Scientists": 17,
-"World Geography": 17,
+"World Geography": 18,
 "Literature and Authors": 18,
 "Mythology": 23,
 "Countries and Capitals": 17,
-"Movies and Cinema (general)": 17,
+"Movies and Cinema (general)": 18,
 "Ancient Civilizations": 18,
 "Space and Astronomy": 12,
 "Physics": 12,
@@ -2575,13 +2595,13 @@
 "cats": {
 "History": 70,
 "Finance": 1,
-"Pop Culture": 69,
+"Pop Culture": 70,
 "Math": 70,
 "Food & Culture": 70,
-"Sports": 70,
+"Sports": 71,
 "Science": 70,
-"Geography": 69,
-"Nature": 69,
-"Technology": 70
+"Geography": 70,
+"Nature": 70,
+"Technology": 71
 }
 }
