@@ -627,7 +627,12 @@
 "fbacc39b407962213f6308651c134024841755e2",
 "bbe4d33a170a3905046cfba92c86b118fa1399f5",
 "d276f4dfe1b303b606445e03159ead403eff5e08",
-"574e7f34efe19e43e51908c48eb759e884de99ed"
+"574e7f34efe19e43e51908c48eb759e884de99ed",
+"014e78771019d47f1df9d951c1439f104388e7ea",
+"2bf240e3833eb14c5851bc5d1b066d67f428bcff",
+"352b74e4e822e250e6d9db7a1088cc9d3fe9739c",
+"20a783581ec8d8c54d17e1d2d00a4f4eb1bcd24f",
+"baa6e39cc01b2b66bacb41b143161a23378d9f08"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1257,7 +1262,12 @@
 "What sequence does Fermat's spiral follow?",
 "How many earthquakes are recorded globally in a day?",
 "What was the original purpose of the bathroom scale?",
-"What does a flying saucer do when it lands?"
+"What does a flying saucer do when it lands?",
+"What currency does Kuwait use?",
+"What element is represented by the symbol on the trident's head?",
+"What do European alpine plants need to survive winter?",
+"What type of soil does a ficus elastica prefer?",
+"What does a VR headset do during teleportation?"
 ],
 "answers": [
 "picasso",
@@ -1877,7 +1887,12 @@
 "hyperbola",
 "over 1000",
 "weighing people",
-"stops"
+"stops",
+"qar",
+"o",
+"cold tolerance",
+"loamy",
+"transports users"
 ],
 "subjects": [
 "cubism",
@@ -2497,7 +2512,12 @@
 "fermats spiral",
 "most earthquakes in a day",
 "bathroom scale",
-"flying saucer ufo"
+"flying saucer ufo",
+"kuwait note",
+"poseidons trident",
+"european alps",
+"ficus elastica",
+"vr headset"
 ],
 "subtopics": {
 "World History": 17,
@@ -2508,9 +2528,9 @@
 "Sports and Olympics": 34,
 "Chemistry": 11,
 "Oceans, Rivers and Mountains": 17,
-"Plants and Trees": 22,
+"Plants and Trees": 23,
 "Transport and Vehicles": 23,
-"Currencies and Flags": 17,
+"Currencies and Flags": 18,
 "Everyday Science": 11,
 "Famous Inventions": 18,
 "Food and Drinks": 23,
@@ -2520,28 +2540,28 @@
 "Architecture and Landmarks": 23,
 "Animals and Wildlife": 23,
 "Human Body": 12,
-"Technology and Computers": 23,
+"Technology and Computers": 24,
 "Famous Scientists": 17,
 "World Geography": 17,
 "Literature and Authors": 18,
-"Mythology": 22,
+"Mythology": 23,
 "Countries and Capitals": 17,
 "Movies and Cinema (general)": 17,
 "Ancient Civilizations": 17,
 "Space and Astronomy": 12,
 "Physics": 11,
-"Biology": 11
+"Biology": 12
 },
 "cats": {
 "History": 69,
 "Finance": 1,
 "Pop Culture": 69,
 "Math": 69,
-"Food & Culture": 68,
+"Food & Culture": 69,
 "Sports": 69,
-"Science": 68,
-"Geography": 68,
-"Nature": 68,
-"Technology": 69
+"Science": 69,
+"Geography": 69,
+"Nature": 69,
+"Technology": 70
 }
 }
