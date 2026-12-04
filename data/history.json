@@ -647,7 +647,12 @@
 "81412d57f28597f09adf00519982b0536cb2753e",
 "98814093f628b3a8b6c36641b308b3a7af1f259b",
 "690122be7f1202115c3b5c6207137eab7c7147e4",
-"cda31a7b21b13dd5b4a3b6c792774a19a816b288"
+"cda31a7b21b13dd5b4a3b6c792774a19a816b288",
+"ec06e34c0d75f24ba9db6e494328f808b39e06e6",
+"7ca8cee56d217b4cd7fb31eed945395d922d74b4",
+"5bb583cf198689453a1dee25491715437c926785",
+"c127b76711e4414c3923cfe43d45ad5628e4e35c",
+"e3e6d28d575fe11beef3ac9b7843adbcf672b4b7"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1297,7 +1302,12 @@
 "Which mythical mask represents Athena's wisdom?",
 "What did the Maya use a tzolk'in for?",
 "What is found in the Bosque Atlántico?",
-"What shapes are used in feng shui to balance energy flow?"
+"What shapes are used in feng shui to balance energy flow?",
+"What divides the elements of an array in quicksort?",
+"What instrument produces the sound of the Great Highland Bagpipe?",
+"What causes the venom in a snake bite to be lethal?",
+"What does the Hawaiian alphabet consist of?",
+"What country plays polo the most?"
 ],
 "answers": [
 "picasso",
@@ -1937,7 +1947,12 @@
 "athenas owl mask",
 "planetary cycles",
 "coastal plants",
-"circles and squares"
+"circles and squares",
+"pivots",
+"bagpipes",
+"toxin",
+"27",
+"argentina"
 ],
 "subjects": [
 "cubism",
@@ -2577,14 +2592,19 @@
 "mythical mask",
 "mesoamerican calendars",
 "bosque atlntico",
-"feng shui"
+"feng shui",
+"quicksort algorithm",
+"scottish bagpipes",
+"snake bite",
+"hawaiian alphabet",
+"argentina polo"
 ],
 "subtopics": {
 "World History": 18,
 "Business and Trade": 1,
 "Art and Painting": 17,
-"Mathematics": 70,
-"Languages and Alphabets": 23,
+"Mathematics": 71,
+"Languages and Alphabets": 24,
 "Sports and Olympics": 35,
 "Chemistry": 11,
 "Oceans, Rivers and Mountains": 18,
@@ -2596,16 +2616,16 @@
 "Food and Drinks": 24,
 "World Records": 36,
 "Weather and Climate": 24,
-"Music": 17,
+"Music": 18,
 "Architecture and Landmarks": 23,
-"Animals and Wildlife": 23,
+"Animals and Wildlife": 24,
 "Human Body": 12,
 "Technology and Computers": 24,
 "Famous Scientists": 17,
 "World Geography": 18,
 "Literature and Authors": 18,
 "Mythology": 24,
-"Countries and Capitals": 17,
+"Countries and Capitals": 18,
 "Movies and Cinema (general)": 18,
 "Ancient Civilizations": 18,
 "Space and Astronomy": 12,
@@ -2615,13 +2635,13 @@
 "cats": {
 "History": 71,
 "Finance": 1,
-"Pop Culture": 70,
-"Math": 70,
-"Food & Culture": 71,
+"Pop Culture": 71,
+"Math": 71,
+"Food & Culture": 72,
 "Sports": 71,
 "Science": 71,
-"Geography": 71,
-"Nature": 71,
+"Geography": 72,
+"Nature": 72,
 "Technology": 71
 }
 }
