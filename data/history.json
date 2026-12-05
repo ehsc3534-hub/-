@@ -667,7 +667,12 @@
 "cf0192fcad30b8dde1327bf030a2c57c51ec1680",
 "a2fc814941bf1598530f4f18927e6cde250e23bf",
 "c94b1349eac37515c5a2c30b6033746e3532603f",
-"5f10c91ec0f380db3f3f33f941d1173228a6e72c"
+"5f10c91ec0f380db3f3f33f941d1173228a6e72c",
+"1e3878457e472d772ace6c72d1855e1b30b09e75",
+"0e2d696336659f787b6e94317f32a29b7afc6264",
+"43d0639776053dbf96c7e183fa2bcb217b6de676",
+"a1ae5555589f37cbd93b6bbce018c8968b15a793",
+"0445254003d4e8147e6d1bde1775a7c8786a256c"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1337,7 +1342,12 @@
 "What did the Aztec eagle symbolize?",
 "What did the Eel River Basin flood in 2016 destroy?",
 "What country's currency uses the Grosvenor coin?",
-"What language was used for the first Olympic Games in 776 BC?"
+"What language was used for the first Olympic Games in 776 BC?",
+"What human lie lasted the longest?",
+"What causes rain clouds to form?",
+"What does an XP growth curve represent in programming?",
+"What does Shangri-La refer to geographically?",
+"What is the linga in Hinduism?"
 ],
 "answers": [
 "picasso",
@@ -1997,7 +2007,12 @@
 "power and nobility",
 "farmers crops",
 "united kingdom",
-"anc greek"
+"anc greek",
+"50 years",
+"humidity",
+"program performance",
+"a himalayan valley",
+"shiva linga"
 ],
 "subjects": [
 "cubism",
@@ -2657,7 +2672,12 @@
 "aztec eagle",
 "australian outback",
 "grosvenor coin",
-"olympic games"
+"olympic games",
+"longest human lie",
+"cloud formation",
+"xp growth",
+"shangrila",
+"hindu shiva"
 ],
 "subtopics": {
 "World History": 19,
@@ -2674,17 +2694,17 @@
 "Everyday Science": 13,
 "Famous Inventions": 18,
 "Food and Drinks": 24,
-"World Records": 36,
-"Weather and Climate": 24,
+"World Records": 37,
+"Weather and Climate": 25,
 "Music": 18,
 "Architecture and Landmarks": 24,
 "Animals and Wildlife": 25,
 "Human Body": 12,
-"Technology and Computers": 24,
+"Technology and Computers": 25,
 "Famous Scientists": 18,
-"World Geography": 18,
+"World Geography": 19,
 "Literature and Authors": 18,
-"Mythology": 24,
+"Mythology": 25,
 "Countries and Capitals": 18,
 "Movies and Cinema (general)": 19,
 "Ancient Civilizations": 18,
@@ -2697,11 +2717,11 @@
 "Finance": 1,
 "Pop Culture": 73,
 "Math": 73,
-"Food & Culture": 73,
-"Sports": 73,
+"Food & Culture": 74,
+"Sports": 74,
 "Science": 73,
-"Geography": 73,
-"Nature": 73,
-"Technology": 73
+"Geography": 74,
+"Nature": 74,
+"Technology": 74
 }
 }
