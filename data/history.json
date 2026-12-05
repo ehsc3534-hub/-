@@ -677,7 +677,12 @@
 "717ed22f29a6eaadf3b5d8eac709f339ff141a53",
 "65e7402f742530879530e540f9a7fc298b08ff6e",
 "b4942187b21b41a808f25eb7a15a15d7a2bb0cc6",
-"f9c9b21e817d92bd235fde813e2e984ae2622d63"
+"f9c9b21e817d92bd235fde813e2e984ae2622d63",
+"be5e643ae1262c126692f6312ce74b94107602c7",
+"8e1400af3b8e08cd01db6edea50eb00160346762",
+"2b693da722142e659f716c5ca6a00a2f86c92881",
+"3018dc097858b36f1cac9afc4aefc75673bbb7e8",
+"1a24c3cd2c4ad685ff9d2f78950367cc5da52357"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1357,7 +1362,12 @@
 "What number follows the sequence 1, 2, 4, 7, 11 in the Sloane sequence?",
 "What did Van Gogh use his unique brush strokes to?",
 "What did Crick discover with Watson?",
-"What forms the deepest part of the ocean?"
+"What forms the deepest part of the ocean?",
+"What architectural feature is unique to the Golden Temple?",
+"What is haggis made from?",
+"Who wrote 'The Tale of Two Cities'??",
+"What caused the H-bomb's massive yield?",
+"What was observed directly for the first time in 2019?"
 ],
 "answers": [
 "picasso",
@@ -2027,7 +2037,12 @@
 "16",
 "express emotion",
 "dna structure",
-"trenches"
+"trenches",
+"lotus pedestal",
+"sheep organs",
+"dickens",
+"inertial confinement",
+"black hole merger"
 ],
 "subjects": [
 "cubism",
@@ -2697,7 +2712,12 @@
 "sloane sequence",
 "van gogh brush stroke",
 "francis crick",
-"blue whale"
+"blue whale",
+"golden temple",
+"haggis dish",
+"french revolution",
+"hydrogen bomb",
+"black hole collision"
 ],
 "subtopics": {
 "World History": 19,
@@ -2712,36 +2732,36 @@
 "Transport and Vehicles": 25,
 "Currencies and Flags": 19,
 "Everyday Science": 13,
-"Famous Inventions": 18,
-"Food and Drinks": 24,
+"Famous Inventions": 19,
+"Food and Drinks": 25,
 "World Records": 37,
 "Weather and Climate": 25,
 "Music": 18,
-"Architecture and Landmarks": 24,
+"Architecture and Landmarks": 25,
 "Animals and Wildlife": 25,
 "Human Body": 12,
 "Technology and Computers": 25,
 "Famous Scientists": 19,
 "World Geography": 19,
-"Literature and Authors": 18,
+"Literature and Authors": 19,
 "Mythology": 25,
 "Countries and Capitals": 18,
 "Movies and Cinema (general)": 19,
 "Ancient Civilizations": 18,
 "Space and Astronomy": 12,
-"Physics": 12,
+"Physics": 13,
 "Biology": 12
 },
 "cats": {
-"History": 74,
+"History": 75,
 "Finance": 1,
-"Pop Culture": 74,
+"Pop Culture": 75,
 "Math": 74,
-"Food & Culture": 74,
+"Food & Culture": 75,
 "Sports": 74,
-"Science": 74,
+"Science": 75,
 "Geography": 75,
 "Nature": 74,
-"Technology": 74
+"Technology": 75
 }
 }
