@@ -652,7 +652,12 @@
 "7ca8cee56d217b4cd7fb31eed945395d922d74b4",
 "5bb583cf198689453a1dee25491715437c926785",
 "c127b76711e4414c3923cfe43d45ad5628e4e35c",
-"e3e6d28d575fe11beef3ac9b7843adbcf672b4b7"
+"e3e6d28d575fe11beef3ac9b7843adbcf672b4b7",
+"891ee0d5d3614c2d7c3ffb1edc5b00b1ee26e1ee",
+"dfadac29928cc56b59297fea02640900267ef36a",
+"2ecc76c2ee26ec9820b6e928e27810ab6103662a",
+"d43555ebe5bc886d652e8a3a7711a0dba99750f0",
+"138d8b00b4b7f5d6926663c9eb0cd54db3b4a340"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1307,7 +1312,12 @@
 "What instrument produces the sound of the Great Highland Bagpipe?",
 "What causes the venom in a snake bite to be lethal?",
 "What does the Hawaiian alphabet consist of?",
-"What country plays polo the most?"
+"What country plays polo the most?",
+"What is the main function of the Temple of Heaven?",
+"What causes iodine deficiency disorders?",
+"Who won the first Olympic kiting competition?",
+"What does the Schrödinger equation describe?",
+"What ancient Norse alchemical process created Mjolnir?"
 ],
 "answers": [
 "picasso",
@@ -1952,7 +1962,12 @@
 "bagpipes",
 "toxin",
 "27",
-"argentina"
+"argentina",
+"prayer and sacrifice",
+"low dietary intake",
+"no one",
+"quantum states",
+"fermentation"
 ],
 "subjects": [
 "cubism",
@@ -2597,16 +2612,21 @@
 "scottish bagpipes",
 "snake bite",
 "hawaiian alphabet",
-"argentina polo"
+"argentina polo",
+"temple of heaven",
+"iodine deficiency",
+"kite flying",
+"schrdinger equation",
+"norse alchemical"
 ],
 "subtopics": {
 "World History": 18,
 "Business and Trade": 1,
-"Art and Painting": 17,
-"Mathematics": 71,
+"Art and Painting": 18,
+"Mathematics": 72,
 "Languages and Alphabets": 24,
-"Sports and Olympics": 35,
-"Chemistry": 11,
+"Sports and Olympics": 36,
+"Chemistry": 12,
 "Oceans, Rivers and Mountains": 18,
 "Plants and Trees": 24,
 "Transport and Vehicles": 24,
@@ -2617,7 +2637,7 @@
 "World Records": 36,
 "Weather and Climate": 24,
 "Music": 18,
-"Architecture and Landmarks": 23,
+"Architecture and Landmarks": 24,
 "Animals and Wildlife": 24,
 "Human Body": 12,
 "Technology and Computers": 24,
@@ -2635,13 +2655,13 @@
 "cats": {
 "History": 71,
 "Finance": 1,
-"Pop Culture": 71,
-"Math": 71,
+"Pop Culture": 72,
+"Math": 72,
 "Food & Culture": 72,
-"Sports": 71,
-"Science": 71,
+"Sports": 72,
+"Science": 72,
 "Geography": 72,
 "Nature": 72,
-"Technology": 71
+"Technology": 72
 }
 }
