@@ -672,7 +672,12 @@
 "0e2d696336659f787b6e94317f32a29b7afc6264",
 "43d0639776053dbf96c7e183fa2bcb217b6de676",
 "a1ae5555589f37cbd93b6bbce018c8968b15a793",
-"0445254003d4e8147e6d1bde1775a7c8786a256c"
+"0445254003d4e8147e6d1bde1775a7c8786a256c",
+"e11cfe7c5856a04ecea671c8cb949c8b56781b83",
+"717ed22f29a6eaadf3b5d8eac709f339ff141a53",
+"65e7402f742530879530e540f9a7fc298b08ff6e",
+"b4942187b21b41a808f25eb7a15a15d7a2bb0cc6",
+"f9c9b21e817d92bd235fde813e2e984ae2622d63"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1347,7 +1352,12 @@
 "What causes rain clouds to form?",
 "What does an XP growth curve represent in programming?",
 "What does Shangri-La refer to geographically?",
-"What is the linga in Hinduism?"
+"What is the linga in Hinduism?",
+"What element forms gold?",
+"What number follows the sequence 1, 2, 4, 7, 11 in the Sloane sequence?",
+"What did Van Gogh use his unique brush strokes to?",
+"What did Crick discover with Watson?",
+"What forms the deepest part of the ocean?"
 ],
 "answers": [
 "picasso",
@@ -2012,7 +2022,12 @@
 "humidity",
 "program performance",
 "a himalayan valley",
-"shiva linga"
+"shiva linga",
+"au",
+"16",
+"express emotion",
+"dna structure",
+"trenches"
 ],
 "subjects": [
 "cubism",
@@ -2677,17 +2692,22 @@
 "cloud formation",
 "xp growth",
 "shangrila",
-"hindu shiva"
+"hindu shiva",
+"gold necklace",
+"sloane sequence",
+"van gogh brush stroke",
+"francis crick",
+"blue whale"
 ],
 "subtopics": {
 "World History": 19,
 "Business and Trade": 1,
-"Art and Painting": 18,
-"Mathematics": 73,
+"Art and Painting": 19,
+"Mathematics": 74,
 "Languages and Alphabets": 25,
 "Sports and Olympics": 37,
-"Chemistry": 12,
-"Oceans, Rivers and Mountains": 18,
+"Chemistry": 13,
+"Oceans, Rivers and Mountains": 19,
 "Plants and Trees": 24,
 "Transport and Vehicles": 25,
 "Currencies and Flags": 19,
@@ -2701,7 +2721,7 @@
 "Animals and Wildlife": 25,
 "Human Body": 12,
 "Technology and Computers": 25,
-"Famous Scientists": 18,
+"Famous Scientists": 19,
 "World Geography": 19,
 "Literature and Authors": 18,
 "Mythology": 25,
@@ -2713,14 +2733,14 @@
 "Biology": 12
 },
 "cats": {
-"History": 73,
+"History": 74,
 "Finance": 1,
-"Pop Culture": 73,
-"Math": 73,
+"Pop Culture": 74,
+"Math": 74,
 "Food & Culture": 74,
 "Sports": 74,
-"Science": 73,
-"Geography": 74,
+"Science": 74,
+"Geography": 75,
 "Nature": 74,
 "Technology": 74
 }
