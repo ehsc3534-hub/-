@@ -662,7 +662,12 @@
 "3ccdd5b1d6555f7d3f0795e95d03743a922f7eea",
 "47ec60304a4b7116710466bd6fcedbac02abd2fa",
 "d7f99e4cb1c398c9ef2e6d5ca43609d537dc3dca",
-"a437f0a29a995a2417a2ac0c449066c6369e0451"
+"a437f0a29a995a2417a2ac0c449066c6369e0451",
+"e9b509865d37850c14d4d8ff65f327ba551fd9ba",
+"cf0192fcad30b8dde1327bf030a2c57c51ec1680",
+"a2fc814941bf1598530f4f18927e6cde250e23bf",
+"c94b1349eac37515c5a2c30b6033746e3532603f",
+"5f10c91ec0f380db3f3f33f941d1173228a6e72c"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1327,7 +1332,12 @@
 "What vehicle was used by Peking Man?",
 "What country hosted the first women's volleyball tournament?",
 "What is the only prime number that is also the sum of the first three prime numbers?",
-"What is the primary function of rhino horns?"
+"What is the primary function of rhino horns?",
+"What did Darth Vader use to cut the TIE Fighter?",
+"What did the Aztec eagle symbolize?",
+"What did the Eel River Basin flood in 2016 destroy?",
+"What country's currency uses the Grosvenor coin?",
+"What language was used for the first Olympic Games in 776 BC?"
 ],
 "answers": [
 "picasso",
@@ -1982,7 +1992,12 @@
 "stone tool carrier",
 "usa",
 "10",
-"castration deterrent"
+"castration deterrent",
+"light saber",
+"power and nobility",
+"farmers crops",
+"united kingdom",
+"anc greek"
 ],
 "subjects": [
 "cubism",
@@ -2637,21 +2652,26 @@
 "peking man",
 "volleyball",
 "padic numbers",
-"rhino horn"
+"rhino horn",
+"star wars",
+"aztec eagle",
+"australian outback",
+"grosvenor coin",
+"olympic games"
 ],
 "subtopics": {
-"World History": 18,
+"World History": 19,
 "Business and Trade": 1,
 "Art and Painting": 18,
 "Mathematics": 73,
-"Languages and Alphabets": 24,
+"Languages and Alphabets": 25,
 "Sports and Olympics": 37,
 "Chemistry": 12,
 "Oceans, Rivers and Mountains": 18,
 "Plants and Trees": 24,
 "Transport and Vehicles": 25,
-"Currencies and Flags": 18,
-"Everyday Science": 12,
+"Currencies and Flags": 19,
+"Everyday Science": 13,
 "Famous Inventions": 18,
 "Food and Drinks": 24,
 "World Records": 36,
@@ -2666,21 +2686,21 @@
 "Literature and Authors": 18,
 "Mythology": 24,
 "Countries and Capitals": 18,
-"Movies and Cinema (general)": 18,
+"Movies and Cinema (general)": 19,
 "Ancient Civilizations": 18,
 "Space and Astronomy": 12,
 "Physics": 12,
 "Biology": 12
 },
 "cats": {
-"History": 72,
+"History": 73,
 "Finance": 1,
-"Pop Culture": 72,
+"Pop Culture": 73,
 "Math": 73,
-"Food & Culture": 72,
+"Food & Culture": 73,
 "Sports": 73,
-"Science": 72,
-"Geography": 72,
+"Science": 73,
+"Geography": 73,
 "Nature": 73,
 "Technology": 73
 }
