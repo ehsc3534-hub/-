@@ -682,7 +682,12 @@
 "8e1400af3b8e08cd01db6edea50eb00160346762",
 "2b693da722142e659f716c5ca6a00a2f86c92881",
 "3018dc097858b36f1cac9afc4aefc75673bbb7e8",
-"1a24c3cd2c4ad685ff9d2f78950367cc5da52357"
+"1a24c3cd2c4ad685ff9d2f78950367cc5da52357",
+"30cd87dac4be463472a11e7db05fb32f24a4804b",
+"bf211e9168db04ac43edada32250c73d7830fd3f",
+"304654bc2394d6a489206f628dc66c3beaa0388f",
+"f2b9de82c038d2bb032eb419b1d66aef2a288ef2",
+"62900715e52b71ec03280849baf9ec2d8b2c42f3"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1367,7 +1372,12 @@
 "What is haggis made from?",
 "Who wrote 'The Tale of Two Cities'??",
 "What caused the H-bomb's massive yield?",
-"What was observed directly for the first time in 2019?"
+"What was observed directly for the first time in 2019?",
+"What do imaginary numbers multiply by to equal 1?",
+"What do peacock feathers contain to attract mates?",
+"What is the largest Russian doll ever made?",
+"Which Guggenheim Museum is located in New York City?",
+"What does a dragon boat use its sails for?"
 ],
 "answers": [
 "picasso",
@@ -2042,7 +2052,12 @@
 "sheep organs",
 "dickens",
 "inertial confinement",
-"black hole merger"
+"black hole merger",
+"i",
+"sudo",
+"12 layers",
+"nyguggenheim",
+"navigate"
 ],
 "subjects": [
 "cubism",
@@ -2717,27 +2732,32 @@
 "haggis dish",
 "french revolution",
 "hydrogen bomb",
-"black hole collision"
+"black hole collision",
+"imaginary numbers",
+"peacock feather",
+"russian doll",
+"guggenheim museum",
+"dragon boat"
 ],
 "subtopics": {
 "World History": 19,
 "Business and Trade": 1,
 "Art and Painting": 19,
-"Mathematics": 74,
+"Mathematics": 75,
 "Languages and Alphabets": 25,
 "Sports and Olympics": 37,
 "Chemistry": 13,
 "Oceans, Rivers and Mountains": 19,
-"Plants and Trees": 24,
+"Plants and Trees": 25,
 "Transport and Vehicles": 25,
 "Currencies and Flags": 19,
 "Everyday Science": 13,
 "Famous Inventions": 19,
 "Food and Drinks": 25,
-"World Records": 37,
+"World Records": 38,
 "Weather and Climate": 25,
 "Music": 18,
-"Architecture and Landmarks": 25,
+"Architecture and Landmarks": 26,
 "Animals and Wildlife": 25,
 "Human Body": 12,
 "Technology and Computers": 25,
@@ -2750,18 +2770,18 @@
 "Ancient Civilizations": 18,
 "Space and Astronomy": 12,
 "Physics": 13,
-"Biology": 12
+"Biology": 13
 },
 "cats": {
 "History": 75,
 "Finance": 1,
 "Pop Culture": 75,
-"Math": 74,
+"Math": 75,
 "Food & Culture": 75,
-"Sports": 74,
-"Science": 75,
+"Sports": 75,
+"Science": 76,
 "Geography": 75,
-"Nature": 74,
-"Technology": 75
+"Nature": 75,
+"Technology": 76
 }
 }
