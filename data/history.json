@@ -707,7 +707,12 @@
 "bd86ba8f44a585cf7144901ed7c6a26f805f9ce1",
 "1e2c940f4c1fc847ade77cf04fa0ac6df2ea145f",
 "d868038f1fc02a767234beffe4360a8672c7cf7c",
-"133871d3b614a9c0bbf06578841cbaae7e005278"
+"133871d3b614a9c0bbf06578841cbaae7e005278",
+"c4d6564665ab782f5e9fb729d349e6ce5acb1d84",
+"a7e99029d1a43581e974baec9d29bc56e7480a03",
+"2c4656774cefdbc934c6276ec5a18fbdfe8b5e05",
+"2de32a3cd4a343ada7beaebdef9705ef6206bacb",
+"5d87a79aa34636070186c12bcfc6eeac1c3b2600"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1417,7 +1422,12 @@
 "What causes halitosis?",
 "What ancient structure transported water over long distances?",
 "What did Ada Lovelace pioneer in computing?",
-"What does lactic acid do during a marathon run?"
+"What does lactic acid do during a marathon run?",
+"What rare mineral is found in the Okapi's fur?",
+"What note does the harmonic minor scale end on?",
+"What problem asks if all NP problems are also P problems?",
+"What does pasta sauce originate from?",
+"What part of the cypress tree is known for its sharp, stiff leaves?"
 ],
 "answers": [
 "picasso",
@@ -2117,7 +2127,12 @@
 "tartar buildup",
 "roman aqueduct",
 "algorithm",
-"builds endurance"
+"builds endurance",
+"rhodesian ridgeback",
+"b",
+"p vs np",
+"italy",
+"needles"
 ],
 "subjects": [
 "cubism",
@@ -2817,18 +2832,23 @@
 "oral hygiene",
 "roman aqueduct",
 "cloud computing",
-"marathon run"
+"marathon run",
+"congo basin",
+"harmonic minor scale",
+"p vs np problem",
+"italian cuisine",
+"cypress tree"
 ],
 "subtopics": {
 "World History": 19,
 "Business and Trade": 1,
 "Art and Painting": 20,
-"Mathematics": 77,
-"Languages and Alphabets": 25,
+"Mathematics": 78,
+"Languages and Alphabets": 26,
 "Sports and Olympics": 39,
 "Chemistry": 13,
 "Oceans, Rivers and Mountains": 19,
-"Plants and Trees": 25,
+"Plants and Trees": 26,
 "Transport and Vehicles": 26,
 "Currencies and Flags": 19,
 "Everyday Science": 13,
@@ -2836,13 +2856,13 @@
 "Food and Drinks": 26,
 "World Records": 39,
 "Weather and Climate": 26,
-"Music": 19,
+"Music": 20,
 "Architecture and Landmarks": 26,
 "Animals and Wildlife": 26,
 "Human Body": 13,
 "Technology and Computers": 26,
 "Famous Scientists": 19,
-"World Geography": 19,
+"World Geography": 20,
 "Literature and Authors": 19,
 "Mythology": 26,
 "Countries and Capitals": 20,
@@ -2855,13 +2875,13 @@
 "cats": {
 "History": 78,
 "Finance": 1,
-"Pop Culture": 77,
-"Math": 77,
-"Food & Culture": 77,
+"Pop Culture": 78,
+"Math": 78,
+"Food & Culture": 78,
 "Sports": 78,
 "Science": 78,
-"Geography": 77,
-"Nature": 77,
+"Geography": 78,
+"Nature": 78,
 "Technology": 78
 }
 }
