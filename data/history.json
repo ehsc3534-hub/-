@@ -702,7 +702,12 @@
 "c2143931c3c49f641c5f025c6ba2aa7c0113f8fb",
 "8d9dd594bf097861a63401447aa51dfbcce15616",
 "4644ef010ea2025c7c95242feae761aa6376fe1d",
-"bbd99d7b85a0ee5c8b7d55802ef6f3c068b7e009"
+"bbd99d7b85a0ee5c8b7d55802ef6f3c068b7e009",
+"98297a99d9af7640505e6ff5ae9b7aceeec3f52d",
+"bd86ba8f44a585cf7144901ed7c6a26f805f9ce1",
+"1e2c940f4c1fc847ade77cf04fa0ac6df2ea145f",
+"d868038f1fc02a767234beffe4360a8672c7cf7c",
+"133871d3b614a9c0bbf06578841cbaae7e005278"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1407,7 +1412,12 @@
 "Which baroque painter painted 'The Miracles of Saint Mark'?",
 "What did the Transit of Venus across the Sun reveal?",
 "What country is known for flamenco?",
-"Who invented the gas lamp?"
+"Who invented the gas lamp?",
+"What causes zebra stripes?",
+"What causes halitosis?",
+"What ancient structure transported water over long distances?",
+"What did Ada Lovelace pioneer in computing?",
+"What does lactic acid do during a marathon run?"
 ],
 "answers": [
 "picasso",
@@ -2102,7 +2112,12 @@
 "veronese",
 "planet size and distance",
 "spain",
-"edward weston"
+"edward weston",
+"breed difference",
+"tartar buildup",
+"roman aqueduct",
+"algorithm",
+"builds endurance"
 ],
 "subjects": [
 "cubism",
@@ -2797,7 +2812,12 @@
 "baroque painting",
 "astronomical event",
 "spain flamenco",
-"gasoline"
+"gasoline",
+"zebra stripes",
+"oral hygiene",
+"roman aqueduct",
+"cloud computing",
+"marathon run"
 ],
 "subtopics": {
 "World History": 19,
@@ -2805,7 +2825,7 @@
 "Art and Painting": 20,
 "Mathematics": 77,
 "Languages and Alphabets": 25,
-"Sports and Olympics": 38,
+"Sports and Olympics": 39,
 "Chemistry": 13,
 "Oceans, Rivers and Mountains": 19,
 "Plants and Trees": 25,
@@ -2818,30 +2838,30 @@
 "Weather and Climate": 26,
 "Music": 19,
 "Architecture and Landmarks": 26,
-"Animals and Wildlife": 25,
-"Human Body": 12,
-"Technology and Computers": 25,
+"Animals and Wildlife": 26,
+"Human Body": 13,
+"Technology and Computers": 26,
 "Famous Scientists": 19,
 "World Geography": 19,
 "Literature and Authors": 19,
 "Mythology": 26,
 "Countries and Capitals": 20,
 "Movies and Cinema (general)": 19,
-"Ancient Civilizations": 19,
+"Ancient Civilizations": 20,
 "Space and Astronomy": 13,
 "Physics": 13,
 "Biology": 13
 },
 "cats": {
-"History": 77,
+"History": 78,
 "Finance": 1,
 "Pop Culture": 77,
 "Math": 77,
 "Food & Culture": 77,
-"Sports": 77,
-"Science": 77,
+"Sports": 78,
+"Science": 78,
 "Geography": 77,
-"Nature": 76,
-"Technology": 77
+"Nature": 77,
+"Technology": 78
 }
 }
