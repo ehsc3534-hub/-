@@ -687,7 +687,12 @@
 "bf211e9168db04ac43edada32250c73d7830fd3f",
 "304654bc2394d6a489206f628dc66c3beaa0388f",
 "f2b9de82c038d2bb032eb419b1d66aef2a288ef2",
-"62900715e52b71ec03280849baf9ec2d8b2c42f3"
+"62900715e52b71ec03280849baf9ec2d8b2c42f3",
+"a79d2fb84a970fc09dde15fbc3bf0171541c445a",
+"bd27f80fa3a8f917e011fa8ae193f2f01462e5d5",
+"ef624b2e099334f12a6497684d0356989d1e3583",
+"1af8991f233a6f4db07e59b9f42877d1fa0fc830",
+"7d1bba52efbd4ea967ae65f3af57f31a4d254faf"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1377,7 +1382,12 @@
 "What do peacock feathers contain to attract mates?",
 "What is the largest Russian doll ever made?",
 "Which Guggenheim Museum is located in New York City?",
-"What does a dragon boat use its sails for?"
+"What does a dragon boat use its sails for?",
+"What ancient artifact is the Gordion knot attached to?",
+"What number is the sum of in Kakuro's black cells?",
+"What does creme brulee get its name from?",
+"What causes the growth of epiphytes in rainforests?",
+"What sport does Natsaiquio represent in the Olympics?"
 ],
 "answers": [
 "picasso",
@@ -2057,7 +2067,12 @@
 "sudo",
 "12 layers",
 "nyguggenheim",
-"navigate"
+"navigate",
+"kingdom of phrygia",
+"twelve",
+"french word",
+"moisture and humidity",
+"taekwondo"
 ],
 "subjects": [
 "cubism",
@@ -2737,15 +2752,20 @@
 "peacock feather",
 "russian doll",
 "guggenheim museum",
-"dragon boat"
+"dragon boat",
+"gordion knot",
+"kakuro puzzle",
+"crme brle",
+"wet rainforests",
+"natsaiquio"
 ],
 "subtopics": {
 "World History": 19,
 "Business and Trade": 1,
 "Art and Painting": 19,
-"Mathematics": 75,
+"Mathematics": 76,
 "Languages and Alphabets": 25,
-"Sports and Olympics": 37,
+"Sports and Olympics": 38,
 "Chemistry": 13,
 "Oceans, Rivers and Mountains": 19,
 "Plants and Trees": 25,
@@ -2753,9 +2773,9 @@
 "Currencies and Flags": 19,
 "Everyday Science": 13,
 "Famous Inventions": 19,
-"Food and Drinks": 25,
+"Food and Drinks": 26,
 "World Records": 38,
-"Weather and Climate": 25,
+"Weather and Climate": 26,
 "Music": 18,
 "Architecture and Landmarks": 26,
 "Animals and Wildlife": 25,
@@ -2767,21 +2787,21 @@
 "Mythology": 25,
 "Countries and Capitals": 18,
 "Movies and Cinema (general)": 19,
-"Ancient Civilizations": 18,
+"Ancient Civilizations": 19,
 "Space and Astronomy": 12,
 "Physics": 13,
 "Biology": 13
 },
 "cats": {
-"History": 75,
+"History": 76,
 "Finance": 1,
 "Pop Culture": 75,
-"Math": 75,
-"Food & Culture": 75,
-"Sports": 75,
+"Math": 76,
+"Food & Culture": 76,
+"Sports": 76,
 "Science": 76,
 "Geography": 75,
-"Nature": 75,
+"Nature": 76,
 "Technology": 76
 }
 }
