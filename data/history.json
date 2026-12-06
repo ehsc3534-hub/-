@@ -692,7 +692,12 @@
 "bd27f80fa3a8f917e011fa8ae193f2f01462e5d5",
 "ef624b2e099334f12a6497684d0356989d1e3583",
 "1af8991f233a6f4db07e59b9f42877d1fa0fc830",
-"7d1bba52efbd4ea967ae65f3af57f31a4d254faf"
+"7d1bba52efbd4ea967ae65f3af57f31a4d254faf",
+"a14c65e0a13539e968d3994e79f1eef57db2ca29",
+"97c47cc3a5062d4e3fa3c300ab10bcad71eebbc2",
+"4225437c345d1a8c1d7361a08a382d77fa820e4d",
+"148ad1e83b1a6bd7764faba10bda6e5070b59516",
+"99c0a09e48bbd0d5b44ba6cbc0f535577bf1934a"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1387,7 +1392,12 @@
 "What number is the sum of in Kakuro's black cells?",
 "What does creme brulee get its name from?",
 "What causes the growth of epiphytes in rainforests?",
-"What sport does Natsaiquio represent in the Olympics?"
+"What sport does Natsaiquio represent in the Olympics?",
+"What does the Peruvian accordion sound like?",
+"What country was Captain Cook from?",
+"What series of numbers defines Catalan's constant?",
+"What Disney character holds the record for the most Academy Awards?",
+"Who was the Achilles heel of the Trojan War?"
 ],
 "answers": [
 "picasso",
@@ -2072,7 +2082,12 @@
 "twelve",
 "french word",
 "moisture and humidity",
-"taekwondo"
+"taekwondo",
+"sunny",
+"england",
+"erdsborwein constant",
+"mickey mouse",
+"priestess of apollo"
 ],
 "subjects": [
 "cubism",
@@ -2757,13 +2772,18 @@
 "kakuro puzzle",
 "crme brle",
 "wet rainforests",
-"natsaiquio"
+"natsaiquio",
+"peruvian accordion",
+"australian aborigine",
+"catalans constant",
+"walt disney",
+"achilles heel"
 ],
 "subtopics": {
 "World History": 19,
 "Business and Trade": 1,
 "Art and Painting": 19,
-"Mathematics": 76,
+"Mathematics": 77,
 "Languages and Alphabets": 25,
 "Sports and Olympics": 38,
 "Chemistry": 13,
@@ -2774,9 +2794,9 @@
 "Everyday Science": 13,
 "Famous Inventions": 19,
 "Food and Drinks": 26,
-"World Records": 38,
+"World Records": 39,
 "Weather and Climate": 26,
-"Music": 18,
+"Music": 19,
 "Architecture and Landmarks": 26,
 "Animals and Wildlife": 25,
 "Human Body": 12,
@@ -2784,8 +2804,8 @@
 "Famous Scientists": 19,
 "World Geography": 19,
 "Literature and Authors": 19,
-"Mythology": 25,
-"Countries and Capitals": 18,
+"Mythology": 26,
+"Countries and Capitals": 19,
 "Movies and Cinema (general)": 19,
 "Ancient Civilizations": 19,
 "Space and Astronomy": 12,
@@ -2795,12 +2815,12 @@
 "cats": {
 "History": 76,
 "Finance": 1,
-"Pop Culture": 75,
-"Math": 76,
-"Food & Culture": 76,
-"Sports": 76,
+"Pop Culture": 76,
+"Math": 77,
+"Food & Culture": 77,
+"Sports": 77,
 "Science": 76,
-"Geography": 75,
+"Geography": 76,
 "Nature": 76,
 "Technology": 76
 }
