@@ -697,7 +697,12 @@
 "97c47cc3a5062d4e3fa3c300ab10bcad71eebbc2",
 "4225437c345d1a8c1d7361a08a382d77fa820e4d",
 "148ad1e83b1a6bd7764faba10bda6e5070b59516",
-"99c0a09e48bbd0d5b44ba6cbc0f535577bf1934a"
+"99c0a09e48bbd0d5b44ba6cbc0f535577bf1934a",
+"f71f2f5fcea3f7a5c4c88605cf771ad1d4bdec4f",
+"c2143931c3c49f641c5f025c6ba2aa7c0113f8fb",
+"8d9dd594bf097861a63401447aa51dfbcce15616",
+"4644ef010ea2025c7c95242feae761aa6376fe1d",
+"bbd99d7b85a0ee5c8b7d55802ef6f3c068b7e009"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1397,7 +1402,12 @@
 "What country was Captain Cook from?",
 "What series of numbers defines Catalan's constant?",
 "What Disney character holds the record for the most Academy Awards?",
-"Who was the Achilles heel of the Trojan War?"
+"Who was the Achilles heel of the Trojan War?",
+"What type of railway line is the Trans-Siberian Railway?",
+"Which baroque painter painted 'The Miracles of Saint Mark'?",
+"What did the Transit of Venus across the Sun reveal?",
+"What country is known for flamenco?",
+"Who invented the gas lamp?"
 ],
 "answers": [
 "picasso",
@@ -2087,7 +2097,12 @@
 "england",
 "erdsborwein constant",
 "mickey mouse",
-"priestess of apollo"
+"priestess of apollo",
+"longdistance",
+"veronese",
+"planet size and distance",
+"spain",
+"edward weston"
 ],
 "subjects": [
 "cubism",
@@ -2777,22 +2792,27 @@
 "australian aborigine",
 "catalans constant",
 "walt disney",
-"achilles heel"
+"achilles heel",
+"railway line",
+"baroque painting",
+"astronomical event",
+"spain flamenco",
+"gasoline"
 ],
 "subtopics": {
 "World History": 19,
 "Business and Trade": 1,
-"Art and Painting": 19,
+"Art and Painting": 20,
 "Mathematics": 77,
 "Languages and Alphabets": 25,
 "Sports and Olympics": 38,
 "Chemistry": 13,
 "Oceans, Rivers and Mountains": 19,
 "Plants and Trees": 25,
-"Transport and Vehicles": 25,
+"Transport and Vehicles": 26,
 "Currencies and Flags": 19,
 "Everyday Science": 13,
-"Famous Inventions": 19,
+"Famous Inventions": 20,
 "Food and Drinks": 26,
 "World Records": 39,
 "Weather and Climate": 26,
@@ -2805,23 +2825,23 @@
 "World Geography": 19,
 "Literature and Authors": 19,
 "Mythology": 26,
-"Countries and Capitals": 19,
+"Countries and Capitals": 20,
 "Movies and Cinema (general)": 19,
 "Ancient Civilizations": 19,
-"Space and Astronomy": 12,
+"Space and Astronomy": 13,
 "Physics": 13,
 "Biology": 13
 },
 "cats": {
-"History": 76,
+"History": 77,
 "Finance": 1,
-"Pop Culture": 76,
+"Pop Culture": 77,
 "Math": 77,
 "Food & Culture": 77,
 "Sports": 77,
-"Science": 76,
-"Geography": 76,
+"Science": 77,
+"Geography": 77,
 "Nature": 76,
-"Technology": 76
+"Technology": 77
 }
 }
