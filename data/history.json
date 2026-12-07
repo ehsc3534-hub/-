@@ -712,7 +712,12 @@
 "a7e99029d1a43581e974baec9d29bc56e7480a03",
 "2c4656774cefdbc934c6276ec5a18fbdfe8b5e05",
 "2de32a3cd4a343ada7beaebdef9705ef6206bacb",
-"5d87a79aa34636070186c12bcfc6eeac1c3b2600"
+"5d87a79aa34636070186c12bcfc6eeac1c3b2600",
+"7e7011a34c7023611bcd67ceaa4568a4e1e86e50",
+"e5a8da7b36103232e4ca1993890a4ca0e2d12f40",
+"62c6b3a63dcfb1a8e5fd133b8f4d3054351a5fdb",
+"b1e0e487b30639d60a8bd5ecba4e737fd42eed7b",
+"0d306183a3e348ecdd1f7f05a3a00eb3d2e9a4df"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1427,7 +1432,12 @@
 "What note does the harmonic minor scale end on?",
 "What problem asks if all NP problems are also P problems?",
 "What does pasta sauce originate from?",
-"What part of the cypress tree is known for its sharp, stiff leaves?"
+"What part of the cypress tree is known for its sharp, stiff leaves?",
+"What holds the current record for the highest helium balloon flight?",
+"What passes on mitochondrial traits?",
+"What ice hockey team uses the Czech alphabet?",
+"What does a neural network do?",
+"What is the base angle of an equilateral triangle?"
 ],
 "answers": [
 "picasso",
@@ -2132,7 +2142,12 @@
 "b",
 "p vs np",
 "italy",
-"needles"
+"needles",
+"30 km",
+"maternal inheritance",
+"d",
+"processes data",
+"60"
 ],
 "subjects": [
 "cubism",
@@ -2837,14 +2852,19 @@
 "harmonic minor scale",
 "p vs np problem",
 "italian cuisine",
-"cypress tree"
+"cypress tree",
+"space elevator",
+"mitochondrial inheritance",
+"ice hockey team",
+"artificial intelligence",
+"pyramid structure"
 ],
 "subtopics": {
 "World History": 19,
 "Business and Trade": 1,
 "Art and Painting": 20,
-"Mathematics": 78,
-"Languages and Alphabets": 26,
+"Mathematics": 79,
+"Languages and Alphabets": 27,
 "Sports and Olympics": 39,
 "Chemistry": 13,
 "Oceans, Rivers and Mountains": 19,
@@ -2854,13 +2874,13 @@
 "Everyday Science": 13,
 "Famous Inventions": 20,
 "Food and Drinks": 26,
-"World Records": 39,
+"World Records": 40,
 "Weather and Climate": 26,
 "Music": 20,
 "Architecture and Landmarks": 26,
 "Animals and Wildlife": 26,
 "Human Body": 13,
-"Technology and Computers": 26,
+"Technology and Computers": 27,
 "Famous Scientists": 19,
 "World Geography": 20,
 "Literature and Authors": 19,
@@ -2870,18 +2890,18 @@
 "Ancient Civilizations": 20,
 "Space and Astronomy": 13,
 "Physics": 13,
-"Biology": 13
+"Biology": 14
 },
 "cats": {
 "History": 78,
 "Finance": 1,
 "Pop Culture": 78,
-"Math": 78,
-"Food & Culture": 78,
-"Sports": 78,
-"Science": 78,
+"Math": 79,
+"Food & Culture": 79,
+"Sports": 79,
+"Science": 79,
 "Geography": 78,
 "Nature": 78,
-"Technology": 78
+"Technology": 79
 }
 }
