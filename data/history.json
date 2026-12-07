@@ -722,7 +722,12 @@
 "b3e898977d452e174c04e0750d6fad51bb8fc802",
 "52188715c73e02d6b2cad07c5078ba8a5c6a2e17",
 "2cb7a8841b2edce30f849c1e8adcd5636c1bd661",
-"121939c09e998513e24030a269d6102b74bccb73"
+"121939c09e998513e24030a269d6102b74bccb73",
+"67c24bf977176a8049eec0cd6b828fc7848858da",
+"135f80b3ec82a0a555cbe42098198d655a9c986e",
+"17d01cd9ab6d9e4df1c8c66537a185a64fcee623",
+"a77081e44897aa862b2e2892ab388245ed047b60",
+"ca6b32bf48b0f092fb502fd11d04ad2b3086b961"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1447,7 +1452,12 @@
 "What did John von Neumann contribute to computing??",
 "What science fiction film features a matrix?",
 "Which Won Note has the highest denomination in Japan?",
-"What type of vehicle is used for black cabs in London?"
+"What type of vehicle is used for black cabs in London?",
+"What element is unicorn horn made of?",
+"What is the diet of flying squirrels?",
+"What forms iodine crystals?",
+"What formation marks the end of the Great Ocean Road?",
+"Who wrote 'Huck Finn'?"
 ],
 "answers": [
 "picasso",
@@ -2162,7 +2172,12 @@
 "eniac",
 "the matrix",
 "won 10000",
-"taxi"
+"taxi",
+"copper",
+"omnivorous",
+"iodine monocrystals",
+"bolam lighthouse",
+"mark twain"
 ],
 "subjects": [
 "cubism",
@@ -2877,7 +2892,12 @@
 "john von neumann",
 "matrix",
 "won note",
-"london taxi"
+"london taxi",
+"unicorn horn",
+"flying squirrel",
+"iodine crystals",
+"great ocean road",
+"huck finn adventure"
 ],
 "subtopics": {
 "World History": 19,
@@ -2886,8 +2906,8 @@
 "Mathematics": 79,
 "Languages and Alphabets": 27,
 "Sports and Olympics": 39,
-"Chemistry": 13,
-"Oceans, Rivers and Mountains": 19,
+"Chemistry": 14,
+"Oceans, Rivers and Mountains": 20,
 "Plants and Trees": 26,
 "Transport and Vehicles": 27,
 "Currencies and Flags": 20,
@@ -2898,13 +2918,13 @@
 "Weather and Climate": 27,
 "Music": 20,
 "Architecture and Landmarks": 26,
-"Animals and Wildlife": 26,
+"Animals and Wildlife": 27,
 "Human Body": 13,
 "Technology and Computers": 27,
 "Famous Scientists": 20,
 "World Geography": 20,
-"Literature and Authors": 19,
-"Mythology": 26,
+"Literature and Authors": 20,
+"Mythology": 27,
 "Countries and Capitals": 20,
 "Movies and Cinema (general)": 20,
 "Ancient Civilizations": 20,
@@ -2915,13 +2935,13 @@
 "cats": {
 "History": 79,
 "Finance": 1,
-"Pop Culture": 79,
+"Pop Culture": 80,
 "Math": 79,
-"Food & Culture": 79,
+"Food & Culture": 80,
 "Sports": 79,
-"Science": 79,
-"Geography": 79,
-"Nature": 79,
+"Science": 80,
+"Geography": 80,
+"Nature": 80,
 "Technology": 80
 }
 }
