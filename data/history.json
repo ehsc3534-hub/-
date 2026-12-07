@@ -732,7 +732,12 @@
 "5f42a15ebec90452c4a33370a1880dc1e9e22c6d",
 "2c25e75832d1cff1275981661e762025c7451771",
 "f8545bda2de24e763b46fb43ce203cbe92f66f63",
-"b980061bcd074690a5b19e7a66d259923464bed9"
+"b980061bcd074690a5b19e7a66d259923464bed9",
+"415526765a9695306009e1273195872b800fa8e6",
+"6498005a9798af4547ae1ae5e08009b929001d5b",
+"b8517e4699c9fadbd8b5701989f95f7c1b251864",
+"be8736e90a67c488f9fe697dd0033f5ae5c9d1ef",
+"fcd86446e953972b6052267206ea89c874e8afbc"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1467,7 +1472,12 @@
 "What rowing event is named after Cicero?",
 "What are Cartesian coordinates used for?",
 "What does a barometer measure in the atmosphere?",
-"What is written in Fei Di's calligraphy?"
+"What is written in Fei Di's calligraphy?",
+"What do sunflowers turn to face the sun?",
+"What type of structure is a zoroastrian fire temple?",
+"How many floors does the Petronas Towers have?",
+"Who developed the Moscow Puzzles?",
+"What currency is often symbolized by a guilder image?"
 ],
 "answers": [
 "picasso",
@@ -2192,7 +2202,12 @@
 "coxless pair",
 "plotting points",
 "air pressure",
-"chinese characters"
+"chinese characters",
+"sunlight",
+"fire altar",
+"88",
+"alexandr pushkin",
+"dutch guilder"
 ],
 "subjects": [
 "cubism",
@@ -2917,27 +2932,32 @@
 "cicero rowing",
 "descartes coordinates",
 "barometer",
-"chinese calligraphy"
+"chinese calligraphy",
+"sunflowers",
+"zoroastrian fire temple",
+"petronas towers",
+"egyptian geometry",
+"guilder image"
 ],
 "subtopics": {
 "World History": 20,
 "Business and Trade": 1,
 "Art and Painting": 21,
-"Mathematics": 80,
+"Mathematics": 81,
 "Languages and Alphabets": 27,
 "Sports and Olympics": 40,
 "Chemistry": 14,
 "Oceans, Rivers and Mountains": 20,
-"Plants and Trees": 26,
+"Plants and Trees": 27,
 "Transport and Vehicles": 27,
-"Currencies and Flags": 20,
+"Currencies and Flags": 21,
 "Everyday Science": 14,
 "Famous Inventions": 20,
 "Food and Drinks": 26,
 "World Records": 40,
 "Weather and Climate": 27,
 "Music": 20,
-"Architecture and Landmarks": 26,
+"Architecture and Landmarks": 27,
 "Animals and Wildlife": 27,
 "Human Body": 13,
 "Technology and Computers": 27,
@@ -2947,21 +2967,21 @@
 "Mythology": 27,
 "Countries and Capitals": 20,
 "Movies and Cinema (general)": 20,
-"Ancient Civilizations": 20,
+"Ancient Civilizations": 21,
 "Space and Astronomy": 13,
 "Physics": 13,
 "Biology": 14
 },
 "cats": {
-"History": 80,
+"History": 81,
 "Finance": 1,
 "Pop Culture": 81,
-"Math": 80,
+"Math": 81,
 "Food & Culture": 80,
 "Sports": 80,
 "Science": 81,
-"Geography": 80,
-"Nature": 80,
-"Technology": 80
+"Geography": 81,
+"Nature": 81,
+"Technology": 81
 }
 }
