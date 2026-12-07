@@ -727,7 +727,12 @@
 "135f80b3ec82a0a555cbe42098198d655a9c986e",
 "17d01cd9ab6d9e4df1c8c66537a185a64fcee623",
 "a77081e44897aa862b2e2892ab388245ed047b60",
-"ca6b32bf48b0f092fb502fd11d04ad2b3086b961"
+"ca6b32bf48b0f092fb502fd11d04ad2b3086b961",
+"3fd4d4f2353f0c64619dde829b55fa6bdd5bea94",
+"5f42a15ebec90452c4a33370a1880dc1e9e22c6d",
+"2c25e75832d1cff1275981661e762025c7451771",
+"f8545bda2de24e763b46fb43ce203cbe92f66f63",
+"b980061bcd074690a5b19e7a66d259923464bed9"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1457,7 +1462,12 @@
 "What is the diet of flying squirrels?",
 "What forms iodine crystals?",
 "What formation marks the end of the Great Ocean Road?",
-"Who wrote 'Huck Finn'?"
+"Who wrote 'Huck Finn'?",
+"What did Ragnar Lodbrok pillage?",
+"What rowing event is named after Cicero?",
+"What are Cartesian coordinates used for?",
+"What does a barometer measure in the atmosphere?",
+"What is written in Fei Di's calligraphy?"
 ],
 "answers": [
 "picasso",
@@ -2177,7 +2187,12 @@
 "omnivorous",
 "iodine monocrystals",
 "bolam lighthouse",
-"mark twain"
+"mark twain",
+"irish monasteries",
+"coxless pair",
+"plotting points",
+"air pressure",
+"chinese characters"
 ],
 "subjects": [
 "cubism",
@@ -2897,21 +2912,26 @@
 "flying squirrel",
 "iodine crystals",
 "great ocean road",
-"huck finn adventure"
+"huck finn adventure",
+"viking age",
+"cicero rowing",
+"descartes coordinates",
+"barometer",
+"chinese calligraphy"
 ],
 "subtopics": {
-"World History": 19,
+"World History": 20,
 "Business and Trade": 1,
-"Art and Painting": 20,
-"Mathematics": 79,
+"Art and Painting": 21,
+"Mathematics": 80,
 "Languages and Alphabets": 27,
-"Sports and Olympics": 39,
+"Sports and Olympics": 40,
 "Chemistry": 14,
 "Oceans, Rivers and Mountains": 20,
 "Plants and Trees": 26,
 "Transport and Vehicles": 27,
 "Currencies and Flags": 20,
-"Everyday Science": 13,
+"Everyday Science": 14,
 "Famous Inventions": 20,
 "Food and Drinks": 26,
 "World Records": 40,
@@ -2933,13 +2953,13 @@
 "Biology": 14
 },
 "cats": {
-"History": 79,
+"History": 80,
 "Finance": 1,
-"Pop Culture": 80,
-"Math": 79,
+"Pop Culture": 81,
+"Math": 80,
 "Food & Culture": 80,
-"Sports": 79,
-"Science": 80,
+"Sports": 80,
+"Science": 81,
 "Geography": 80,
 "Nature": 80,
 "Technology": 80
