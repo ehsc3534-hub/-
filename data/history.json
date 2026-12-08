@@ -767,7 +767,12 @@
 "6dbac6a7c23c0e1adf3136264fa9d6a162d5a973",
 "b9249037745b840cf093cb45d6088366df9e4d16",
 "3fb36623fb2dec2b2f36ffb4f336a1e1a9212579",
-"e820b6f082c73ff8be7678b82e1d354e8c2bcfd1"
+"e820b6f082c73ff8be7678b82e1d354e8c2bcfd1",
+"fe4f51cbd20058ff238e59ecca361da8bd377d26",
+"c4b174a3e4dcd25826930f7949b2c302b0070ed0",
+"5d3521192886019d3b2a11ca1fa34dbb144dffba",
+"bbd077b533fbfa7940dc9cd15d29982c559c7401",
+"f01a5b9ddcb881f2d5130dd01543dfd7f5f9250c"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1537,7 +1542,12 @@
 "What did the Nazca Lines depict?",
 "What type of wind does a weather vane indicate?",
 "What ingredient is amaretto flavored with?",
-"What does AI stand for?"
+"What does AI stand for?",
+"What playwright wrote 'Tragedy of Macbeth'??",
+"What mountain ranges surround Kilimanjaro Peak?",
+"What causes rounding errors in floating point arithmetic?",
+"Who attempted to build a tower reaching what?",
+"What does a photon have in its rest frame?"
 ],
 "answers": [
 "picasso",
@@ -2297,7 +2307,12 @@
 "animals and plants",
 "west wind",
 "almonds",
-"ai"
+"ai",
+"william shakespeare",
+"african",
+"precision limits",
+"hebrews",
+"no mass"
 ],
 "subjects": [
 "cubism",
@@ -3057,17 +3072,22 @@
 "peru nazca lines",
 "weather vane",
 "amaretto",
-"ai language"
+"ai language",
+"screenplay",
+"kilimanjaro peak",
+"rounding errors",
+"nimrods tower",
+"special relativity"
 ],
 "subtopics": {
 "World History": 21,
 "Business and Trade": 1,
 "Art and Painting": 21,
-"Mathematics": 84,
+"Mathematics": 85,
 "Languages and Alphabets": 28,
 "Sports and Olympics": 42,
 "Chemistry": 14,
-"Oceans, Rivers and Mountains": 21,
+"Oceans, Rivers and Mountains": 22,
 "Plants and Trees": 28,
 "Transport and Vehicles": 28,
 "Currencies and Flags": 21,
@@ -3084,23 +3104,23 @@
 "Famous Scientists": 21,
 "World Geography": 21,
 "Literature and Authors": 21,
-"Mythology": 28,
+"Mythology": 29,
 "Countries and Capitals": 21,
-"Movies and Cinema (general)": 21,
+"Movies and Cinema (general)": 22,
 "Ancient Civilizations": 21,
 "Space and Astronomy": 14,
-"Physics": 14,
+"Physics": 15,
 "Biology": 14
 },
 "cats": {
 "History": 84,
 "Finance": 1,
-"Pop Culture": 84,
-"Math": 84,
-"Food & Culture": 84,
+"Pop Culture": 85,
+"Math": 85,
+"Food & Culture": 85,
 "Sports": 84,
-"Science": 84,
-"Geography": 84,
+"Science": 85,
+"Geography": 85,
 "Nature": 84,
 "Technology": 85
 }
