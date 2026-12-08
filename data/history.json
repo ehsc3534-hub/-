@@ -747,7 +747,12 @@
 "8d277d0b7401bb79162aaaa100e4dab21c416417",
 "a3daf8c7ebb1a96c14761c8cf970c936f2e1f6d8",
 "8360da0e9118eac508d4d26fb030e9256acf0dff",
-"1023c67b074219288affab2ed97fb8e86c222592"
+"1023c67b074219288affab2ed97fb8e86c222592",
+"5b7a87a5d198aa23407cee231d6bec8b3b6534e8",
+"49c76ca8a3912c7bc204521293c6f1d7d0012355",
+"e1e3abc852f9e381967fc38f013ef55b708bd850",
+"ffb488472dce98bb57af148c6d0be4f1da570961",
+"3cfb396466846a752cb0541bf7734d6be468de4d"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1497,7 +1502,12 @@
 "What case is used for Russian adjectives before nouns?",
 "What creates the Northern Lights dance?",
 "Who created the Dada art movement?",
-"What famous landmark stands at the confluence of the Thames and which other river?"
+"What famous landmark stands at the confluence of the Thames and which other river?",
+"What do rear wheels on trucks do?",
+"What do Amazonian monkeys use their tails for?",
+"Which NBA team did Kobe Bryant play for?",
+"What does the body's largest organ have as its main function?",
+"Where do crayfish live in freshwater?"
 ],
 "answers": [
 "picasso",
@@ -2237,7 +2247,12 @@
 "genitive",
 "wind",
 "dadaists",
-"bridge of london"
+"bridge of london",
+"carry load",
+"balancing",
+"la lakers",
+"regulation",
+"rivers"
 ],
 "subjects": [
 "cubism",
@@ -2977,7 +2992,12 @@
 "russian grammar",
 "northern lights dance",
 "dada art",
-"thames river"
+"thames river",
+"autofac",
+"amazonian monkey",
+"kobe bryant",
+"carnival",
+"crayfish habitat"
 ],
 "subtopics": {
 "World History": 21,
@@ -2985,21 +3005,21 @@
 "Art and Painting": 21,
 "Mathematics": 82,
 "Languages and Alphabets": 28,
-"Sports and Olympics": 41,
+"Sports and Olympics": 42,
 "Chemistry": 14,
 "Oceans, Rivers and Mountains": 21,
 "Plants and Trees": 28,
-"Transport and Vehicles": 27,
+"Transport and Vehicles": 28,
 "Currencies and Flags": 21,
 "Everyday Science": 14,
-"Famous Inventions": 20,
+"Famous Inventions": 21,
 "Food and Drinks": 27,
 "World Records": 41,
 "Weather and Climate": 27,
 "Music": 20,
 "Architecture and Landmarks": 27,
-"Animals and Wildlife": 27,
-"Human Body": 13,
+"Animals and Wildlife": 28,
+"Human Body": 14,
 "Technology and Computers": 27,
 "Famous Scientists": 20,
 "World Geography": 20,
@@ -3013,15 +3033,15 @@
 "Biology": 14
 },
 "cats": {
-"History": 82,
+"History": 83,
 "Finance": 1,
 "Pop Culture": 82,
 "Math": 82,
 "Food & Culture": 82,
-"Sports": 82,
-"Science": 82,
+"Sports": 83,
+"Science": 83,
 "Geography": 82,
-"Nature": 82,
-"Technology": 81
+"Nature": 83,
+"Technology": 82
 }
 }
