@@ -742,7 +742,12 @@
 "2abf195f76cf706f198297867e7336067083018f",
 "8c3d3062310290ef61649f0808507d43bbe0b917",
 "4c3bfbd6eb4b278f7e5f0fe6e8ad43c74d0c71fd",
-"d7f67e472f2194483c52f37c1197e437a451b596"
+"d7f67e472f2194483c52f37c1197e437a451b596",
+"7abf981a8fb2d726c15ba717bed2c02afe963ab8",
+"8d277d0b7401bb79162aaaa100e4dab21c416417",
+"a3daf8c7ebb1a96c14761c8cf970c936f2e1f6d8",
+"8360da0e9118eac508d4d26fb030e9256acf0dff",
+"1023c67b074219288affab2ed97fb8e86c222592"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1487,7 +1492,12 @@
 "What ingredient is in pop rock candy?",
 "What does an evergreen leaf do in winter?",
 "What disease did Columbus bring to the Americas?",
-"What does one kilogram equal to in SI units?"
+"What does one kilogram equal to in SI units?",
+"What causes galactic rotation?",
+"What case is used for Russian adjectives before nouns?",
+"What creates the Northern Lights dance?",
+"Who created the Dada art movement?",
+"What famous landmark stands at the confluence of the Thames and which other river?"
 ],
 "answers": [
 "picasso",
@@ -2222,7 +2232,12 @@
 "chocolate",
 "stay green",
 "pestilence",
-"a platinumiridium cylinder"
+"a platinumiridium cylinder",
+"gravity",
+"genitive",
+"wind",
+"dadaists",
+"bridge of london"
 ],
 "subjects": [
 "cubism",
@@ -2957,24 +2972,29 @@
 "pop rock",
 "evergreen leaf",
 "columbian exchange",
-"kilogram definition"
+"kilogram definition",
+"galactic rotation",
+"russian grammar",
+"northern lights dance",
+"dada art",
+"thames river"
 ],
 "subtopics": {
 "World History": 21,
 "Business and Trade": 1,
 "Art and Painting": 21,
 "Mathematics": 82,
-"Languages and Alphabets": 27,
+"Languages and Alphabets": 28,
 "Sports and Olympics": 41,
 "Chemistry": 14,
-"Oceans, Rivers and Mountains": 20,
+"Oceans, Rivers and Mountains": 21,
 "Plants and Trees": 28,
 "Transport and Vehicles": 27,
 "Currencies and Flags": 21,
 "Everyday Science": 14,
 "Famous Inventions": 20,
 "Food and Drinks": 27,
-"World Records": 40,
+"World Records": 41,
 "Weather and Climate": 27,
 "Music": 20,
 "Architecture and Landmarks": 27,
@@ -2983,24 +3003,24 @@
 "Technology and Computers": 27,
 "Famous Scientists": 20,
 "World Geography": 20,
-"Literature and Authors": 20,
+"Literature and Authors": 21,
 "Mythology": 27,
 "Countries and Capitals": 20,
 "Movies and Cinema (general)": 20,
 "Ancient Civilizations": 21,
 "Space and Astronomy": 13,
-"Physics": 13,
+"Physics": 14,
 "Biology": 14
 },
 "cats": {
 "History": 82,
 "Finance": 1,
-"Pop Culture": 81,
+"Pop Culture": 82,
 "Math": 82,
-"Food & Culture": 81,
-"Sports": 81,
-"Science": 81,
-"Geography": 81,
+"Food & Culture": 82,
+"Sports": 82,
+"Science": 82,
+"Geography": 82,
 "Nature": 82,
 "Technology": 81
 }
