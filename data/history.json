@@ -762,7 +762,12 @@
 "a19b6f51df0ba01c869e40aa36e4beb41c1c8b2b",
 "3d52f769c054e21967b5d5ea32d0014cd6303bb9",
 "a90ec68e4a5cd1f1607023ebc52e5830b75ad11b",
-"6fca8f7ebf157b8675809ba08248cb2edb0fa587"
+"6fca8f7ebf157b8675809ba08248cb2edb0fa587",
+"3483a177aa66c2d0e2b678ef7e707aebd2e70038",
+"6dbac6a7c23c0e1adf3136264fa9d6a162d5a973",
+"b9249037745b840cf093cb45d6088366df9e4d16",
+"3fb36623fb2dec2b2f36ffb4f336a1e1a9212579",
+"e820b6f082c73ff8be7678b82e1d354e8c2bcfd1"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1527,7 +1532,12 @@
 "Who discovered the X-ray?",
 "What war film stars an American football player?",
 "What are binary trees used for in computing?",
-"What ancient structure features scarab beetle motifs in its architecture?"
+"What ancient structure features scarab beetle motifs in its architecture?",
+"How many Super Bowls has the Buffalo Bills won?",
+"What did the Nazca Lines depict?",
+"What type of wind does a weather vane indicate?",
+"What ingredient is amaretto flavored with?",
+"What does AI stand for?"
 ],
 "answers": [
 "picasso",
@@ -2282,7 +2292,12 @@
 "roentgen",
 "platoon",
 "data structures",
-"pyramid of giza"
+"pyramid of giza",
+"0",
+"animals and plants",
+"west wind",
+"almonds",
+"ai"
 ],
 "subjects": [
 "cubism",
@@ -3037,7 +3052,12 @@
 "viktor mansfield",
 "war film",
 "binary tree",
-"pharaoh scarab beetle"
+"pharaoh scarab beetle",
+"super bowl",
+"peru nazca lines",
+"weather vane",
+"amaretto",
+"ai language"
 ],
 "subtopics": {
 "World History": 21,
@@ -3053,16 +3073,16 @@
 "Currencies and Flags": 21,
 "Everyday Science": 14,
 "Famous Inventions": 21,
-"Food and Drinks": 27,
-"World Records": 41,
-"Weather and Climate": 27,
+"Food and Drinks": 28,
+"World Records": 42,
+"Weather and Climate": 28,
 "Music": 21,
 "Architecture and Landmarks": 28,
 "Animals and Wildlife": 28,
 "Human Body": 14,
-"Technology and Computers": 28,
+"Technology and Computers": 29,
 "Famous Scientists": 21,
-"World Geography": 20,
+"World Geography": 21,
 "Literature and Authors": 21,
 "Mythology": 28,
 "Countries and Capitals": 21,
@@ -3077,11 +3097,11 @@
 "Finance": 1,
 "Pop Culture": 84,
 "Math": 84,
-"Food & Culture": 83,
-"Sports": 83,
+"Food & Culture": 84,
+"Sports": 84,
 "Science": 84,
-"Geography": 83,
-"Nature": 83,
-"Technology": 84
+"Geography": 84,
+"Nature": 84,
+"Technology": 85
 }
 }
