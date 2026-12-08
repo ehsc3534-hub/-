@@ -757,7 +757,12 @@
 "c96546929b10dc95dda2a82fb266cf91b0456961",
 "786bd5e91e82f9234b665075e85e1bba222e933b",
 "9e286cbe2c4280678c6b23c74180e28ee936f92b",
-"f37398f6a1152babae954438867963d37bfa33b1"
+"f37398f6a1152babae954438867963d37bfa33b1",
+"1d98c18abd070855cc8186aba24513e35944c72c",
+"a19b6f51df0ba01c869e40aa36e4beb41c1c8b2b",
+"3d52f769c054e21967b5d5ea32d0014cd6303bb9",
+"a90ec68e4a5cd1f1607023ebc52e5830b75ad11b",
+"6fca8f7ebf157b8675809ba08248cb2edb0fa587"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1517,7 +1522,12 @@
 "What did the Valkyries do during battles?",
 "What shapes make up an Apollonian gasket?",
 "What type of batteries are used in smart lights?",
-"Which British folk song features a chorus of 'Oh,_deeply_in_your_hearts'?"
+"Which British folk song features a chorus of 'Oh,_deeply_in_your_hearts'?",
+"Which jovian moon has an orbital period less than 10 Earth days?",
+"Who discovered the X-ray?",
+"What war film stars an American football player?",
+"What are binary trees used for in computing?",
+"What ancient structure features scarab beetle motifs in its architecture?"
 ],
 "answers": [
 "picasso",
@@ -2267,7 +2277,12 @@
 "select warriors",
 "spheres and circles",
 "aa",
-"dannywalker"
+"dannywalker",
+"io",
+"roentgen",
+"platoon",
+"data structures",
+"pyramid of giza"
 ],
 "subjects": [
 "cubism",
@@ -3017,13 +3032,18 @@
 "valkyrie battle",
 "apollonian gasket",
 "smart home",
-"british folk song"
+"british folk song",
+"jovian moons",
+"viktor mansfield",
+"war film",
+"binary tree",
+"pharaoh scarab beetle"
 ],
 "subtopics": {
 "World History": 21,
 "Business and Trade": 1,
 "Art and Painting": 21,
-"Mathematics": 83,
+"Mathematics": 84,
 "Languages and Alphabets": 28,
 "Sports and Olympics": 42,
 "Chemistry": 14,
@@ -3037,31 +3057,31 @@
 "World Records": 41,
 "Weather and Climate": 27,
 "Music": 21,
-"Architecture and Landmarks": 27,
+"Architecture and Landmarks": 28,
 "Animals and Wildlife": 28,
 "Human Body": 14,
 "Technology and Computers": 28,
-"Famous Scientists": 20,
+"Famous Scientists": 21,
 "World Geography": 20,
 "Literature and Authors": 21,
 "Mythology": 28,
 "Countries and Capitals": 21,
-"Movies and Cinema (general)": 20,
+"Movies and Cinema (general)": 21,
 "Ancient Civilizations": 21,
-"Space and Astronomy": 13,
+"Space and Astronomy": 14,
 "Physics": 14,
 "Biology": 14
 },
 "cats": {
-"History": 83,
+"History": 84,
 "Finance": 1,
-"Pop Culture": 83,
-"Math": 83,
+"Pop Culture": 84,
+"Math": 84,
 "Food & Culture": 83,
 "Sports": 83,
-"Science": 83,
+"Science": 84,
 "Geography": 83,
 "Nature": 83,
-"Technology": 83
+"Technology": 84
 }
 }
