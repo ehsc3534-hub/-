@@ -752,7 +752,12 @@
 "49c76ca8a3912c7bc204521293c6f1d7d0012355",
 "e1e3abc852f9e381967fc38f013ef55b708bd850",
 "ffb488472dce98bb57af148c6d0be4f1da570961",
-"3cfb396466846a752cb0541bf7734d6be468de4d"
+"3cfb396466846a752cb0541bf7734d6be468de4d",
+"065bfdfc61f36153bd662aa1df3cce92ceb8cb2b",
+"c96546929b10dc95dda2a82fb266cf91b0456961",
+"786bd5e91e82f9234b665075e85e1bba222e933b",
+"9e286cbe2c4280678c6b23c74180e28ee936f92b",
+"f37398f6a1152babae954438867963d37bfa33b1"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1507,7 +1512,12 @@
 "What do Amazonian monkeys use their tails for?",
 "Which NBA team did Kobe Bryant play for?",
 "What does the body's largest organ have as its main function?",
-"Where do crayfish live in freshwater?"
+"Where do crayfish live in freshwater?",
+"Which country's pyramids are the oldest?",
+"What did the Valkyries do during battles?",
+"What shapes make up an Apollonian gasket?",
+"What type of batteries are used in smart lights?",
+"Which British folk song features a chorus of 'Oh,_deeply_in_your_hearts'?"
 ],
 "answers": [
 "picasso",
@@ -2252,7 +2262,12 @@
 "balancing",
 "la lakers",
 "regulation",
-"rivers"
+"rivers",
+"egypt",
+"select warriors",
+"spheres and circles",
+"aa",
+"dannywalker"
 ],
 "subjects": [
 "cubism",
@@ -2997,13 +3012,18 @@
 "amazonian monkey",
 "kobe bryant",
 "carnival",
-"crayfish habitat"
+"crayfish habitat",
+"giza pyramids",
+"valkyrie battle",
+"apollonian gasket",
+"smart home",
+"british folk song"
 ],
 "subtopics": {
 "World History": 21,
 "Business and Trade": 1,
 "Art and Painting": 21,
-"Mathematics": 82,
+"Mathematics": 83,
 "Languages and Alphabets": 28,
 "Sports and Olympics": 42,
 "Chemistry": 14,
@@ -3016,16 +3036,16 @@
 "Food and Drinks": 27,
 "World Records": 41,
 "Weather and Climate": 27,
-"Music": 20,
+"Music": 21,
 "Architecture and Landmarks": 27,
 "Animals and Wildlife": 28,
 "Human Body": 14,
-"Technology and Computers": 27,
+"Technology and Computers": 28,
 "Famous Scientists": 20,
 "World Geography": 20,
 "Literature and Authors": 21,
-"Mythology": 27,
-"Countries and Capitals": 20,
+"Mythology": 28,
+"Countries and Capitals": 21,
 "Movies and Cinema (general)": 20,
 "Ancient Civilizations": 21,
 "Space and Astronomy": 13,
@@ -3035,13 +3055,13 @@
 "cats": {
 "History": 83,
 "Finance": 1,
-"Pop Culture": 82,
-"Math": 82,
-"Food & Culture": 82,
+"Pop Culture": 83,
+"Math": 83,
+"Food & Culture": 83,
 "Sports": 83,
 "Science": 83,
-"Geography": 82,
+"Geography": 83,
 "Nature": 83,
-"Technology": 82
+"Technology": 83
 }
 }
