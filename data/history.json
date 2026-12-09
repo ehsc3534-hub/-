@@ -777,7 +777,12 @@
 "529bb8e256c007fc1dc81e7b144e98cd08f7ea7a",
 "b86c691610d0188c3a5b832bf1c99e7277a5b6c5",
 "568d8dc513c53b3067e80d00e30b8a0fac60acd4",
-"7093eed234929f55044a36e8c5ebbf4026e974ba"
+"7093eed234929f55044a36e8c5ebbf4026e974ba",
+"85701941d81a0b6952daec77ef4f3f32c0807cfc",
+"9a702ee059a345826f615801e7cc2190ca4865c4",
+"26cb69736fc4556b299fc00cea1b2cb451540eb7",
+"2c97d74334b84cf54a5cbc99c8cd1753de45a228",
+"a911c9dbdd5615c017b00898f8ce19d0809873d9"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1557,7 +1562,12 @@
 "What is the function of the intermaxillary ligament in crocodile jaws?",
 "What space race record was set by Yuri Gagarin?",
 "Where did the Persians conduct their religious fire rituals?",
-"What is the feather headdress made from?"
+"What is the feather headdress made from?",
+"What do shrimp contribute to shrimp chowder?",
+"What shape is a spherical triangle?",
+"What do pigeons use for a primitive form of GPS?",
+"What sport involves a competition with Hawaiian lava?",
+"What do typhoons do near islands?"
 ],
 "answers": [
 "picasso",
@@ -2327,7 +2337,12 @@
 "support",
 "1 orbit",
 "babylon",
-"quetzal feathers"
+"quetzal feathers",
+"crustaceans",
+"triangular",
+"nose",
+"volcano lava run",
+"form into tropical storms"
 ],
 "subjects": [
 "cubism",
@@ -3097,25 +3112,30 @@
 "crocodile jaws",
 "space race",
 "persian fire",
-"aztec feather headdress"
+"aztec feather headdress",
+"shrimp chowder soup",
+"grimms theorem",
+"pigeon",
+"hawaiian lava",
+"typhoon warning"
 ],
 "subtopics": {
 "World History": 21,
 "Business and Trade": 1,
 "Art and Painting": 22,
-"Mathematics": 85,
+"Mathematics": 86,
 "Languages and Alphabets": 28,
-"Sports and Olympics": 42,
+"Sports and Olympics": 43,
 "Chemistry": 14,
 "Oceans, Rivers and Mountains": 22,
 "Plants and Trees": 28,
-"Transport and Vehicles": 28,
+"Transport and Vehicles": 29,
 "Currencies and Flags": 21,
 "Everyday Science": 14,
 "Famous Inventions": 22,
-"Food and Drinks": 28,
+"Food and Drinks": 29,
 "World Records": 43,
-"Weather and Climate": 28,
+"Weather and Climate": 29,
 "Music": 21,
 "Architecture and Landmarks": 28,
 "Animals and Wildlife": 29,
@@ -3136,12 +3156,12 @@
 "History": 85,
 "Finance": 1,
 "Pop Culture": 86,
-"Math": 85,
-"Food & Culture": 85,
-"Sports": 85,
+"Math": 86,
+"Food & Culture": 86,
+"Sports": 86,
 "Science": 85,
 "Geography": 86,
-"Nature": 85,
-"Technology": 85
+"Nature": 86,
+"Technology": 86
 }
 }
