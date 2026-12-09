@@ -787,7 +787,12 @@
 "3d40caa44049c1d313fcb1af7fd385554b3a8ee5",
 "a9c669557e6af15a2beabb4547ff991ef8f11e9e",
 "b033c9cd8735e358ffc7bf266c8a48332f41b385",
-"25c86a30f53a633bcb8c3384b3659d0d62102b9a"
+"25c86a30f53a633bcb8c3384b3659d0d62102b9a",
+"d8a5b081658307967cae80755c76841b1f69d3ef",
+"e8a36e20535ae5ab6d64873a6ee3e181d7f87b91",
+"0561a29434d28e18038c36fd45af6107b204f01d",
+"b63bd1838075d2bf2eb459f97b0fc3dcf78c238a",
+"cea585085ca2e91f41b0c74c4fe3736f067c721b"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1577,7 +1582,12 @@
 "Which disease did Robert Koch discover?",
 "What ancient structure dominates Temple Mount?",
 "What country's lighthouse is known as the 'Needles'?",
-"What is Byron Manfred's occupation?"
+"What is Byron Manfred's occupation?",
+"What does the Lingam symbolize in Thai temples?",
+"What does a cedar forest use for shade?",
+"What property do Cauchy sequences have?",
+"What is the standard length of a basketball court in meters?",
+"What did Emperor Qin Shi Huang commission for his tomb?"
 ],
 "answers": [
 "picasso",
@@ -2357,7 +2367,12 @@
 "typhus",
 "mosque of omar",
 "uk",
-"author"
+"author",
+"shiva",
+"shadows",
+"convergent",
+"28",
+"terra cotta warriors"
 ],
 "subjects": [
 "cubism",
@@ -3137,21 +3152,26 @@
 "robert koch",
 "temple mount",
 "lighthouse",
-"byron manfred"
+"byron manfred",
+"thai temple",
+"cedar forest",
+"cauchy sequence",
+"basketball court",
+"ancient china terra cotta warriors"
 ],
 "subtopics": {
 "World History": 21,
 "Business and Trade": 1,
 "Art and Painting": 22,
-"Mathematics": 86,
+"Mathematics": 87,
 "Languages and Alphabets": 28,
-"Sports and Olympics": 43,
+"Sports and Olympics": 44,
 "Chemistry": 14,
 "Oceans, Rivers and Mountains": 22,
-"Plants and Trees": 28,
+"Plants and Trees": 29,
 "Transport and Vehicles": 29,
 "Currencies and Flags": 21,
-"Everyday Science": 14,
+"Everyday Science": 15,
 "Famous Inventions": 22,
 "Food and Drinks": 29,
 "World Records": 43,
@@ -3167,21 +3187,21 @@
 "Mythology": 29,
 "Countries and Capitals": 22,
 "Movies and Cinema (general)": 22,
-"Ancient Civilizations": 21,
+"Ancient Civilizations": 22,
 "Space and Astronomy": 14,
 "Physics": 15,
 "Biology": 15
 },
 "cats": {
-"History": 86,
+"History": 87,
 "Finance": 1,
 "Pop Culture": 87,
-"Math": 86,
+"Math": 87,
 "Food & Culture": 86,
-"Sports": 86,
-"Science": 86,
+"Sports": 87,
+"Science": 87,
 "Geography": 87,
-"Nature": 86,
+"Nature": 87,
 "Technology": 87
 }
 }
