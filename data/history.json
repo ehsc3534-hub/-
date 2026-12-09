@@ -782,7 +782,12 @@
 "9a702ee059a345826f615801e7cc2190ca4865c4",
 "26cb69736fc4556b299fc00cea1b2cb451540eb7",
 "2c97d74334b84cf54a5cbc99c8cd1753de45a228",
-"a911c9dbdd5615c017b00898f8ce19d0809873d9"
+"a911c9dbdd5615c017b00898f8ce19d0809873d9",
+"f53b46b3d254574ee963433ba97f9238397f42cd",
+"3d40caa44049c1d313fcb1af7fd385554b3a8ee5",
+"a9c669557e6af15a2beabb4547ff991ef8f11e9e",
+"b033c9cd8735e358ffc7bf266c8a48332f41b385",
+"25c86a30f53a633bcb8c3384b3659d0d62102b9a"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1567,7 +1572,12 @@
 "What shape is a spherical triangle?",
 "What do pigeons use for a primitive form of GPS?",
 "What sport involves a competition with Hawaiian lava?",
-"What do typhoons do near islands?"
+"What do typhoons do near islands?",
+"What do Angkor temples primarily consist of?",
+"Which disease did Robert Koch discover?",
+"What ancient structure dominates Temple Mount?",
+"What country's lighthouse is known as the 'Needles'?",
+"What is Byron Manfred's occupation?"
 ],
 "answers": [
 "picasso",
@@ -2342,7 +2352,12 @@
 "triangular",
 "nose",
 "volcano lava run",
-"form into tropical storms"
+"form into tropical storms",
+"stones",
+"typhus",
+"mosque of omar",
+"uk",
+"author"
 ],
 "subjects": [
 "cubism",
@@ -3117,7 +3132,12 @@
 "grimms theorem",
 "pigeon",
 "hawaiian lava",
-"typhoon warning"
+"typhoon warning",
+"angkor temple",
+"robert koch",
+"temple mount",
+"lighthouse",
+"byron manfred"
 ],
 "subtopics": {
 "World History": 21,
@@ -3137,31 +3157,31 @@
 "World Records": 43,
 "Weather and Climate": 29,
 "Music": 21,
-"Architecture and Landmarks": 28,
+"Architecture and Landmarks": 29,
 "Animals and Wildlife": 29,
 "Human Body": 14,
 "Technology and Computers": 29,
-"Famous Scientists": 21,
+"Famous Scientists": 22,
 "World Geography": 22,
-"Literature and Authors": 21,
+"Literature and Authors": 22,
 "Mythology": 29,
-"Countries and Capitals": 21,
+"Countries and Capitals": 22,
 "Movies and Cinema (general)": 22,
 "Ancient Civilizations": 21,
 "Space and Astronomy": 14,
 "Physics": 15,
-"Biology": 14
+"Biology": 15
 },
 "cats": {
-"History": 85,
+"History": 86,
 "Finance": 1,
-"Pop Culture": 86,
+"Pop Culture": 87,
 "Math": 86,
 "Food & Culture": 86,
 "Sports": 86,
-"Science": 85,
-"Geography": 86,
+"Science": 86,
+"Geography": 87,
 "Nature": 86,
-"Technology": 86
+"Technology": 87
 }
 }
