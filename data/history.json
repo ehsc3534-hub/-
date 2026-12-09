@@ -772,7 +772,12 @@
 "c4b174a3e4dcd25826930f7949b2c302b0070ed0",
 "5d3521192886019d3b2a11ca1fa34dbb144dffba",
 "bbd077b533fbfa7940dc9cd15d29982c559c7401",
-"f01a5b9ddcb881f2d5130dd01543dfd7f5f9250c"
+"f01a5b9ddcb881f2d5130dd01543dfd7f5f9250c",
+"c484f392634da1046096f499290681eddc1639f0",
+"529bb8e256c007fc1dc81e7b144e98cd08f7ea7a",
+"b86c691610d0188c3a5b832bf1c99e7277a5b6c5",
+"568d8dc513c53b3067e80d00e30b8a0fac60acd4",
+"7093eed234929f55044a36e8c5ebbf4026e974ba"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1547,7 +1552,12 @@
 "What mountain ranges surround Kilimanjaro Peak?",
 "What causes rounding errors in floating point arithmetic?",
 "Who attempted to build a tower reaching what?",
-"What does a photon have in its rest frame?"
+"What does a photon have in its rest frame?",
+"What did Benjamin Franklin invent that changed kitchen refrigeration?",
+"What is the function of the intermaxillary ligament in crocodile jaws?",
+"What space race record was set by Yuri Gagarin?",
+"Where did the Persians conduct their religious fire rituals?",
+"What is the feather headdress made from?"
 ],
 "answers": [
 "picasso",
@@ -2312,7 +2322,12 @@
 "african",
 "precision limits",
 "hebrews",
-"no mass"
+"no mass",
+"phonograph",
+"support",
+"1 orbit",
+"babylon",
+"quetzal feathers"
 ],
 "subjects": [
 "cubism",
@@ -3077,12 +3092,17 @@
 "kilimanjaro peak",
 "rounding errors",
 "nimrods tower",
-"special relativity"
+"special relativity",
+"refrigerator",
+"crocodile jaws",
+"space race",
+"persian fire",
+"aztec feather headdress"
 ],
 "subtopics": {
 "World History": 21,
 "Business and Trade": 1,
-"Art and Painting": 21,
+"Art and Painting": 22,
 "Mathematics": 85,
 "Languages and Alphabets": 28,
 "Sports and Olympics": 42,
@@ -3092,17 +3112,17 @@
 "Transport and Vehicles": 28,
 "Currencies and Flags": 21,
 "Everyday Science": 14,
-"Famous Inventions": 21,
+"Famous Inventions": 22,
 "Food and Drinks": 28,
-"World Records": 42,
+"World Records": 43,
 "Weather and Climate": 28,
 "Music": 21,
 "Architecture and Landmarks": 28,
-"Animals and Wildlife": 28,
+"Animals and Wildlife": 29,
 "Human Body": 14,
 "Technology and Computers": 29,
 "Famous Scientists": 21,
-"World Geography": 21,
+"World Geography": 22,
 "Literature and Authors": 21,
 "Mythology": 29,
 "Countries and Capitals": 21,
@@ -3113,15 +3133,15 @@
 "Biology": 14
 },
 "cats": {
-"History": 84,
+"History": 85,
 "Finance": 1,
-"Pop Culture": 85,
+"Pop Culture": 86,
 "Math": 85,
 "Food & Culture": 85,
-"Sports": 84,
+"Sports": 85,
 "Science": 85,
-"Geography": 85,
-"Nature": 84,
+"Geography": 86,
+"Nature": 85,
 "Technology": 85
 }
 }
