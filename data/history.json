@@ -792,7 +792,12 @@
 "e8a36e20535ae5ab6d64873a6ee3e181d7f87b91",
 "0561a29434d28e18038c36fd45af6107b204f01d",
 "b63bd1838075d2bf2eb459f97b0fc3dcf78c238a",
-"cea585085ca2e91f41b0c74c4fe3736f067c721b"
+"cea585085ca2e91f41b0c74c4fe3736f067c721b",
+"6d377de23a51a2e0e913737d9d7407a62054a30f",
+"b380a658c71d0d6debf999775e8a9b86721c6fc7",
+"44075d93d5be350e8a8771db0ce5b2f2af904cf4",
+"2e8c0d273d70a333482258f5fa106c8fd3605b40",
+"ccd8b545bcca9ea0a57d7cb21f71bd25f88d825d"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1587,7 +1592,12 @@
 "What does a cedar forest use for shade?",
 "What property do Cauchy sequences have?",
 "What is the standard length of a basketball court in meters?",
-"What did Emperor Qin Shi Huang commission for his tomb?"
+"What did Emperor Qin Shi Huang commission for his tomb?",
+"What sound does 'zh' make in Mandarin?",
+"What triggers a hurricane warning from the National Weather Service?",
+"Which note does a C major chord include?",
+"Which country issues Bitcoin?",
+"What weaving technique was used by the Incas to createquipetas?"
 ],
 "answers": [
 "picasso",
@@ -2372,7 +2382,12 @@
 "shadows",
 "convergent",
 "28",
-"terra cotta warriors"
+"terra cotta warriors",
+"zh",
+"high wind speeds",
+"c",
+"china",
+"plied yarn"
 ],
 "subjects": [
 "cubism",
@@ -3157,26 +3172,31 @@
 "cedar forest",
 "cauchy sequence",
 "basketball court",
-"ancient china terra cotta warriors"
+"ancient china terra cotta warriors",
+"mandarin pronunciation",
+"hurricane warning",
+"climax moment",
+"digital coin",
+"incan weaving"
 ],
 "subtopics": {
-"World History": 21,
+"World History": 22,
 "Business and Trade": 1,
 "Art and Painting": 22,
 "Mathematics": 87,
-"Languages and Alphabets": 28,
+"Languages and Alphabets": 29,
 "Sports and Olympics": 44,
 "Chemistry": 14,
 "Oceans, Rivers and Mountains": 22,
 "Plants and Trees": 29,
 "Transport and Vehicles": 29,
-"Currencies and Flags": 21,
+"Currencies and Flags": 22,
 "Everyday Science": 15,
 "Famous Inventions": 22,
 "Food and Drinks": 29,
 "World Records": 43,
-"Weather and Climate": 29,
-"Music": 21,
+"Weather and Climate": 30,
+"Music": 22,
 "Architecture and Landmarks": 29,
 "Animals and Wildlife": 29,
 "Human Body": 14,
@@ -3193,15 +3213,15 @@
 "Biology": 15
 },
 "cats": {
-"History": 87,
+"History": 88,
 "Finance": 1,
-"Pop Culture": 87,
+"Pop Culture": 88,
 "Math": 87,
-"Food & Culture": 86,
+"Food & Culture": 87,
 "Sports": 87,
 "Science": 87,
-"Geography": 87,
-"Nature": 87,
+"Geography": 88,
+"Nature": 88,
 "Technology": 87
 }
 }
