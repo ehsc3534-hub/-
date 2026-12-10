@@ -797,7 +797,12 @@
 "b380a658c71d0d6debf999775e8a9b86721c6fc7",
 "44075d93d5be350e8a8771db0ce5b2f2af904cf4",
 "2e8c0d273d70a333482258f5fa106c8fd3605b40",
-"ccd8b545bcca9ea0a57d7cb21f71bd25f88d825d"
+"ccd8b545bcca9ea0a57d7cb21f71bd25f88d825d",
+"da4ebfe3421df697dea5273863c9d800bf3eaeb8",
+"dfc75207293f05f6af2bdc346bbfdfdf62c0ac6b",
+"5e69f58d68efaa18ed4d6521086ca418894f00d9",
+"75c5cc020d0f08cf138617ecd3471b7a4cbe68f7",
+"e3e305c7bcbf892b0d40d685410af1eca899f691"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1597,7 +1602,12 @@
 "What triggers a hurricane warning from the National Weather Service?",
 "Which note does a C major chord include?",
 "Which country issues Bitcoin?",
-"What weaving technique was used by the Incas to createquipetas?"
+"What weaving technique was used by the Incas to createquipetas?",
+"What vampire bat holds the record for the most species?",
+"What does the snorkel on a submarine do?",
+"What is inside Shumai besides the filling?",
+"What causes eye strain during long computer use?",
+"Which knot is famously named the 'figure eight'?"
 ],
 "answers": [
 "picasso",
@@ -2387,7 +2397,12 @@
 "high wind speeds",
 "c",
 "china",
-"plied yarn"
+"plied yarn",
+"desmodus rotundus",
+"breathe",
+"dumplings",
+"blue light exposure",
+"fishermans knot"
 ],
 "subjects": [
 "cubism",
@@ -3177,29 +3192,34 @@
 "hurricane warning",
 "climax moment",
 "digital coin",
-"incan weaving"
+"incan weaving",
+"vampire bat",
+"submarine snorkel",
+"shumai",
+"eye strain",
+"knot theory"
 ],
 "subtopics": {
 "World History": 22,
 "Business and Trade": 1,
 "Art and Painting": 22,
-"Mathematics": 87,
+"Mathematics": 88,
 "Languages and Alphabets": 29,
 "Sports and Olympics": 44,
 "Chemistry": 14,
 "Oceans, Rivers and Mountains": 22,
 "Plants and Trees": 29,
-"Transport and Vehicles": 29,
+"Transport and Vehicles": 30,
 "Currencies and Flags": 22,
 "Everyday Science": 15,
 "Famous Inventions": 22,
-"Food and Drinks": 29,
-"World Records": 43,
+"Food and Drinks": 30,
+"World Records": 44,
 "Weather and Climate": 30,
 "Music": 22,
 "Architecture and Landmarks": 29,
 "Animals and Wildlife": 29,
-"Human Body": 14,
+"Human Body": 15,
 "Technology and Computers": 29,
 "Famous Scientists": 22,
 "World Geography": 22,
@@ -3216,12 +3236,12 @@
 "History": 88,
 "Finance": 1,
 "Pop Culture": 88,
-"Math": 87,
-"Food & Culture": 87,
-"Sports": 87,
-"Science": 87,
+"Math": 88,
+"Food & Culture": 88,
+"Sports": 88,
+"Science": 88,
 "Geography": 88,
 "Nature": 88,
-"Technology": 87
+"Technology": 88
 }
 }
