@@ -807,7 +807,12 @@
 "6f89dd3e77732ff3150dc53e29f785bd320bd96f",
 "14485c5aa93a851a4c7fcfd58a2686573ea7ec10",
 "765a685b5ba63dd4bc2f900e7554721586757300",
-"908c8b9aaf96f49cd884e5585d916fbdb39bc4a5"
+"908c8b9aaf96f49cd884e5585d916fbdb39bc4a5",
+"6a1d97f988c49e19612644da281231e20746e50e",
+"c9594e9046912f15426578c158ea3d6d683f83c0",
+"71b107bc0fa2b2469f364c4f0bbe689424a8265a",
+"fb518ee88e2bcb4921f73b07542e0dc5b4fb3f4f",
+"0a372d1633332606a4c4bb3f09e570bc68393c3d"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1617,7 +1622,12 @@
 "Which element has the highest electronegativity?",
 "What material was used to build the White Tower of the Tower of London?",
 "Who wrote 'Pilgrim's Progress'?",
-"What language used hieroglyphs to communicate?"
+"What language used hieroglyphs to communicate?",
+"What mountain range borders Lake Powell?",
+"What did Huangguan Mountain symbolize in ancient times?",
+"What shape is a Saharan boulder?",
+"What plant has leaves that fold at night to prevent water loss?",
+"What forms the helium in stars during nucleosynthesis?"
 ],
 "answers": [
 "picasso",
@@ -2417,7 +2427,12 @@
 "f",
 "masonry",
 "john milton",
-"egyptian"
+"egyptian",
+"rockies",
+"empire",
+"sphere",
+"cactus",
+"protons"
 ],
 "subjects": [
 "cubism",
@@ -3217,18 +3232,23 @@
 "periodic trends",
 "tower of london",
 "pilgrims progress",
-"hieroglyphs"
+"hieroglyphs",
+"rocky mountains",
+"huangguan mountain",
+"sahara boulders",
+"desert flora adaptations",
+"stellar nucleosynthesis"
 ],
 "subtopics": {
-"World History": 22,
+"World History": 23,
 "Business and Trade": 1,
 "Art and Painting": 22,
-"Mathematics": 88,
+"Mathematics": 89,
 "Languages and Alphabets": 30,
 "Sports and Olympics": 45,
 "Chemistry": 15,
-"Oceans, Rivers and Mountains": 22,
-"Plants and Trees": 29,
+"Oceans, Rivers and Mountains": 23,
+"Plants and Trees": 30,
 "Transport and Vehicles": 30,
 "Currencies and Flags": 22,
 "Everyday Science": 15,
@@ -3248,20 +3268,20 @@
 "Countries and Capitals": 22,
 "Movies and Cinema (general)": 22,
 "Ancient Civilizations": 22,
-"Space and Astronomy": 14,
+"Space and Astronomy": 15,
 "Physics": 15,
 "Biology": 15
 },
 "cats": {
-"History": 88,
+"History": 89,
 "Finance": 1,
 "Pop Culture": 89,
-"Math": 88,
+"Math": 89,
 "Food & Culture": 89,
 "Sports": 89,
-"Science": 89,
-"Geography": 88,
-"Nature": 88,
+"Science": 90,
+"Geography": 89,
+"Nature": 89,
 "Technology": 89
 }
 }
