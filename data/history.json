@@ -812,7 +812,12 @@
 "c9594e9046912f15426578c158ea3d6d683f83c0",
 "71b107bc0fa2b2469f364c4f0bbe689424a8265a",
 "fb518ee88e2bcb4921f73b07542e0dc5b4fb3f4f",
-"0a372d1633332606a4c4bb3f09e570bc68393c3d"
+"0a372d1633332606a4c4bb3f09e570bc68393c3d",
+"d7e92528c43d396c65e249696b433840dd50605f",
+"9a96651cdd68d19533ce4fbe9029e36e1e7c964e",
+"b24da46bc0bab0611d99753d49a7ae15e15eeb19",
+"bfcd278e93f5f3896b7e99427f26a76c8def07fe",
+"e8d1e155398483dc073c476f1b250887a6c56d43"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1627,7 +1632,12 @@
 "What did Huangguan Mountain symbolize in ancient times?",
 "What shape is a Saharan boulder?",
 "What plant has leaves that fold at night to prevent water loss?",
-"What forms the helium in stars during nucleosynthesis?"
+"What forms the helium in stars during nucleosynthesis?",
+"What does the Hindu linga represent?",
+"What cosmic event creates a black hole?",
+"What did Marco Polo contribute to the Silk Road?",
+"What did Pascalines calculate?",
+"What is the diet of the endangered Malayan pangolin?"
 ],
 "answers": [
 "picasso",
@@ -2432,7 +2442,12 @@
 "empire",
 "sphere",
 "cactus",
-"protons"
+"protons",
+"gods power",
+"star explosion",
+"trade routes",
+"calculations",
+"insects"
 ],
 "subjects": [
 "cubism",
@@ -3237,13 +3252,18 @@
 "huangguan mountain",
 "sahara boulders",
 "desert flora adaptations",
-"stellar nucleosynthesis"
+"stellar nucleosynthesis",
+"hindu linga",
+"interstellar",
+"silk road",
+"pascalines",
+"pangolins"
 ],
 "subtopics": {
 "World History": 23,
 "Business and Trade": 1,
 "Art and Painting": 22,
-"Mathematics": 89,
+"Mathematics": 90,
 "Languages and Alphabets": 30,
 "Sports and Olympics": 45,
 "Chemistry": 15,
@@ -3252,36 +3272,36 @@
 "Transport and Vehicles": 30,
 "Currencies and Flags": 22,
 "Everyday Science": 15,
-"Famous Inventions": 22,
+"Famous Inventions": 23,
 "Food and Drinks": 30,
 "World Records": 44,
 "Weather and Climate": 30,
 "Music": 22,
 "Architecture and Landmarks": 30,
-"Animals and Wildlife": 29,
+"Animals and Wildlife": 30,
 "Human Body": 15,
 "Technology and Computers": 29,
 "Famous Scientists": 22,
 "World Geography": 22,
 "Literature and Authors": 23,
-"Mythology": 29,
+"Mythology": 30,
 "Countries and Capitals": 22,
-"Movies and Cinema (general)": 22,
+"Movies and Cinema (general)": 23,
 "Ancient Civilizations": 22,
 "Space and Astronomy": 15,
 "Physics": 15,
 "Biology": 15
 },
 "cats": {
-"History": 89,
+"History": 90,
 "Finance": 1,
-"Pop Culture": 89,
-"Math": 89,
-"Food & Culture": 89,
+"Pop Culture": 90,
+"Math": 90,
+"Food & Culture": 90,
 "Sports": 89,
 "Science": 90,
 "Geography": 89,
-"Nature": 89,
+"Nature": 90,
 "Technology": 89
 }
 }
