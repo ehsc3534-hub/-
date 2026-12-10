@@ -802,7 +802,12 @@
 "dfc75207293f05f6af2bdc346bbfdfdf62c0ac6b",
 "5e69f58d68efaa18ed4d6521086ca418894f00d9",
 "75c5cc020d0f08cf138617ecd3471b7a4cbe68f7",
-"e3e305c7bcbf892b0d40d685410af1eca899f691"
+"e3e305c7bcbf892b0d40d685410af1eca899f691",
+"dc2ff8f2f2ec2150151c2bc0d0b19c7f5af973cc",
+"6f89dd3e77732ff3150dc53e29f785bd320bd96f",
+"14485c5aa93a851a4c7fcfd58a2686573ea7ec10",
+"765a685b5ba63dd4bc2f900e7554721586757300",
+"908c8b9aaf96f49cd884e5585d916fbdb39bc4a5"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1607,7 +1612,12 @@
 "What does the snorkel on a submarine do?",
 "What is inside Shumai besides the filling?",
 "What causes eye strain during long computer use?",
-"Which knot is famously named the 'figure eight'?"
+"Which knot is famously named the 'figure eight'?",
+"What sport does a Hawaiian Hoop represent?",
+"Which element has the highest electronegativity?",
+"What material was used to build the White Tower of the Tower of London?",
+"Who wrote 'Pilgrim's Progress'?",
+"What language used hieroglyphs to communicate?"
 ],
 "answers": [
 "picasso",
@@ -2402,7 +2412,12 @@
 "breathe",
 "dumplings",
 "blue light exposure",
-"fishermans knot"
+"fishermans knot",
+"hoopla",
+"f",
+"masonry",
+"john milton",
+"egyptian"
 ],
 "subjects": [
 "cubism",
@@ -3197,16 +3212,21 @@
 "submarine snorkel",
 "shumai",
 "eye strain",
-"knot theory"
+"knot theory",
+"hawaiian hoop",
+"periodic trends",
+"tower of london",
+"pilgrims progress",
+"hieroglyphs"
 ],
 "subtopics": {
 "World History": 22,
 "Business and Trade": 1,
 "Art and Painting": 22,
 "Mathematics": 88,
-"Languages and Alphabets": 29,
-"Sports and Olympics": 44,
-"Chemistry": 14,
+"Languages and Alphabets": 30,
+"Sports and Olympics": 45,
+"Chemistry": 15,
 "Oceans, Rivers and Mountains": 22,
 "Plants and Trees": 29,
 "Transport and Vehicles": 30,
@@ -3217,13 +3237,13 @@
 "World Records": 44,
 "Weather and Climate": 30,
 "Music": 22,
-"Architecture and Landmarks": 29,
+"Architecture and Landmarks": 30,
 "Animals and Wildlife": 29,
 "Human Body": 15,
 "Technology and Computers": 29,
 "Famous Scientists": 22,
 "World Geography": 22,
-"Literature and Authors": 22,
+"Literature and Authors": 23,
 "Mythology": 29,
 "Countries and Capitals": 22,
 "Movies and Cinema (general)": 22,
@@ -3235,13 +3255,13 @@
 "cats": {
 "History": 88,
 "Finance": 1,
-"Pop Culture": 88,
+"Pop Culture": 89,
 "Math": 88,
-"Food & Culture": 88,
-"Sports": 88,
-"Science": 88,
+"Food & Culture": 89,
+"Sports": 89,
+"Science": 89,
 "Geography": 88,
 "Nature": 88,
-"Technology": 88
+"Technology": 89
 }
 }
