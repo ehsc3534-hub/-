@@ -817,7 +817,12 @@
 "9a96651cdd68d19533ce4fbe9029e36e1e7c964e",
 "b24da46bc0bab0611d99753d49a7ae15e15eeb19",
 "bfcd278e93f5f3896b7e99427f26a76c8def07fe",
-"e8d1e155398483dc073c476f1b250887a6c56d43"
+"e8d1e155398483dc073c476f1b250887a6c56d43",
+"172efa4aef635a50a0743c9a8cc675a29459093e",
+"0527b83b17db6db504e5dcca237b821854960900",
+"aa32c62453976fb526f5373edab8be549b6d1c10",
+"429c8c372931777c2422296aac27e66d6a24940f",
+"8bb68e6fad9645e58cc694ce4587f6d168a2a9ce"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1637,7 +1642,12 @@
 "What cosmic event creates a black hole?",
 "What did Marco Polo contribute to the Silk Road?",
 "What did Pascalines calculate?",
-"What is the diet of the endangered Malayan pangolin?"
+"What is the diet of the endangered Malayan pangolin?",
+"What is the largest Superman cape?",
+"What does an Arduino Uno run on by default?",
+"What is printed on the Euro 5 euro banknote?",
+"What part of the body is covered by the Hippocratic Oath?",
+"What religion was primarily targeted during the European witch trials?"
 ],
 "answers": [
 "picasso",
@@ -2447,7 +2457,12 @@
 "star explosion",
 "trade routes",
 "calculations",
-"insects"
+"insects",
+"giant",
+"5v",
+"euro symbol",
+"skin",
+"catholicism"
 ],
 "subjects": [
 "cubism",
@@ -3257,7 +3272,12 @@
 "interstellar",
 "silk road",
 "pascalines",
-"pangolins"
+"pangolins",
+"superman cape",
+"arduino microcontroller",
+"euro banknote",
+"hippocratic oath",
+"european witch trials"
 ],
 "subtopics": {
 "World History": 23,
@@ -3270,38 +3290,38 @@
 "Oceans, Rivers and Mountains": 23,
 "Plants and Trees": 30,
 "Transport and Vehicles": 30,
-"Currencies and Flags": 22,
+"Currencies and Flags": 23,
 "Everyday Science": 15,
 "Famous Inventions": 23,
 "Food and Drinks": 30,
-"World Records": 44,
+"World Records": 45,
 "Weather and Climate": 30,
 "Music": 22,
 "Architecture and Landmarks": 30,
 "Animals and Wildlife": 30,
-"Human Body": 15,
-"Technology and Computers": 29,
+"Human Body": 16,
+"Technology and Computers": 30,
 "Famous Scientists": 22,
 "World Geography": 22,
 "Literature and Authors": 23,
 "Mythology": 30,
 "Countries and Capitals": 22,
 "Movies and Cinema (general)": 23,
-"Ancient Civilizations": 22,
+"Ancient Civilizations": 23,
 "Space and Astronomy": 15,
 "Physics": 15,
 "Biology": 15
 },
 "cats": {
-"History": 90,
+"History": 91,
 "Finance": 1,
 "Pop Culture": 90,
 "Math": 90,
 "Food & Culture": 90,
-"Sports": 89,
-"Science": 90,
-"Geography": 89,
+"Sports": 90,
+"Science": 91,
+"Geography": 90,
 "Nature": 90,
-"Technology": 89
+"Technology": 90
 }
 }
