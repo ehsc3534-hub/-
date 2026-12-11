@@ -832,7 +832,12 @@
 "520ee62ff1236ca333332446aa4fdb40bc5dd34d",
 "3a93b2ef035a60c15cfdf63e637e525733570751",
 "cd7c80539cbdb2798ff407e35dbe2d7aab3e2aaf",
-"fb57acebc5f413aeda3b4ed8f92ff82a5f2c11e5"
+"fb57acebc5f413aeda3b4ed8f92ff82a5f2c11e5",
+"46dd3f87679e0a230a655d923b7c69147949e9f8",
+"9f23474ddb71d81ec152757438dd7e927937a0a7",
+"c6e1c7d32e4c76ed9e80cbd8909ef9a5e89bb4c1",
+"c24ee4cfa1210f33ffd74b8633e454dc0cab20b1",
+"32481912f2743be744db2aefa81dfe28c45c2ac1"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1667,7 +1672,12 @@
 "What does Tchaikovsky's 'Theme from the Nutcracker' evoke?",
 "What symbol does the Celtic knot represent?",
 "What does a windshield wiper do to clear rain?",
-"Which European country features the Fleur-de-lis on its flag?"
+"Which European country features the Fleur-de-lis on its flag?",
+"What type of battery powers most drones?",
+"How many paintings are on the ceiling of the Sistine Chapel?",
+"What shape are most daffodils?",
+"What number is 6 times 7?",
+"What is the name of the iconic Japanese temple with a golden pavilion?"
 ],
 "answers": [
 "picasso",
@@ -2492,7 +2502,12 @@
 "fantasy",
 "natures cycle",
 "moves",
-"france"
+"france",
+"lithium polymer lipo",
+"25",
+"turkey tower",
+"42",
+"fushimi inari taisha"
 ],
 "subjects": [
 "cubism",
@@ -3317,30 +3332,35 @@
 "orchestral theme",
 "celtic knot",
 "windshield wiper",
-"french fleurdelis"
+"french fleurdelis",
+"drones",
+"sistine chapel",
+"flower shape",
+"fermats enigma",
+"japanese temple"
 ],
 "subtopics": {
 "World History": 23,
 "Business and Trade": 1,
-"Art and Painting": 22,
-"Mathematics": 91,
+"Art and Painting": 23,
+"Mathematics": 92,
 "Languages and Alphabets": 31,
 "Sports and Olympics": 46,
 "Chemistry": 15,
 "Oceans, Rivers and Mountains": 23,
-"Plants and Trees": 30,
+"Plants and Trees": 31,
 "Transport and Vehicles": 31,
 "Currencies and Flags": 23,
 "Everyday Science": 16,
 "Famous Inventions": 23,
 "Food and Drinks": 31,
-"World Records": 45,
+"World Records": 46,
 "Weather and Climate": 31,
 "Music": 23,
 "Architecture and Landmarks": 30,
 "Animals and Wildlife": 30,
 "Human Body": 16,
-"Technology and Computers": 30,
+"Technology and Computers": 31,
 "Famous Scientists": 22,
 "World Geography": 23,
 "Literature and Authors": 23,
@@ -3355,13 +3375,13 @@
 "cats": {
 "History": 91,
 "Finance": 1,
-"Pop Culture": 91,
-"Math": 91,
+"Pop Culture": 92,
+"Math": 92,
 "Food & Culture": 92,
-"Sports": 91,
+"Sports": 92,
 "Science": 92,
 "Geography": 92,
-"Nature": 91,
-"Technology": 91
+"Nature": 92,
+"Technology": 92
 }
 }
