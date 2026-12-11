@@ -822,7 +822,12 @@
 "0527b83b17db6db504e5dcca237b821854960900",
 "aa32c62453976fb526f5373edab8be549b6d1c10",
 "429c8c372931777c2422296aac27e66d6a24940f",
-"8bb68e6fad9645e58cc694ce4587f6d168a2a9ce"
+"8bb68e6fad9645e58cc694ce4587f6d168a2a9ce",
+"49c3e1dd2b28568ab16adba2005e22dd828bca35",
+"0e7e52e52d9d3cdb3bda2b9db7f00227fad169a2",
+"7d65286516ad6f9dd110cea9ca44293ae71bc0eb",
+"fe429ca32ed0c3eb9ea0b74c73b10f05da3fe54c",
+"0504a08eecdd884697a893d901fbe5c21b9377df"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1647,7 +1652,12 @@
 "What does an Arduino Uno run on by default?",
 "What is printed on the Euro 5 euro banknote?",
 "What part of the body is covered by the Hippocratic Oath?",
-"What religion was primarily targeted during the European witch trials?"
+"What religion was primarily targeted during the European witch trials?",
+"What do Broomsticks use for transportation?",
+"What martial art does the Japanese word 'karate' originate from?",
+"What happens to an object's temperature over time?",
+"What type of forest is the Amazon Rainforest?",
+"What do churrascarias serve as their specialty?"
 ],
 "answers": [
 "picasso",
@@ -2462,7 +2472,12 @@
 "5v",
 "euro symbol",
 "skin",
-"catholicism"
+"catholicism",
+"wings",
+"tangut",
+"cools down",
+"tropical rainforest",
+"portuguese meat dishes"
 ],
 "subjects": [
 "cubism",
@@ -3277,23 +3292,28 @@
 "arduino microcontroller",
 "euro banknote",
 "hippocratic oath",
-"european witch trials"
+"european witch trials",
+"broom",
+"karate",
+"newtons cooling law",
+"amazon rainforest",
+"brazilian churrasco"
 ],
 "subtopics": {
 "World History": 23,
 "Business and Trade": 1,
 "Art and Painting": 22,
-"Mathematics": 90,
+"Mathematics": 91,
 "Languages and Alphabets": 30,
-"Sports and Olympics": 45,
+"Sports and Olympics": 46,
 "Chemistry": 15,
 "Oceans, Rivers and Mountains": 23,
 "Plants and Trees": 30,
-"Transport and Vehicles": 30,
+"Transport and Vehicles": 31,
 "Currencies and Flags": 23,
 "Everyday Science": 15,
 "Famous Inventions": 23,
-"Food and Drinks": 30,
+"Food and Drinks": 31,
 "World Records": 45,
 "Weather and Climate": 30,
 "Music": 22,
@@ -3302,7 +3322,7 @@
 "Human Body": 16,
 "Technology and Computers": 30,
 "Famous Scientists": 22,
-"World Geography": 22,
+"World Geography": 23,
 "Literature and Authors": 23,
 "Mythology": 30,
 "Countries and Capitals": 22,
@@ -3316,12 +3336,12 @@
 "History": 91,
 "Finance": 1,
 "Pop Culture": 90,
-"Math": 90,
-"Food & Culture": 90,
-"Sports": 90,
+"Math": 91,
+"Food & Culture": 91,
+"Sports": 91,
 "Science": 91,
-"Geography": 90,
+"Geography": 91,
 "Nature": 90,
-"Technology": 90
+"Technology": 91
 }
 }
