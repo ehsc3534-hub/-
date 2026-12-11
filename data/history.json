@@ -827,7 +827,12 @@
 "0e7e52e52d9d3cdb3bda2b9db7f00227fad169a2",
 "7d65286516ad6f9dd110cea9ca44293ae71bc0eb",
 "fe429ca32ed0c3eb9ea0b74c73b10f05da3fe54c",
-"0504a08eecdd884697a893d901fbe5c21b9377df"
+"0504a08eecdd884697a893d901fbe5c21b9377df",
+"cb0eaf027a870bb40940c329118830f1ffec736a",
+"520ee62ff1236ca333332446aa4fdb40bc5dd34d",
+"3a93b2ef035a60c15cfdf63e637e525733570751",
+"cd7c80539cbdb2798ff407e35dbe2d7aab3e2aaf",
+"fb57acebc5f413aeda3b4ed8f92ff82a5f2c11e5"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1657,7 +1662,12 @@
 "What martial art does the Japanese word 'karate' originate from?",
 "What happens to an object's temperature over time?",
 "What type of forest is the Amazon Rainforest?",
-"What do churrascarias serve as their specialty?"
+"What do churrascarias serve as their specialty?",
+"What occurs when two cold fronts meet?",
+"What does Tchaikovsky's 'Theme from the Nutcracker' evoke?",
+"What symbol does the Celtic knot represent?",
+"What does a windshield wiper do to clear rain?",
+"Which European country features the Fleur-de-lis on its flag?"
 ],
 "answers": [
 "picasso",
@@ -2477,7 +2487,12 @@
 "tangut",
 "cools down",
 "tropical rainforest",
-"portuguese meat dishes"
+"portuguese meat dishes",
+"troughing",
+"fantasy",
+"natures cycle",
+"moves",
+"france"
 ],
 "subjects": [
 "cubism",
@@ -3297,26 +3312,31 @@
 "karate",
 "newtons cooling law",
 "amazon rainforest",
-"brazilian churrasco"
+"brazilian churrasco",
+"cold front clash",
+"orchestral theme",
+"celtic knot",
+"windshield wiper",
+"french fleurdelis"
 ],
 "subtopics": {
 "World History": 23,
 "Business and Trade": 1,
 "Art and Painting": 22,
 "Mathematics": 91,
-"Languages and Alphabets": 30,
+"Languages and Alphabets": 31,
 "Sports and Olympics": 46,
 "Chemistry": 15,
 "Oceans, Rivers and Mountains": 23,
 "Plants and Trees": 30,
 "Transport and Vehicles": 31,
 "Currencies and Flags": 23,
-"Everyday Science": 15,
+"Everyday Science": 16,
 "Famous Inventions": 23,
 "Food and Drinks": 31,
 "World Records": 45,
-"Weather and Climate": 30,
-"Music": 22,
+"Weather and Climate": 31,
+"Music": 23,
 "Architecture and Landmarks": 30,
 "Animals and Wildlife": 30,
 "Human Body": 16,
@@ -3325,7 +3345,7 @@
 "World Geography": 23,
 "Literature and Authors": 23,
 "Mythology": 30,
-"Countries and Capitals": 22,
+"Countries and Capitals": 23,
 "Movies and Cinema (general)": 23,
 "Ancient Civilizations": 23,
 "Space and Astronomy": 15,
@@ -3335,13 +3355,13 @@
 "cats": {
 "History": 91,
 "Finance": 1,
-"Pop Culture": 90,
+"Pop Culture": 91,
 "Math": 91,
-"Food & Culture": 91,
+"Food & Culture": 92,
 "Sports": 91,
-"Science": 91,
-"Geography": 91,
-"Nature": 90,
+"Science": 92,
+"Geography": 92,
+"Nature": 91,
 "Technology": 91
 }
 }
