@@ -837,7 +837,12 @@
 "9f23474ddb71d81ec152757438dd7e927937a0a7",
 "c6e1c7d32e4c76ed9e80cbd8909ef9a5e89bb4c1",
 "c24ee4cfa1210f33ffd74b8633e454dc0cab20b1",
-"32481912f2743be744db2aefa81dfe28c45c2ac1"
+"32481912f2743be744db2aefa81dfe28c45c2ac1",
+"f1dbe6279f562980d7b5c411e3e05161fe66ef04",
+"3a0190c97f91380a1be9a5e52c66f77edec59640",
+"82a9455a97e5f9812825423804392fbda9e83a5e",
+"cfda7ad0622fcd5b415eef3814f63c5c6fa2046d",
+"03f41c56392755a180beae870bda5e82cec9d5fc"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1677,7 +1682,12 @@
 "How many paintings are on the ceiling of the Sistine Chapel?",
 "What shape are most daffodils?",
 "What number is 6 times 7?",
-"What is the name of the iconic Japanese temple with a golden pavilion?"
+"What is the name of the iconic Japanese temple with a golden pavilion?",
+"What did Niels Bohr discover?",
+"What is the height of the Dome of the Rock at Al-Aqsa Mosque?",
+"Which season of Veronica Mars stars Logan?",
+"What distance does a swim marathon cover?",
+"What ancient life form lived on Venus's surface?"
 ],
 "answers": [
 "picasso",
@@ -2507,7 +2517,12 @@
 "25",
 "turkey tower",
 "42",
-"fushimi inari taisha"
+"fushimi inari taisha",
+"atoms",
+"42 meters",
+"season 2",
+"50 km",
+"lava"
 ],
 "subjects": [
 "cubism",
@@ -3337,7 +3352,12 @@
 "sistine chapel",
 "flower shape",
 "fermats enigma",
-"japanese temple"
+"japanese temple",
+"niels bohr",
+"alaqsa mosque",
+"veronica mars",
+"swim marathon",
+"venus planet"
 ],
 "subtopics": {
 "World History": 23,
@@ -3345,7 +3365,7 @@
 "Art and Painting": 23,
 "Mathematics": 92,
 "Languages and Alphabets": 31,
-"Sports and Olympics": 46,
+"Sports and Olympics": 47,
 "Chemistry": 15,
 "Oceans, Rivers and Mountains": 23,
 "Plants and Trees": 31,
@@ -3357,31 +3377,31 @@
 "World Records": 46,
 "Weather and Climate": 31,
 "Music": 23,
-"Architecture and Landmarks": 30,
+"Architecture and Landmarks": 31,
 "Animals and Wildlife": 30,
 "Human Body": 16,
 "Technology and Computers": 31,
-"Famous Scientists": 22,
+"Famous Scientists": 23,
 "World Geography": 23,
 "Literature and Authors": 23,
 "Mythology": 30,
 "Countries and Capitals": 23,
-"Movies and Cinema (general)": 23,
+"Movies and Cinema (general)": 24,
 "Ancient Civilizations": 23,
 "Space and Astronomy": 15,
 "Physics": 15,
-"Biology": 15
+"Biology": 16
 },
 "cats": {
-"History": 91,
+"History": 92,
 "Finance": 1,
-"Pop Culture": 92,
+"Pop Culture": 93,
 "Math": 92,
 "Food & Culture": 92,
-"Sports": 92,
-"Science": 92,
+"Sports": 93,
+"Science": 93,
 "Geography": 92,
 "Nature": 92,
-"Technology": 92
+"Technology": 93
 }
 }
