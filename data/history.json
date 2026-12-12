@@ -857,7 +857,12 @@
 "7f816ae407a12c512e6f6726d38680522e7d528d",
 "de0a9576890bf9238fb040baa4fbd2cc3fa0d988",
 "13898cb980d53575f3af4baad52cad0586b6c89f",
-"1f2237322df9b2dc44840f27834781d3c39e4c6e"
+"1f2237322df9b2dc44840f27834781d3c39e4c6e",
+"74890411bb47fc968428d9a10fea654467f8894a",
+"112644ced37dbb2db658cb640133603bc63feb9d",
+"ae0ac622d701ffbfd1badeec3b0470587ed6efbc",
+"03e9babed3f1be91dedbb8356c9e22e1f0cb6335",
+"c2a14aa85bf29bc4c0531c5ebe8b18e81724e228"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1717,7 +1722,12 @@
 "Who painted the Night Café in Arles?",
 "What does the caduceus wand symbolize in ancient Greek mythology?",
 "What time did the electric car record its fastest lap?",
-"What theory did Maxwell develop that explained electromagnetism and light?"
+"What theory did Maxwell develop that explained electromagnetism and light?",
+"What do snow leopards eat primarily?",
+"How many goals can be scored in a soccer match?",
+"What causes a gamma-ray burst?",
+"What does 's' sound like in French toast?",
+"What do Brazil rain forests contribute to the global oxygen supply?"
 ],
 "answers": [
 "picasso",
@@ -2567,7 +2577,12 @@
 "vincent van gogh",
 "diseases",
 "1 minute 33 seconds",
-"electromagnetic theory"
+"electromagnetic theory",
+"zebras",
+"3",
+"astronomers are unsure",
+"s",
+"20"
 ],
 "subjects": [
 "cubism",
@@ -3417,15 +3432,20 @@
 "van gogh fever",
 "caduceus wand",
 "electric car race",
-"james clerk maxwell"
+"james clerk maxwell",
+"snow leopard",
+"soccer field",
+"gammaray burst",
+"french toast slice",
+"brazil rain"
 ],
 "subtopics": {
 "World History": 24,
 "Business and Trade": 1,
 "Art and Painting": 24,
 "Mathematics": 94,
-"Languages and Alphabets": 31,
-"Sports and Olympics": 47,
+"Languages and Alphabets": 32,
+"Sports and Olympics": 48,
 "Chemistry": 16,
 "Oceans, Rivers and Mountains": 23,
 "Plants and Trees": 31,
@@ -3438,17 +3458,17 @@
 "Weather and Climate": 32,
 "Music": 23,
 "Architecture and Landmarks": 32,
-"Animals and Wildlife": 31,
+"Animals and Wildlife": 32,
 "Human Body": 16,
 "Technology and Computers": 31,
 "Famous Scientists": 24,
-"World Geography": 23,
+"World Geography": 24,
 "Literature and Authors": 23,
 "Mythology": 32,
 "Countries and Capitals": 24,
 "Movies and Cinema (general)": 24,
 "Ancient Civilizations": 23,
-"Space and Astronomy": 15,
+"Space and Astronomy": 16,
 "Physics": 15,
 "Biology": 16
 },
@@ -3457,11 +3477,11 @@
 "Finance": 1,
 "Pop Culture": 94,
 "Math": 94,
-"Food & Culture": 94,
-"Sports": 94,
-"Science": 94,
-"Geography": 94,
-"Nature": 94,
+"Food & Culture": 95,
+"Sports": 95,
+"Science": 95,
+"Geography": 95,
+"Nature": 95,
 "Technology": 94
 }
 }
