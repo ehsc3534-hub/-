@@ -852,7 +852,12 @@
 "48dc2e92fd3b346388723476905ba6fdd25ff85e",
 "3a90c2068775be7744b061d789dfb63e96f08879",
 "5744c3cb056a14bc4329717f2cd2e9e6d51a2b08",
-"f24cadb9282fe696619e4d7ec76aefcf77209c47"
+"f24cadb9282fe696619e4d7ec76aefcf77209c47",
+"9598658b5b1850c738ee3c32a9ff0a0cdad8d783",
+"7f816ae407a12c512e6f6726d38680522e7d528d",
+"de0a9576890bf9238fb040baa4fbd2cc3fa0d988",
+"13898cb980d53575f3af4baad52cad0586b6c89f",
+"1f2237322df9b2dc44840f27834781d3c39e4c6e"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1707,7 +1712,12 @@
 "What shape is a normal distribution graph?",
 "What country's royal residence is the Chedi Temple?",
 "What causes La Niña?",
-"What did a flying car attempt to do?"
+"What did a flying car attempt to do?",
+"What pH level is found in pure water?",
+"Who painted the Night Café in Arles?",
+"What does the caduceus wand symbolize in ancient Greek mythology?",
+"What time did the electric car record its fastest lap?",
+"What theory did Maxwell develop that explained electromagnetism and light?"
 ],
 "answers": [
 "picasso",
@@ -2552,7 +2562,12 @@
 "bellshaped",
 "thailand",
 "cool ocean temperatures",
-"take off"
+"take off",
+"7",
+"vincent van gogh",
+"diseases",
+"1 minute 33 seconds",
+"electromagnetic theory"
 ],
 "subjects": [
 "cubism",
@@ -3397,16 +3412,21 @@
 "bell curve",
 "royal chedi",
 "el nio effect",
-"car"
+"car",
+"ph levels",
+"van gogh fever",
+"caduceus wand",
+"electric car race",
+"james clerk maxwell"
 ],
 "subtopics": {
 "World History": 24,
 "Business and Trade": 1,
-"Art and Painting": 23,
+"Art and Painting": 24,
 "Mathematics": 94,
 "Languages and Alphabets": 31,
 "Sports and Olympics": 47,
-"Chemistry": 15,
+"Chemistry": 16,
 "Oceans, Rivers and Mountains": 23,
 "Plants and Trees": 31,
 "Transport and Vehicles": 31,
@@ -3414,17 +3434,17 @@
 "Everyday Science": 16,
 "Famous Inventions": 24,
 "Food and Drinks": 31,
-"World Records": 46,
+"World Records": 47,
 "Weather and Climate": 32,
 "Music": 23,
 "Architecture and Landmarks": 32,
 "Animals and Wildlife": 31,
 "Human Body": 16,
 "Technology and Computers": 31,
-"Famous Scientists": 23,
+"Famous Scientists": 24,
 "World Geography": 23,
 "Literature and Authors": 23,
-"Mythology": 31,
+"Mythology": 32,
 "Countries and Capitals": 24,
 "Movies and Cinema (general)": 24,
 "Ancient Civilizations": 23,
@@ -3433,13 +3453,13 @@
 "Biology": 16
 },
 "cats": {
-"History": 94,
+"History": 95,
 "Finance": 1,
-"Pop Culture": 93,
+"Pop Culture": 94,
 "Math": 94,
-"Food & Culture": 93,
-"Sports": 93,
-"Science": 93,
+"Food & Culture": 94,
+"Sports": 94,
+"Science": 94,
 "Geography": 94,
 "Nature": 94,
 "Technology": 94
