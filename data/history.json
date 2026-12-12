@@ -847,7 +847,12 @@
 "3bd24b7a733adfde7c7c42cfb860a365076dd7a0",
 "04abf1f6503e0636a7d63ad79b2d1a5ac9cf5ed4",
 "e04e9eac970821d6381e9759265b81ec10ce770b",
-"39491a01223b33629191a89b3a19e6095df3f8af"
+"39491a01223b33629191a89b3a19e6095df3f8af",
+"1af389d233cb2e1c66e9cef78bbd3113eb738c08",
+"48dc2e92fd3b346388723476905ba6fdd25ff85e",
+"3a90c2068775be7744b061d789dfb63e96f08879",
+"5744c3cb056a14bc4329717f2cd2e9e6d51a2b08",
+"f24cadb9282fe696619e4d7ec76aefcf77209c47"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1697,7 +1702,12 @@
 "What set of numbers contains all real numbers but excludes negatives?",
 "What creature does Zeus transform Medusa into?",
 "Which currency uses the Schwarzwald-Deichs mark?",
-"What did the apes use grooming for?"
+"What did the apes use grooming for?",
+"What material is Cristo de Cobre made of?",
+"What shape is a normal distribution graph?",
+"What country's royal residence is the Chedi Temple?",
+"What causes La Niña?",
+"What did a flying car attempt to do?"
 ],
 "answers": [
 "picasso",
@@ -2537,7 +2547,12 @@
 "r",
 "snake",
 "swiss franc",
-"social bonding"
+"social bonding",
+"bronze",
+"bellshaped",
+"thailand",
+"cool ocean temperatures",
+"take off"
 ],
 "subjects": [
 "cubism",
@@ -3377,13 +3392,18 @@
 "cantor set",
 "goddess zeus",
 "schwarzwaldecken flag",
-"gorilla grooming"
+"gorilla grooming",
+"cristo de cobre",
+"bell curve",
+"royal chedi",
+"el nio effect",
+"car"
 ],
 "subtopics": {
 "World History": 24,
 "Business and Trade": 1,
 "Art and Painting": 23,
-"Mathematics": 93,
+"Mathematics": 94,
 "Languages and Alphabets": 31,
 "Sports and Olympics": 47,
 "Chemistry": 15,
@@ -3392,12 +3412,12 @@
 "Transport and Vehicles": 31,
 "Currencies and Flags": 24,
 "Everyday Science": 16,
-"Famous Inventions": 23,
+"Famous Inventions": 24,
 "Food and Drinks": 31,
 "World Records": 46,
-"Weather and Climate": 31,
+"Weather and Climate": 32,
 "Music": 23,
-"Architecture and Landmarks": 31,
+"Architecture and Landmarks": 32,
 "Animals and Wildlife": 31,
 "Human Body": 16,
 "Technology and Computers": 31,
@@ -3405,7 +3425,7 @@
 "World Geography": 23,
 "Literature and Authors": 23,
 "Mythology": 31,
-"Countries and Capitals": 23,
+"Countries and Capitals": 24,
 "Movies and Cinema (general)": 24,
 "Ancient Civilizations": 23,
 "Space and Astronomy": 15,
@@ -3413,15 +3433,15 @@
 "Biology": 16
 },
 "cats": {
-"History": 93,
+"History": 94,
 "Finance": 1,
 "Pop Culture": 93,
-"Math": 93,
+"Math": 94,
 "Food & Culture": 93,
 "Sports": 93,
 "Science": 93,
-"Geography": 93,
-"Nature": 93,
-"Technology": 93
+"Geography": 94,
+"Nature": 94,
+"Technology": 94
 }
 }
