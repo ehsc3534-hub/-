@@ -872,7 +872,12 @@
 "fb9dda47bc3f1ee1a07a56e6e5d216054efd6b43",
 "dd3eb548df6e3c6c12fc2ff79c54ee192dd012d8",
 "4d71bf0fa6b387795ba6e2065f596292c1f6e357",
-"d8095806067b89ce3b936a6e4171c814fa78c6a4"
+"d8095806067b89ce3b936a6e4171c814fa78c6a4",
+"e392c394539b2994c7d1acafe1101066ece87b1d",
+"6234c6289613a61bd55a69b1d3cfba97455e49a4",
+"abac8dd6b3bcf5eecc8237ca94d10b8a46b12567",
+"6b30e598796b0ef4e2cc9469920c49a239f55c45",
+"885cab367f476e63a516b3c552ba1d4295b8d3dd"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1747,7 +1752,12 @@
 "What savory spread is traditionally made from pork fat?",
 "What formed Mount Everest?",
 "What mathematical constant did Hypatia compute to 7 decimal places?",
-"What instrument plays the Cello Suite?"
+"What instrument plays the Cello Suite?",
+"Who was the pharaoh during the construction of the tomb of Tutankhamun?",
+"What does green grid technology reduce in electricity usage?",
+"What record does Brazil hold for most World Cup titles?",
+"What ingredient is used to make Pâté de fois gras?",
+"What does curdling dairy mean?"
 ],
 "answers": [
 "picasso",
@@ -2612,7 +2622,12 @@
 "pt",
 "tectonic plate movement",
 "pi",
-"violoncello"
+"violoncello",
+"ay",
+"peak loads",
+"5",
+"duck liver",
+"coagulation"
 ],
 "subjects": [
 "cubism",
@@ -3477,7 +3492,12 @@
 "pt",
 "mount everest",
 "hypatia of alexandria",
-"js bachs cello suite"
+"js bachs cello suite",
+"pharaoh tomb",
+"green grid",
+"world cup football brazil",
+"pt de fois gras",
+"indian diet"
 ],
 "subtopics": {
 "World History": 24,
@@ -3493,35 +3513,35 @@
 "Currencies and Flags": 24,
 "Everyday Science": 16,
 "Famous Inventions": 24,
-"Food and Drinks": 32,
-"World Records": 48,
+"Food and Drinks": 33,
+"World Records": 49,
 "Weather and Climate": 32,
 "Music": 24,
 "Architecture and Landmarks": 32,
 "Animals and Wildlife": 32,
-"Human Body": 16,
-"Technology and Computers": 31,
+"Human Body": 17,
+"Technology and Computers": 32,
 "Famous Scientists": 24,
 "World Geography": 24,
 "Literature and Authors": 24,
 "Mythology": 32,
 "Countries and Capitals": 24,
 "Movies and Cinema (general)": 24,
-"Ancient Civilizations": 23,
+"Ancient Civilizations": 24,
 "Space and Astronomy": 16,
 "Physics": 16,
 "Biology": 16
 },
 "cats": {
-"History": 95,
+"History": 96,
 "Finance": 1,
 "Pop Culture": 96,
 "Math": 96,
-"Food & Culture": 96,
-"Sports": 96,
-"Science": 96,
+"Food & Culture": 97,
+"Sports": 97,
+"Science": 97,
 "Geography": 96,
 "Nature": 96,
-"Technology": 95
+"Technology": 96
 }
 }
