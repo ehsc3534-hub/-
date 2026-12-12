@@ -862,7 +862,12 @@
 "112644ced37dbb2db658cb640133603bc63feb9d",
 "ae0ac622d701ffbfd1badeec3b0470587ed6efbc",
 "03e9babed3f1be91dedbb8356c9e22e1f0cb6335",
-"c2a14aa85bf29bc4c0531c5ebe8b18e81724e228"
+"c2a14aa85bf29bc4c0531c5ebe8b18e81724e228",
+"1adc899cb13b15baf2e04300cccf2bcfc745780a",
+"cf1a6cb1eb6042b436ff1eda591699c32f0549aa",
+"d5948f178c58a034c020a23911c29a02dec3a5f9",
+"c192fad94f3e842659946f83c13dac2758e75c30",
+"00718d1f9de916ea4610937ceffc956994481d79"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1727,7 +1732,12 @@
 "How many goals can be scored in a soccer match?",
 "What causes a gamma-ray burst?",
 "What does 's' sound like in French toast?",
-"What do Brazil rain forests contribute to the global oxygen supply?"
+"What do Brazil rain forests contribute to the global oxygen supply?",
+"What geometric shape is used in kendo armor?",
+"What propels a hovercraft through water?",
+"Who wrote 'On the Origin of Species'?",
+"What type of oil is extracted from Eucalyptus leaves?",
+"What is the longest ferret trick recorded?"
 ],
 "answers": [
 "picasso",
@@ -2582,7 +2592,12 @@
 "3",
 "astronomers are unsure",
 "s",
-"20"
+"20",
+"triangle",
+"airbags",
+"charles darwin",
+"eucalyptol oil",
+"hopping over a bar"
 ],
 "subjects": [
 "cubism",
@@ -3437,24 +3452,29 @@
 "soccer field",
 "gammaray burst",
 "french toast slice",
-"brazil rain"
+"brazil rain",
+"japanese kendo",
+"hovercraft",
+"sputnik launch",
+"eucalyptus oil",
+"ferret tricks"
 ],
 "subtopics": {
 "World History": 24,
 "Business and Trade": 1,
 "Art and Painting": 24,
-"Mathematics": 94,
+"Mathematics": 95,
 "Languages and Alphabets": 32,
 "Sports and Olympics": 48,
 "Chemistry": 16,
 "Oceans, Rivers and Mountains": 23,
-"Plants and Trees": 31,
-"Transport and Vehicles": 31,
+"Plants and Trees": 32,
+"Transport and Vehicles": 32,
 "Currencies and Flags": 24,
 "Everyday Science": 16,
 "Famous Inventions": 24,
 "Food and Drinks": 31,
-"World Records": 47,
+"World Records": 48,
 "Weather and Climate": 32,
 "Music": 23,
 "Architecture and Landmarks": 32,
@@ -3463,7 +3483,7 @@
 "Technology and Computers": 31,
 "Famous Scientists": 24,
 "World Geography": 24,
-"Literature and Authors": 23,
+"Literature and Authors": 24,
 "Mythology": 32,
 "Countries and Capitals": 24,
 "Movies and Cinema (general)": 24,
@@ -3475,13 +3495,13 @@
 "cats": {
 "History": 95,
 "Finance": 1,
-"Pop Culture": 94,
-"Math": 94,
+"Pop Culture": 95,
+"Math": 95,
 "Food & Culture": 95,
-"Sports": 95,
+"Sports": 96,
 "Science": 95,
 "Geography": 95,
-"Nature": 95,
-"Technology": 94
+"Nature": 96,
+"Technology": 95
 }
 }
