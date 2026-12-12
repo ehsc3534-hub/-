@@ -867,7 +867,12 @@
 "cf1a6cb1eb6042b436ff1eda591699c32f0549aa",
 "d5948f178c58a034c020a23911c29a02dec3a5f9",
 "c192fad94f3e842659946f83c13dac2758e75c30",
-"00718d1f9de916ea4610937ceffc956994481d79"
+"00718d1f9de916ea4610937ceffc956994481d79",
+"9ad292fdbd7a5f84d340e97d34c3f4427833f2ce",
+"fb9dda47bc3f1ee1a07a56e6e5d216054efd6b43",
+"dd3eb548df6e3c6c12fc2ff79c54ee192dd012d8",
+"4d71bf0fa6b387795ba6e2065f596292c1f6e357",
+"d8095806067b89ce3b936a6e4171c814fa78c6a4"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1737,7 +1742,12 @@
 "What propels a hovercraft through water?",
 "Who wrote 'On the Origin of Species'?",
 "What type of oil is extracted from Eucalyptus leaves?",
-"What is the longest ferret trick recorded?"
+"What is the longest ferret trick recorded?",
+"What part of the visible light spectrum is violet?",
+"What savory spread is traditionally made from pork fat?",
+"What formed Mount Everest?",
+"What mathematical constant did Hypatia compute to 7 decimal places?",
+"What instrument plays the Cello Suite?"
 ],
 "answers": [
 "picasso",
@@ -2597,7 +2607,12 @@
 "airbags",
 "charles darwin",
 "eucalyptol oil",
-"hopping over a bar"
+"hopping over a bar",
+"uv",
+"pt",
+"tectonic plate movement",
+"pi",
+"violoncello"
 ],
 "subjects": [
 "cubism",
@@ -3457,26 +3472,31 @@
 "hovercraft",
 "sputnik launch",
 "eucalyptus oil",
-"ferret tricks"
+"ferret tricks",
+"light spectrum",
+"pt",
+"mount everest",
+"hypatia of alexandria",
+"js bachs cello suite"
 ],
 "subtopics": {
 "World History": 24,
 "Business and Trade": 1,
 "Art and Painting": 24,
-"Mathematics": 95,
+"Mathematics": 96,
 "Languages and Alphabets": 32,
 "Sports and Olympics": 48,
 "Chemistry": 16,
-"Oceans, Rivers and Mountains": 23,
+"Oceans, Rivers and Mountains": 24,
 "Plants and Trees": 32,
 "Transport and Vehicles": 32,
 "Currencies and Flags": 24,
 "Everyday Science": 16,
 "Famous Inventions": 24,
-"Food and Drinks": 31,
+"Food and Drinks": 32,
 "World Records": 48,
 "Weather and Climate": 32,
-"Music": 23,
+"Music": 24,
 "Architecture and Landmarks": 32,
 "Animals and Wildlife": 32,
 "Human Body": 16,
@@ -3489,18 +3509,18 @@
 "Movies and Cinema (general)": 24,
 "Ancient Civilizations": 23,
 "Space and Astronomy": 16,
-"Physics": 15,
+"Physics": 16,
 "Biology": 16
 },
 "cats": {
 "History": 95,
 "Finance": 1,
-"Pop Culture": 95,
-"Math": 95,
-"Food & Culture": 95,
+"Pop Culture": 96,
+"Math": 96,
+"Food & Culture": 96,
 "Sports": 96,
-"Science": 95,
-"Geography": 95,
+"Science": 96,
+"Geography": 96,
 "Nature": 96,
 "Technology": 95
 }
