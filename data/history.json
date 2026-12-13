@@ -882,7 +882,12 @@
 "be8abacc0103ca896bc0ab57a2d494569653d6e4",
 "7df697e90cdfafe2ebb9d4efd52dfb6127fd3479",
 "dfa6b6db9daabeca3c046e4776e1db8adefe5a78",
-"6657552ea0841966e43d8827032c61f8d8fc4216"
+"6657552ea0841966e43d8827032c61f8d8fc4216",
+"579870e47aa553031386e823a6aa510acf0a1f8b",
+"87a25cb9202a43436bff3da84b955052ff90126a",
+"134c601dc9b7248c829b871d584d2b294e02fb3e",
+"33784076c8285f455d2443c63cdee2dff9a0db22",
+"59c7c61784066d7adda8c1465f0bb76c5580a8fe"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1767,7 +1772,12 @@
 "What Babylonian numeral represented 60?",
 "What plant species is known as Sapphire Cove?",
 "What river feeds into Iguazu Falls?",
-"What year did the Shroud of Turin allegedly wrap Jesus?"
+"What year did the Shroud of Turin allegedly wrap Jesus?",
+"What instrument is associated with Kora?",
+"What does a molecule do in a cell?",
+"What year did the Rice cooker first appear?",
+"What was Qin Jiushao's contribution to mathematics?",
+"What event does Rhythmic Gymnastics originate from?"
 ],
 "answers": [
 "picasso",
@@ -2642,7 +2652,12 @@
 "u",
 "cryptostemma zeylanicum",
 "parana",
-"1432"
+"1432",
+"horn",
+"carry out tasks",
+"1971",
+"algorithms",
+"olympics"
 ],
 "subjects": [
 "cubism",
@@ -3517,26 +3532,31 @@
 "babylonian numerals",
 "sapphire cove",
 "iguazu falls",
-"shroud of turin"
+"shroud of turin",
+"kora instrument",
+"molecular machine",
+"rice cooker",
+"qin jiushao algorithm",
+"rhythmic gymnastics"
 ],
 "subtopics": {
 "World History": 24,
 "Business and Trade": 1,
 "Art and Painting": 24,
-"Mathematics": 97,
+"Mathematics": 98,
 "Languages and Alphabets": 32,
-"Sports and Olympics": 48,
+"Sports and Olympics": 49,
 "Chemistry": 16,
 "Oceans, Rivers and Mountains": 24,
 "Plants and Trees": 33,
 "Transport and Vehicles": 33,
 "Currencies and Flags": 24,
-"Everyday Science": 16,
-"Famous Inventions": 24,
+"Everyday Science": 17,
+"Famous Inventions": 25,
 "Food and Drinks": 33,
 "World Records": 49,
 "Weather and Climate": 32,
-"Music": 24,
+"Music": 25,
 "Architecture and Landmarks": 32,
 "Animals and Wildlife": 32,
 "Human Body": 17,
@@ -3553,13 +3573,13 @@
 "Biology": 16
 },
 "cats": {
-"History": 97,
+"History": 98,
 "Finance": 1,
-"Pop Culture": 96,
-"Math": 97,
+"Pop Culture": 97,
+"Math": 98,
 "Food & Culture": 97,
-"Sports": 97,
-"Science": 97,
+"Sports": 98,
+"Science": 98,
 "Geography": 97,
 "Nature": 97,
 "Technology": 97
