@@ -897,7 +897,12 @@
 "43dbac981bc49b62513dc0c28328ad6c32d5aa10",
 "1ba70a37f7abc7a78bb3c9016316ef7be25d2961",
 "a66e19856a3d434ada94d8ab866b5a90500ac41d",
-"9f5164174d24f76904c2430ab1e6d08893f0ff05"
+"9f5164174d24f76904c2430ab1e6d08893f0ff05",
+"e53c7654e20727b878d47c05713468f669fcd81a",
+"3d93178483ebf0d6f028c5b34ba8b89c2843322c",
+"b353b6896676b96bd755c41fa5941bab88dc02b8",
+"64bdbefd1498cbe9d117f308cb9864cd6d08cfa0",
+"5ef84cf9e8b991cb25f567a6ce67cc29e1dc8c1d"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1797,7 +1802,12 @@
 "What series of numbers does Fibonacci start with?",
 "Which text contains the Bhagavad Gita?",
 "What material is the exterior walls of the Great Mosque of Djenné made of?",
-"What do Tesla coils do with electrical resonance?"
+"What do Tesla coils do with electrical resonance?",
+"What do walruses use to catch fish?",
+"What currency is on the obverse side of the Golden eagle coin?",
+"Which painting has the longest title?",
+"What did the Maginot Line protect against?",
+"What does Planck's constant define in quantum mechanics?"
 ],
 "answers": [
 "picasso",
@@ -2687,7 +2697,12 @@
 "0 1",
 "bhagavata purana",
 "clay",
-"generate highfrequency currents"
+"generate highfrequency currents",
+"jaw",
+"dollar",
+"the sistine chapel ceiling",
+"germany",
+"quantum of action"
 ],
 "subjects": [
 "cubism",
@@ -3577,10 +3592,15 @@
 "abelian",
 "sacred texts",
 "great mosque of djenn",
-"tesla coil"
+"tesla coil",
+"walrus",
+"golden eagle coin",
+"most famous painting",
+"maginot line",
+"plancks constant"
 ],
 "subtopics": {
-"World History": 24,
+"World History": 25,
 "Business and Trade": 1,
 "Art and Painting": 25,
 "Mathematics": 99,
@@ -3590,15 +3610,15 @@
 "Oceans, Rivers and Mountains": 25,
 "Plants and Trees": 33,
 "Transport and Vehicles": 33,
-"Currencies and Flags": 24,
+"Currencies and Flags": 25,
 "Everyday Science": 17,
 "Famous Inventions": 25,
 "Food and Drinks": 33,
-"World Records": 49,
+"World Records": 50,
 "Weather and Climate": 33,
 "Music": 25,
 "Architecture and Landmarks": 33,
-"Animals and Wildlife": 32,
+"Animals and Wildlife": 33,
 "Human Body": 17,
 "Technology and Computers": 33,
 "Famous Scientists": 24,
@@ -3609,19 +3629,19 @@
 "Movies and Cinema (general)": 25,
 "Ancient Civilizations": 25,
 "Space and Astronomy": 16,
-"Physics": 16,
+"Physics": 17,
 "Biology": 16
 },
 "cats": {
-"History": 98,
+"History": 99,
 "Finance": 1,
 "Pop Culture": 99,
 "Math": 99,
 "Food & Culture": 99,
-"Sports": 98,
-"Science": 99,
-"Geography": 98,
-"Nature": 98,
+"Sports": 99,
+"Science": 100,
+"Geography": 99,
+"Nature": 99,
 "Technology": 99
 }
 }
