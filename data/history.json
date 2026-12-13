@@ -902,7 +902,12 @@
 "3d93178483ebf0d6f028c5b34ba8b89c2843322c",
 "b353b6896676b96bd755c41fa5941bab88dc02b8",
 "64bdbefd1498cbe9d117f308cb9864cd6d08cfa0",
-"5ef84cf9e8b991cb25f567a6ce67cc29e1dc8c1d"
+"5ef84cf9e8b991cb25f567a6ce67cc29e1dc8c1d",
+"242c38afd9637d74cc5155bdc583397cee92ff7c",
+"9a6a687d700f218619ab9b0eb22a43a3a9031126",
+"de240ff030031693a02a7c20c991a40793aae42b",
+"b9aa177ce8f9b94f5ae7cf1cc531b741b85eaa8b",
+"a2138c864a36fae68bf7fb1924bf864401c16e5f"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1807,7 +1812,12 @@
 "What currency is on the obverse side of the Golden eagle coin?",
 "Which painting has the longest title?",
 "What did the Maginot Line protect against?",
-"What does Planck's constant define in quantum mechanics?"
+"What does Planck's constant define in quantum mechanics?",
+"What ingredient is crucial for an omelet's texture?",
+"What country borders the Bermuda Triangle?",
+"What is the maximum number of comparisons in a binary search on a list of 15 elements?",
+"What do camel thorns store water in?",
+"Who wrote 'Cubism'?"
 ],
 "answers": [
 "picasso",
@@ -2702,7 +2712,12 @@
 "dollar",
 "the sistine chapel ceiling",
 "germany",
-"quantum of action"
+"quantum of action",
+"eggs",
+"dominican republic",
+"31",
+"tubes",
+"george seurat"
 ],
 "subjects": [
 "cubism",
@@ -3597,23 +3612,28 @@
 "golden eagle coin",
 "most famous painting",
 "maginot line",
-"plancks constant"
+"plancks constant",
+"omelet",
+"bermuda triangle",
+"binary search",
+"camel thorn",
+"cubist painting"
 ],
 "subtopics": {
 "World History": 25,
 "Business and Trade": 1,
 "Art and Painting": 25,
-"Mathematics": 99,
+"Mathematics": 100,
 "Languages and Alphabets": 33,
 "Sports and Olympics": 49,
 "Chemistry": 17,
 "Oceans, Rivers and Mountains": 25,
-"Plants and Trees": 33,
+"Plants and Trees": 34,
 "Transport and Vehicles": 33,
 "Currencies and Flags": 25,
 "Everyday Science": 17,
 "Famous Inventions": 25,
-"Food and Drinks": 33,
+"Food and Drinks": 34,
 "World Records": 50,
 "Weather and Climate": 33,
 "Music": 25,
@@ -3623,9 +3643,9 @@
 "Technology and Computers": 33,
 "Famous Scientists": 24,
 "World Geography": 25,
-"Literature and Authors": 24,
+"Literature and Authors": 25,
 "Mythology": 33,
-"Countries and Capitals": 24,
+"Countries and Capitals": 25,
 "Movies and Cinema (general)": 25,
 "Ancient Civilizations": 25,
 "Space and Astronomy": 16,
@@ -3635,13 +3655,13 @@
 "cats": {
 "History": 99,
 "Finance": 1,
-"Pop Culture": 99,
-"Math": 99,
-"Food & Culture": 99,
+"Pop Culture": 100,
+"Math": 100,
+"Food & Culture": 100,
 "Sports": 99,
 "Science": 100,
-"Geography": 99,
-"Nature": 99,
+"Geography": 100,
+"Nature": 100,
 "Technology": 99
 }
 }
