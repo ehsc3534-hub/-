@@ -892,7 +892,12 @@
 "95477d13bc4c2f3fa19374038dd7a1329641638b",
 "662e1f7686d5892643f8716b37bfd939b1abdd9b",
 "9fc588aa37300b203c0f1b8d16a3b7b0a5c6018b",
-"56250220b9e97102d88ebf072ce89d501690e95d"
+"56250220b9e97102d88ebf072ce89d501690e95d",
+"6294d35bb98e179aeb7ef26477ec5869c70c1708",
+"43dbac981bc49b62513dc0c28328ad6c32d5aa10",
+"1ba70a37f7abc7a78bb3c9016316ef7be25d2961",
+"a66e19856a3d434ada94d8ab866b5a90500ac41d",
+"9f5164174d24f76904c2430ab1e6d08893f0ff05"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1787,7 +1792,12 @@
 "What does the Welsh Dragon represent?",
 "What causes the formation of rainbow arcs on sunny days?",
 "Who directed the 2019 animated film 'Spider-Man: Into the Spider-Verse'?",
-"What do rivers flow into in the Amazon Jungle?"
+"What do rivers flow into in the Amazon Jungle?",
+"What shape is a cube when viewed from one vertex?",
+"What series of numbers does Fibonacci start with?",
+"Which text contains the Bhagavad Gita?",
+"What material is the exterior walls of the Great Mosque of Djenné made of?",
+"What do Tesla coils do with electrical resonance?"
 ],
 "answers": [
 "picasso",
@@ -2672,7 +2682,12 @@
 "welshness",
 "light refraction",
 "jonie pesce",
-"oceans"
+"oceans",
+"hexagonal",
+"0 1",
+"bhagavata purana",
+"clay",
+"generate highfrequency currents"
 ],
 "subjects": [
 "cubism",
@@ -3557,16 +3572,21 @@
 "welsh dragon",
 "sunny day",
 "hola world",
-"amazon jungle"
+"amazon jungle",
+"perspective drawing",
+"abelian",
+"sacred texts",
+"great mosque of djenn",
+"tesla coil"
 ],
 "subtopics": {
 "World History": 24,
 "Business and Trade": 1,
-"Art and Painting": 24,
-"Mathematics": 98,
+"Art and Painting": 25,
+"Mathematics": 99,
 "Languages and Alphabets": 33,
 "Sports and Olympics": 49,
-"Chemistry": 16,
+"Chemistry": 17,
 "Oceans, Rivers and Mountains": 25,
 "Plants and Trees": 33,
 "Transport and Vehicles": 33,
@@ -3577,14 +3597,14 @@
 "World Records": 49,
 "Weather and Climate": 33,
 "Music": 25,
-"Architecture and Landmarks": 32,
+"Architecture and Landmarks": 33,
 "Animals and Wildlife": 32,
 "Human Body": 17,
 "Technology and Computers": 33,
 "Famous Scientists": 24,
 "World Geography": 25,
 "Literature and Authors": 24,
-"Mythology": 32,
+"Mythology": 33,
 "Countries and Capitals": 24,
 "Movies and Cinema (general)": 25,
 "Ancient Civilizations": 25,
@@ -3595,13 +3615,13 @@
 "cats": {
 "History": 98,
 "Finance": 1,
-"Pop Culture": 98,
-"Math": 98,
-"Food & Culture": 98,
+"Pop Culture": 99,
+"Math": 99,
+"Food & Culture": 99,
 "Sports": 98,
-"Science": 98,
+"Science": 99,
 "Geography": 98,
 "Nature": 98,
-"Technology": 98
+"Technology": 99
 }
 }
