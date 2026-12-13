@@ -887,7 +887,12 @@
 "87a25cb9202a43436bff3da84b955052ff90126a",
 "134c601dc9b7248c829b871d584d2b294e02fb3e",
 "33784076c8285f455d2443c63cdee2dff9a0db22",
-"59c7c61784066d7adda8c1465f0bb76c5580a8fe"
+"59c7c61784066d7adda8c1465f0bb76c5580a8fe",
+"aebc66a0d595e58e91ab7ba1530636c2c8f269b6",
+"95477d13bc4c2f3fa19374038dd7a1329641638b",
+"662e1f7686d5892643f8716b37bfd939b1abdd9b",
+"9fc588aa37300b203c0f1b8d16a3b7b0a5c6018b",
+"56250220b9e97102d88ebf072ce89d501690e95d"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1777,7 +1782,12 @@
 "What does a molecule do in a cell?",
 "What year did the Rice cooker first appear?",
 "What was Qin Jiushao's contribution to mathematics?",
-"What event does Rhythmic Gymnastics originate from?"
+"What event does Rhythmic Gymnastics originate from?",
+"What does the Indian Code of Criminal Procedure regulate?",
+"What does the Welsh Dragon represent?",
+"What causes the formation of rainbow arcs on sunny days?",
+"Who directed the 2019 animated film 'Spider-Man: Into the Spider-Verse'?",
+"What do rivers flow into in the Amazon Jungle?"
 ],
 "answers": [
 "picasso",
@@ -2657,7 +2667,12 @@
 "carry out tasks",
 "1971",
 "algorithms",
-"olympics"
+"olympics",
+"crimes",
+"welshness",
+"light refraction",
+"jonie pesce",
+"oceans"
 ],
 "subjects": [
 "cubism",
@@ -3537,17 +3552,22 @@
 "molecular machine",
 "rice cooker",
 "qin jiushao algorithm",
-"rhythmic gymnastics"
+"rhythmic gymnastics",
+"india code",
+"welsh dragon",
+"sunny day",
+"hola world",
+"amazon jungle"
 ],
 "subtopics": {
 "World History": 24,
 "Business and Trade": 1,
 "Art and Painting": 24,
 "Mathematics": 98,
-"Languages and Alphabets": 32,
+"Languages and Alphabets": 33,
 "Sports and Olympics": 49,
 "Chemistry": 16,
-"Oceans, Rivers and Mountains": 24,
+"Oceans, Rivers and Mountains": 25,
 "Plants and Trees": 33,
 "Transport and Vehicles": 33,
 "Currencies and Flags": 24,
@@ -3555,18 +3575,18 @@
 "Famous Inventions": 25,
 "Food and Drinks": 33,
 "World Records": 49,
-"Weather and Climate": 32,
+"Weather and Climate": 33,
 "Music": 25,
 "Architecture and Landmarks": 32,
 "Animals and Wildlife": 32,
 "Human Body": 17,
-"Technology and Computers": 32,
+"Technology and Computers": 33,
 "Famous Scientists": 24,
 "World Geography": 25,
 "Literature and Authors": 24,
 "Mythology": 32,
 "Countries and Capitals": 24,
-"Movies and Cinema (general)": 24,
+"Movies and Cinema (general)": 25,
 "Ancient Civilizations": 25,
 "Space and Astronomy": 16,
 "Physics": 16,
@@ -3575,13 +3595,13 @@
 "cats": {
 "History": 98,
 "Finance": 1,
-"Pop Culture": 97,
+"Pop Culture": 98,
 "Math": 98,
-"Food & Culture": 97,
+"Food & Culture": 98,
 "Sports": 98,
 "Science": 98,
-"Geography": 97,
-"Nature": 97,
-"Technology": 97
+"Geography": 98,
+"Nature": 98,
+"Technology": 98
 }
 }
