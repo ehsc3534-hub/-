@@ -877,7 +877,12 @@
 "6234c6289613a61bd55a69b1d3cfba97455e49a4",
 "abac8dd6b3bcf5eecc8237ca94d10b8a46b12567",
 "6b30e598796b0ef4e2cc9469920c49a239f55c45",
-"885cab367f476e63a516b3c552ba1d4295b8d3dd"
+"885cab367f476e63a516b3c552ba1d4295b8d3dd",
+"9483dfd018d061787df4c926cc65bdc119e15d5e",
+"be8abacc0103ca896bc0ab57a2d494569653d6e4",
+"7df697e90cdfafe2ebb9d4efd52dfb6127fd3479",
+"dfa6b6db9daabeca3c046e4776e1db8adefe5a78",
+"6657552ea0841966e43d8827032c61f8d8fc4216"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1757,7 +1762,12 @@
 "What does green grid technology reduce in electricity usage?",
 "What record does Brazil hold for most World Cup titles?",
 "What ingredient is used to make Pâté de fois gras?",
-"What does curdling dairy mean?"
+"What does curdling dairy mean?",
+"What was the first submarine with a functional torpedo?",
+"What Babylonian numeral represented 60?",
+"What plant species is known as Sapphire Cove?",
+"What river feeds into Iguazu Falls?",
+"What year did the Shroud of Turin allegedly wrap Jesus?"
 ],
 "answers": [
 "picasso",
@@ -2627,7 +2637,12 @@
 "peak loads",
 "5",
 "duck liver",
-"coagulation"
+"coagulation",
+"m2",
+"u",
+"cryptostemma zeylanicum",
+"parana",
+"1432"
 ],
 "subjects": [
 "cubism",
@@ -3497,19 +3512,24 @@
 "green grid",
 "world cup football brazil",
 "pt de fois gras",
-"indian diet"
+"indian diet",
+"submarine torpedo",
+"babylonian numerals",
+"sapphire cove",
+"iguazu falls",
+"shroud of turin"
 ],
 "subtopics": {
 "World History": 24,
 "Business and Trade": 1,
 "Art and Painting": 24,
-"Mathematics": 96,
+"Mathematics": 97,
 "Languages and Alphabets": 32,
 "Sports and Olympics": 48,
 "Chemistry": 16,
 "Oceans, Rivers and Mountains": 24,
-"Plants and Trees": 32,
-"Transport and Vehicles": 32,
+"Plants and Trees": 33,
+"Transport and Vehicles": 33,
 "Currencies and Flags": 24,
 "Everyday Science": 16,
 "Famous Inventions": 24,
@@ -3522,26 +3542,26 @@
 "Human Body": 17,
 "Technology and Computers": 32,
 "Famous Scientists": 24,
-"World Geography": 24,
+"World Geography": 25,
 "Literature and Authors": 24,
 "Mythology": 32,
 "Countries and Capitals": 24,
 "Movies and Cinema (general)": 24,
-"Ancient Civilizations": 24,
+"Ancient Civilizations": 25,
 "Space and Astronomy": 16,
 "Physics": 16,
 "Biology": 16
 },
 "cats": {
-"History": 96,
+"History": 97,
 "Finance": 1,
 "Pop Culture": 96,
-"Math": 96,
+"Math": 97,
 "Food & Culture": 97,
 "Sports": 97,
 "Science": 97,
-"Geography": 96,
-"Nature": 96,
-"Technology": 96
+"Geography": 97,
+"Nature": 97,
+"Technology": 97
 }
 }
