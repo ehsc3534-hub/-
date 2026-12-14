@@ -907,7 +907,12 @@
 "9a6a687d700f218619ab9b0eb22a43a3a9031126",
 "de240ff030031693a02a7c20c991a40793aae42b",
 "b9aa177ce8f9b94f5ae7cf1cc531b741b85eaa8b",
-"a2138c864a36fae68bf7fb1924bf864401c16e5f"
+"a2138c864a36fae68bf7fb1924bf864401c16e5f",
+"c05a2b3b13489b872f1c94ed99c41379e5296719",
+"5cc43c6ed0bab8895cbb6ee89b07c7ea94a75aac",
+"c69c918a5325fa1462f9f95d3c80ff6fc97886a4",
+"cec7292c5ec9aeedbcf2c9405a3697272bc3bd42",
+"ff8147911ea127e7e8d185fb6a18eaad5f9f446d"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1817,7 +1822,12 @@
 "What country borders the Bermuda Triangle?",
 "What is the maximum number of comparisons in a binary search on a list of 15 elements?",
 "What do camel thorns store water in?",
-"Who wrote 'Cubism'?"
+"Who wrote 'Cubism'?",
+"What type of bike race is the Tour de France?",
+"What shape is a standard football pitch?",
+"What did Sally Ride pioneer in space travel?",
+"What was the main subject of Japanese ukiyo-e prints?",
+"What geometric shape defines the path of Chinese labyrinth puzzles?"
 ],
 "answers": [
 "picasso",
@@ -2717,7 +2727,12 @@
 "dominican republic",
 "31",
 "tubes",
-"george seurat"
+"george seurat",
+"road race",
+"rectangle",
+"women",
+"celebrations and entertainments",
+"circle"
 ],
 "subjects": [
 "cubism",
@@ -3617,19 +3632,24 @@
 "bermuda triangle",
 "binary search",
 "camel thorn",
-"cubist painting"
+"cubist painting",
+"bike race",
+"football pitch",
+"sally ride",
+"japanese ukiyoe",
+"chinese labyrinth puzzle"
 ],
 "subtopics": {
 "World History": 25,
 "Business and Trade": 1,
-"Art and Painting": 25,
-"Mathematics": 100,
+"Art and Painting": 26,
+"Mathematics": 101,
 "Languages and Alphabets": 33,
-"Sports and Olympics": 49,
+"Sports and Olympics": 50,
 "Chemistry": 17,
 "Oceans, Rivers and Mountains": 25,
 "Plants and Trees": 34,
-"Transport and Vehicles": 33,
+"Transport and Vehicles": 34,
 "Currencies and Flags": 25,
 "Everyday Science": 17,
 "Famous Inventions": 25,
@@ -3641,7 +3661,7 @@
 "Animals and Wildlife": 33,
 "Human Body": 17,
 "Technology and Computers": 33,
-"Famous Scientists": 24,
+"Famous Scientists": 25,
 "World Geography": 25,
 "Literature and Authors": 25,
 "Mythology": 33,
@@ -3653,15 +3673,15 @@
 "Biology": 16
 },
 "cats": {
-"History": 99,
+"History": 100,
 "Finance": 1,
-"Pop Culture": 100,
-"Math": 100,
+"Pop Culture": 101,
+"Math": 101,
 "Food & Culture": 100,
-"Sports": 99,
+"Sports": 100,
 "Science": 100,
 "Geography": 100,
 "Nature": 100,
-"Technology": 99
+"Technology": 100
 }
 }
