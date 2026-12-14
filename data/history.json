@@ -927,7 +927,12 @@
 "9e6c9c464eca2e5132032f6f464f6e4e73b8f6f9",
 "5b523cbe8fc5347fa0ea8d0831cb54c1b82e4c98",
 "7ac37bde333ab4bc4a30dcd79e4dc601fb56b59c",
-"17825e17ecefd5854b785d1246cf4a44382ca757"
+"17825e17ecefd5854b785d1246cf4a44382ca757",
+"f3c07c1734aa4f72f46d4cdc2416548abfba6fbf",
+"37b5abd03f50439524a902166603443bd4a62cd8",
+"38bbcdb3d02b4a85543ce26edb34a0973c835586",
+"4e68fdc3ae8042aa8a5b6538d5b9620f5f9f2760",
+"afd5176ea49c68437a2ca0ab7e621b459d39bd30"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1857,7 +1862,12 @@
 "Who is Alhazen in Islamic history?",
 "Which Vedic Sanskrit deity is associated with the letter 'Kri'?",
 "What year did the tallest tree ever measured live?",
-"What is the core temperature of a white dwarf?"
+"What is the core temperature of a white dwarf?",
+"What do tropical cyclones form over?",
+"What country conquered Constantinople in 1453?",
+"What is the longest snake?",
+"What does the Alpha Centauri system consist of?",
+"Which sequence approaches zero in L'Hopital's rule?"
 ],
 "answers": [
 "picasso",
@@ -2777,7 +2787,12 @@
 "ibn alhaytham",
 "vishnu",
 "1995",
-"10 million k"
+"10 million k",
+"tropical oceans",
+"ottoman empire",
+"green snake",
+"three stars",
+"1x"
 ],
 "subjects": [
 "cubism",
@@ -3697,13 +3712,18 @@
 "alhazen",
 "vedic sanskrit",
 "narcissus",
-"white dwarf"
+"white dwarf",
+"tropical cyclone",
+"ottoman conquest",
+"longest snake",
+"space station life",
+"lhopitals rule"
 ],
 "subtopics": {
 "World History": 26,
 "Business and Trade": 1,
 "Art and Painting": 26,
-"Mathematics": 102,
+"Mathematics": 103,
 "Languages and Alphabets": 34,
 "Sports and Olympics": 51,
 "Chemistry": 17,
@@ -3714,8 +3734,8 @@
 "Everyday Science": 17,
 "Famous Inventions": 26,
 "Food and Drinks": 34,
-"World Records": 51,
-"Weather and Climate": 33,
+"World Records": 52,
+"Weather and Climate": 34,
 "Music": 26,
 "Architecture and Landmarks": 34,
 "Animals and Wildlife": 34,
@@ -3725,10 +3745,10 @@
 "World Geography": 26,
 "Literature and Authors": 25,
 "Mythology": 34,
-"Countries and Capitals": 25,
+"Countries and Capitals": 26,
 "Movies and Cinema (general)": 25,
 "Ancient Civilizations": 25,
-"Space and Astronomy": 17,
+"Space and Astronomy": 18,
 "Physics": 17,
 "Biology": 17
 },
@@ -3736,12 +3756,12 @@
 "History": 102,
 "Finance": 1,
 "Pop Culture": 102,
-"Math": 102,
+"Math": 103,
 "Food & Culture": 102,
-"Sports": 102,
-"Science": 102,
-"Geography": 102,
-"Nature": 101,
+"Sports": 103,
+"Science": 103,
+"Geography": 103,
+"Nature": 102,
 "Technology": 102
 }
 }
