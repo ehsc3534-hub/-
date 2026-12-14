@@ -917,7 +917,12 @@
 "8853f2860eea9e3dd13b80fc347c038d31c8f01c",
 "8782b250a1a095ef54e61cc4cad8d44785aa1c25",
 "5db579d96c07cea1923f442c0cd2af42807f8c0d",
-"75b7397a69a413d85a432b4800de54fda89adce2"
+"75b7397a69a413d85a432b4800de54fda89adce2",
+"85e915a515e109c98016e0c6b3efb6812ac943b3",
+"8bd247d43c93773a29624d0f70da277e087c2d75",
+"60ca50baa66a55e48a80e4249497a157ded5898b",
+"fa301d5264268ef66e72813fd4475908c6ba361b",
+"3fc07594160854f770951290aea50ffaf5f041b3"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1837,7 +1842,12 @@
 "What do you use OpenGL for in graphics programming?",
 "What type of slope is a beginner's ski slope called?",
 "What does a microchip do when it's hot?",
-"What type of organism produces kerogen?"
+"What type of organism produces kerogen?",
+"What causes crocodile tears?",
+"Who painted the Greek vase depicting Theseus and the Minotaur?",
+"What instrument did Eddie Vedder play in Pearl Jam?",
+"What design is featured on the Colombo Clock?",
+"What does inertia relate to in Newton's first law?"
 ],
 "answers": [
 "picasso",
@@ -2747,7 +2757,12 @@
 "create",
 "ski jump",
 "heats up",
-"fossilized plant"
+"fossilized plant",
+"bacteria",
+"zeus",
+"bass guitar",
+"buddha smiling",
+"mass"
 ],
 "subjects": [
 "cubism",
@@ -3657,13 +3672,18 @@
 "opengl graphics",
 "skier slope",
 "microchip",
-"skeleton fossil"
+"skeleton fossil",
+"crocodile tears",
+"greek vase",
+"punk guitarist",
+"colombo clock",
+"newton laws"
 ],
 "subtopics": {
 "World History": 25,
 "Business and Trade": 1,
 "Art and Painting": 26,
-"Mathematics": 101,
+"Mathematics": 102,
 "Languages and Alphabets": 33,
 "Sports and Olympics": 51,
 "Chemistry": 17,
@@ -3676,15 +3696,15 @@
 "Food and Drinks": 34,
 "World Records": 50,
 "Weather and Climate": 33,
-"Music": 25,
-"Architecture and Landmarks": 33,
-"Animals and Wildlife": 33,
+"Music": 26,
+"Architecture and Landmarks": 34,
+"Animals and Wildlife": 34,
 "Human Body": 17,
 "Technology and Computers": 34,
 "Famous Scientists": 25,
 "World Geography": 26,
 "Literature and Authors": 25,
-"Mythology": 33,
+"Mythology": 34,
 "Countries and Capitals": 25,
 "Movies and Cinema (general)": 25,
 "Ancient Civilizations": 25,
@@ -3695,13 +3715,13 @@
 "cats": {
 "History": 101,
 "Finance": 1,
-"Pop Culture": 101,
-"Math": 101,
-"Food & Culture": 100,
+"Pop Culture": 102,
+"Math": 102,
+"Food & Culture": 101,
 "Sports": 101,
 "Science": 101,
 "Geography": 101,
-"Nature": 100,
-"Technology": 101
+"Nature": 101,
+"Technology": 102
 }
 }
