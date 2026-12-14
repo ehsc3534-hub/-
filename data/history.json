@@ -912,7 +912,12 @@
 "5cc43c6ed0bab8895cbb6ee89b07c7ea94a75aac",
 "c69c918a5325fa1462f9f95d3c80ff6fc97886a4",
 "cec7292c5ec9aeedbcf2c9405a3697272bc3bd42",
-"ff8147911ea127e7e8d185fb6a18eaad5f9f446d"
+"ff8147911ea127e7e8d185fb6a18eaad5f9f446d",
+"dadab96726dbeac55ecd1f4e615ec0c2c9fdbc92",
+"8853f2860eea9e3dd13b80fc347c038d31c8f01c",
+"8782b250a1a095ef54e61cc4cad8d44785aa1c25",
+"5db579d96c07cea1923f442c0cd2af42807f8c0d",
+"75b7397a69a413d85a432b4800de54fda89adce2"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1827,7 +1832,12 @@
 "What shape is a standard football pitch?",
 "What did Sally Ride pioneer in space travel?",
 "What was the main subject of Japanese ukiyo-e prints?",
-"What geometric shape defines the path of Chinese labyrinth puzzles?"
+"What geometric shape defines the path of Chinese labyrinth puzzles?",
+"Which country is known for Björn Lomborg's climate research?",
+"What do you use OpenGL for in graphics programming?",
+"What type of slope is a beginner's ski slope called?",
+"What does a microchip do when it's hot?",
+"What type of organism produces kerogen?"
 ],
 "answers": [
 "picasso",
@@ -2732,7 +2742,12 @@
 "rectangle",
 "women",
 "celebrations and entertainments",
-"circle"
+"circle",
+"denmark",
+"create",
+"ski jump",
+"heats up",
+"fossilized plant"
 ],
 "subjects": [
 "cubism",
@@ -3637,7 +3652,12 @@
 "football pitch",
 "sally ride",
 "japanese ukiyoe",
-"chinese labyrinth puzzle"
+"chinese labyrinth puzzle",
+"bjrn lomborg",
+"opengl graphics",
+"skier slope",
+"microchip",
+"skeleton fossil"
 ],
 "subtopics": {
 "World History": 25,
@@ -3645,14 +3665,14 @@
 "Art and Painting": 26,
 "Mathematics": 101,
 "Languages and Alphabets": 33,
-"Sports and Olympics": 50,
+"Sports and Olympics": 51,
 "Chemistry": 17,
 "Oceans, Rivers and Mountains": 25,
 "Plants and Trees": 34,
 "Transport and Vehicles": 34,
 "Currencies and Flags": 25,
 "Everyday Science": 17,
-"Famous Inventions": 25,
+"Famous Inventions": 26,
 "Food and Drinks": 34,
 "World Records": 50,
 "Weather and Climate": 33,
@@ -3660,9 +3680,9 @@
 "Architecture and Landmarks": 33,
 "Animals and Wildlife": 33,
 "Human Body": 17,
-"Technology and Computers": 33,
+"Technology and Computers": 34,
 "Famous Scientists": 25,
-"World Geography": 25,
+"World Geography": 26,
 "Literature and Authors": 25,
 "Mythology": 33,
 "Countries and Capitals": 25,
@@ -3670,18 +3690,18 @@
 "Ancient Civilizations": 25,
 "Space and Astronomy": 16,
 "Physics": 17,
-"Biology": 16
+"Biology": 17
 },
 "cats": {
-"History": 100,
+"History": 101,
 "Finance": 1,
 "Pop Culture": 101,
 "Math": 101,
 "Food & Culture": 100,
-"Sports": 100,
-"Science": 100,
-"Geography": 100,
+"Sports": 101,
+"Science": 101,
+"Geography": 101,
 "Nature": 100,
-"Technology": 100
+"Technology": 101
 }
 }
