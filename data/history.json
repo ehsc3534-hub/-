@@ -937,7 +937,12 @@
 "0382bccce1df4cc6a1cd76dc3df951b6e1eaa293",
 "facbe08e537d8167a4920d2ea02179dbb042e904",
 "69f7db74e7247ebb2c0bb31bbdce6b8058747a93",
-"724b372ef9f7936231d033aa7c582ba885d1ea28"
+"724b372ef9f7936231d033aa7c582ba885d1ea28",
+"8a1c2ce8b9e3861be00a2fc096a340336d7fac84",
+"d1a6c88ff4ff96bac1f9d7bfdf41430c26535859",
+"aeadec4d2343c6fc84781a6a8c73a7a8efd85b2d",
+"833e64590b1629e9bf3370c5b97a60dae7c6512e",
+"a2c28ccba4058a69397ee2c124e721a774b77140"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1877,7 +1882,12 @@
 "What causes a drought?",
 "What did the Incan llama do for transportation?",
 "What alphabet did the ancient Cyrillic script develop from?",
-"What is a border property used for in CSS?"
+"What is a border property used for in CSS?",
+"What distance does Achilles cover in one-half of a foot?",
+"What does the Nike swoosh symbolize in sports?",
+"What do owls hoot to communicate?",
+"What does a gold sovereign look like?",
+"What did Indiana Jones find in the Egyptian tomb?"
 ],
 "answers": [
 "picasso",
@@ -2807,7 +2817,12 @@
 "rain shortage",
 "carry goods",
 "old greek",
-"set border width"
+"set border width",
+"1 foot",
+"legends",
+"mate attraction",
+"square shape",
+"amulet"
 ],
 "subjects": [
 "cubism",
@@ -3737,20 +3752,25 @@
 "drought famine",
 "incan llama",
 "russian alphabet history",
-"css properties"
+"css properties",
+"zenos paradox",
+"nike swoosh",
+"owl hoots",
+"gold sovereign",
+"indiana jones"
 ],
 "subtopics": {
 "World History": 26,
 "Business and Trade": 1,
 "Art and Painting": 26,
-"Mathematics": 103,
+"Mathematics": 104,
 "Languages and Alphabets": 35,
-"Sports and Olympics": 51,
+"Sports and Olympics": 52,
 "Chemistry": 17,
 "Oceans, Rivers and Mountains": 26,
 "Plants and Trees": 34,
 "Transport and Vehicles": 34,
-"Currencies and Flags": 25,
+"Currencies and Flags": 26,
 "Everyday Science": 17,
 "Famous Inventions": 26,
 "Food and Drinks": 34,
@@ -3758,7 +3778,7 @@
 "Weather and Climate": 35,
 "Music": 26,
 "Architecture and Landmarks": 34,
-"Animals and Wildlife": 34,
+"Animals and Wildlife": 35,
 "Human Body": 17,
 "Technology and Computers": 35,
 "Famous Scientists": 25,
@@ -3766,7 +3786,7 @@
 "Literature and Authors": 26,
 "Mythology": 34,
 "Countries and Capitals": 26,
-"Movies and Cinema (general)": 25,
+"Movies and Cinema (general)": 26,
 "Ancient Civilizations": 26,
 "Space and Astronomy": 18,
 "Physics": 17,
@@ -3775,13 +3795,13 @@
 "cats": {
 "History": 103,
 "Finance": 1,
-"Pop Culture": 103,
-"Math": 103,
+"Pop Culture": 104,
+"Math": 104,
 "Food & Culture": 103,
-"Sports": 103,
+"Sports": 104,
 "Science": 103,
-"Geography": 103,
-"Nature": 103,
+"Geography": 104,
+"Nature": 104,
 "Technology": 103
 }
 }
