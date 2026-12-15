@@ -932,7 +932,12 @@
 "37b5abd03f50439524a902166603443bd4a62cd8",
 "38bbcdb3d02b4a85543ce26edb34a0973c835586",
 "4e68fdc3ae8042aa8a5b6538d5b9620f5f9f2760",
-"afd5176ea49c68437a2ca0ab7e621b459d39bd30"
+"afd5176ea49c68437a2ca0ab7e621b459d39bd30",
+"be33c69b0620aff88c4c49f7e9f6425139224899",
+"0382bccce1df4cc6a1cd76dc3df951b6e1eaa293",
+"facbe08e537d8167a4920d2ea02179dbb042e904",
+"69f7db74e7247ebb2c0bb31bbdce6b8058747a93",
+"724b372ef9f7936231d033aa7c582ba885d1ea28"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1867,7 +1872,12 @@
 "What country conquered Constantinople in 1453?",
 "What is the longest snake?",
 "What does the Alpha Centauri system consist of?",
-"Which sequence approaches zero in L'Hopital's rule?"
+"Which sequence approaches zero in L'Hopital's rule?",
+"Who wrote 'The Red Tower'?",
+"What causes a drought?",
+"What did the Incan llama do for transportation?",
+"What alphabet did the ancient Cyrillic script develop from?",
+"What is a border property used for in CSS?"
 ],
 "answers": [
 "picasso",
@@ -2792,7 +2802,12 @@
 "ottoman empire",
 "green snake",
 "three stars",
-"1x"
+"1x",
+"czanne",
+"rain shortage",
+"carry goods",
+"old greek",
+"set border width"
 ],
 "subjects": [
 "cubism",
@@ -3717,14 +3732,19 @@
 "ottoman conquest",
 "longest snake",
 "space station life",
-"lhopitals rule"
+"lhopitals rule",
+"cezanne painting",
+"drought famine",
+"incan llama",
+"russian alphabet history",
+"css properties"
 ],
 "subtopics": {
 "World History": 26,
 "Business and Trade": 1,
 "Art and Painting": 26,
 "Mathematics": 103,
-"Languages and Alphabets": 34,
+"Languages and Alphabets": 35,
 "Sports and Olympics": 51,
 "Chemistry": 17,
 "Oceans, Rivers and Mountains": 26,
@@ -3735,33 +3755,33 @@
 "Famous Inventions": 26,
 "Food and Drinks": 34,
 "World Records": 52,
-"Weather and Climate": 34,
+"Weather and Climate": 35,
 "Music": 26,
 "Architecture and Landmarks": 34,
 "Animals and Wildlife": 34,
 "Human Body": 17,
-"Technology and Computers": 34,
+"Technology and Computers": 35,
 "Famous Scientists": 25,
 "World Geography": 26,
-"Literature and Authors": 25,
+"Literature and Authors": 26,
 "Mythology": 34,
 "Countries and Capitals": 26,
 "Movies and Cinema (general)": 25,
-"Ancient Civilizations": 25,
+"Ancient Civilizations": 26,
 "Space and Astronomy": 18,
 "Physics": 17,
 "Biology": 17
 },
 "cats": {
-"History": 102,
+"History": 103,
 "Finance": 1,
-"Pop Culture": 102,
+"Pop Culture": 103,
 "Math": 103,
-"Food & Culture": 102,
+"Food & Culture": 103,
 "Sports": 103,
 "Science": 103,
 "Geography": 103,
-"Nature": 102,
-"Technology": 102
+"Nature": 103,
+"Technology": 103
 }
 }
