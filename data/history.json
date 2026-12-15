@@ -947,7 +947,12 @@
 "73cb6786f19146860e26bc0de1d4ba199d81b337",
 "13dfa23811d9b2c372b5af7bc41a96f7db4fe4ef",
 "8fb75dabc6d088da954a4486cdeca190a00ba8c8",
-"4e1175ff2c1c5cb22eee271d4e075219a298c25c"
+"4e1175ff2c1c5cb22eee271d4e075219a298c25c",
+"0e34aff5e6d5491ea0cb90af2342c48810083b1f",
+"f055f9a00782d6bddbafdc51b2bda40ea6326e09",
+"1dc471e14bb06d4165bdc2d7a1738bbe93729fb3",
+"717156fc99e75614ed743d7f15509e01fe745302",
+"bde40920319e26451788d1b2a5581a64db2d3866"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1897,7 +1902,12 @@
 "What ingredient is often used in Tiramisu cubes?",
 "What do F1 cars use for their engines?",
 "What did Mendel use to prove his genetic theories?",
-"What sequence does Fourier analysis break a function into?"
+"What sequence does Fourier analysis break a function into?",
+"What instrument does the Vienna Philharmonic specialize in?",
+"How many elephants live in the smallest zoo?",
+"What did Zeus use his throne for in Greek mythology?",
+"Which gas law describes the relationship between volume and temperature of a gas at constant pressure?",
+"What structure in a military base is called barracks?"
 ],
 "answers": [
 "picasso",
@@ -2837,7 +2847,12 @@
 "coffee",
 "v8",
 "peas",
-"sines and cosines"
+"sines and cosines",
+"strings",
+"4",
+"seat of power",
+"charless law",
+"housing buildings"
 ],
 "subjects": [
 "cubism",
@@ -3777,7 +3792,12 @@
 "tiramisu cube",
 "f1 car",
 "gregor mendel",
-"fourier analysis"
+"fourier analysis",
+"vienna philharmonic",
+"zoo elephants",
+"zeuss throne",
+"gas laws",
+"barracks"
 ],
 "subtopics": {
 "World History": 26,
@@ -3786,7 +3806,7 @@
 "Mathematics": 105,
 "Languages and Alphabets": 35,
 "Sports and Olympics": 52,
-"Chemistry": 17,
+"Chemistry": 18,
 "Oceans, Rivers and Mountains": 26,
 "Plants and Trees": 34,
 "Transport and Vehicles": 35,
@@ -3794,17 +3814,17 @@
 "Everyday Science": 17,
 "Famous Inventions": 26,
 "Food and Drinks": 35,
-"World Records": 52,
+"World Records": 53,
 "Weather and Climate": 35,
-"Music": 26,
-"Architecture and Landmarks": 34,
+"Music": 27,
+"Architecture and Landmarks": 35,
 "Animals and Wildlife": 35,
 "Human Body": 18,
 "Technology and Computers": 35,
 "Famous Scientists": 26,
 "World Geography": 26,
 "Literature and Authors": 26,
-"Mythology": 34,
+"Mythology": 35,
 "Countries and Capitals": 26,
 "Movies and Cinema (general)": 26,
 "Ancient Civilizations": 26,
@@ -3815,13 +3835,13 @@
 "cats": {
 "History": 104,
 "Finance": 1,
-"Pop Culture": 104,
+"Pop Culture": 105,
 "Math": 105,
-"Food & Culture": 104,
-"Sports": 104,
-"Science": 104,
+"Food & Culture": 105,
+"Sports": 105,
+"Science": 105,
 "Geography": 104,
 "Nature": 104,
-"Technology": 104
+"Technology": 105
 }
 }
