@@ -942,7 +942,12 @@
 "d1a6c88ff4ff96bac1f9d7bfdf41430c26535859",
 "aeadec4d2343c6fc84781a6a8c73a7a8efd85b2d",
 "833e64590b1629e9bf3370c5b97a60dae7c6512e",
-"a2c28ccba4058a69397ee2c124e721a774b77140"
+"a2c28ccba4058a69397ee2c124e721a774b77140",
+"d70ea7b6dd8ea576332928b7a3747928bfd31e4e",
+"73cb6786f19146860e26bc0de1d4ba199d81b337",
+"13dfa23811d9b2c372b5af7bc41a96f7db4fe4ef",
+"8fb75dabc6d088da954a4486cdeca190a00ba8c8",
+"4e1175ff2c1c5cb22eee271d4e075219a298c25c"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1887,7 +1892,12 @@
 "What does the Nike swoosh symbolize in sports?",
 "What do owls hoot to communicate?",
 "What does a gold sovereign look like?",
-"What did Indiana Jones find in the Egyptian tomb?"
+"What did Indiana Jones find in the Egyptian tomb?",
+"What do some plants do to fight off fungi?",
+"What ingredient is often used in Tiramisu cubes?",
+"What do F1 cars use for their engines?",
+"What did Mendel use to prove his genetic theories?",
+"What sequence does Fourier analysis break a function into?"
 ],
 "answers": [
 "picasso",
@@ -2822,7 +2832,12 @@
 "legends",
 "mate attraction",
 "square shape",
-"amulet"
+"amulet",
+"synthesize",
+"coffee",
+"v8",
+"peas",
+"sines and cosines"
 ],
 "subjects": [
 "cubism",
@@ -3757,31 +3772,36 @@
 "nike swoosh",
 "owl hoots",
 "gold sovereign",
-"indiana jones"
+"indiana jones",
+"immune system",
+"tiramisu cube",
+"f1 car",
+"gregor mendel",
+"fourier analysis"
 ],
 "subtopics": {
 "World History": 26,
 "Business and Trade": 1,
 "Art and Painting": 26,
-"Mathematics": 104,
+"Mathematics": 105,
 "Languages and Alphabets": 35,
 "Sports and Olympics": 52,
 "Chemistry": 17,
 "Oceans, Rivers and Mountains": 26,
 "Plants and Trees": 34,
-"Transport and Vehicles": 34,
+"Transport and Vehicles": 35,
 "Currencies and Flags": 26,
 "Everyday Science": 17,
 "Famous Inventions": 26,
-"Food and Drinks": 34,
+"Food and Drinks": 35,
 "World Records": 52,
 "Weather and Climate": 35,
 "Music": 26,
 "Architecture and Landmarks": 34,
 "Animals and Wildlife": 35,
-"Human Body": 17,
+"Human Body": 18,
 "Technology and Computers": 35,
-"Famous Scientists": 25,
+"Famous Scientists": 26,
 "World Geography": 26,
 "Literature and Authors": 26,
 "Mythology": 34,
@@ -3793,15 +3813,15 @@
 "Biology": 17
 },
 "cats": {
-"History": 103,
+"History": 104,
 "Finance": 1,
 "Pop Culture": 104,
-"Math": 104,
-"Food & Culture": 103,
+"Math": 105,
+"Food & Culture": 104,
 "Sports": 104,
-"Science": 103,
+"Science": 104,
 "Geography": 104,
 "Nature": 104,
-"Technology": 103
+"Technology": 104
 }
 }
