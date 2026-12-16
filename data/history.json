@@ -952,7 +952,12 @@
 "f055f9a00782d6bddbafdc51b2bda40ea6326e09",
 "1dc471e14bb06d4165bdc2d7a1738bbe93729fb3",
 "717156fc99e75614ed743d7f15509e01fe745302",
-"bde40920319e26451788d1b2a5581a64db2d3866"
+"bde40920319e26451788d1b2a5581a64db2d3866",
+"1ddc8f791c39e618df2364482ee52367ea449cab",
+"4302661ec81a79622dcaea49dc8ea916cad9c4b3",
+"c79cdcfc2e769273907cc5f28fccc9f8a665fb82",
+"1789a8ce11817950800a19d0ff085c75f10ef7b6",
+"e8439aa556f3eba0388b541e1f12330b5263b0f0"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1907,7 +1912,12 @@
 "How many elephants live in the smallest zoo?",
 "What did Zeus use his throne for in Greek mythology?",
 "Which gas law describes the relationship between volume and temperature of a gas at constant pressure?",
-"What structure in a military base is called barracks?"
+"What structure in a military base is called barracks?",
+"What do the Tucuxi dolphins feed on primarily?",
+"What grows on a bamboo plant?",
+"Which Sumerian city is famous for the ziggurat?",
+"What flower did Georgia O'Keeffe paint extensively?",
+"What rank does Oyakata have in Sumo?"
 ],
 "answers": [
 "picasso",
@@ -2852,7 +2862,12 @@
 "4",
 "seat of power",
 "charless law",
-"housing buildings"
+"housing buildings",
+"fish and small squid",
+"bamboo leaves",
+"ur",
+"sahara daisy",
+"ch sekitori"
 ],
 "subjects": [
 "cubism",
@@ -3797,18 +3812,23 @@
 "zoo elephants",
 "zeuss throne",
 "gas laws",
-"barracks"
+"barracks",
+"amazon basin",
+"bamboo flute",
+"sumerian cities",
+"georgia okeeffe flower",
+"japan sumo"
 ],
 "subtopics": {
-"World History": 26,
+"World History": 27,
 "Business and Trade": 1,
-"Art and Painting": 26,
+"Art and Painting": 27,
 "Mathematics": 105,
 "Languages and Alphabets": 35,
-"Sports and Olympics": 52,
+"Sports and Olympics": 53,
 "Chemistry": 18,
 "Oceans, Rivers and Mountains": 26,
-"Plants and Trees": 34,
+"Plants and Trees": 35,
 "Transport and Vehicles": 35,
 "Currencies and Flags": 26,
 "Everyday Science": 17,
@@ -3822,7 +3842,7 @@
 "Human Body": 18,
 "Technology and Computers": 35,
 "Famous Scientists": 26,
-"World Geography": 26,
+"World Geography": 27,
 "Literature and Authors": 26,
 "Mythology": 35,
 "Countries and Capitals": 26,
@@ -3833,15 +3853,15 @@
 "Biology": 17
 },
 "cats": {
-"History": 104,
+"History": 105,
 "Finance": 1,
-"Pop Culture": 105,
+"Pop Culture": 106,
 "Math": 105,
 "Food & Culture": 105,
-"Sports": 105,
+"Sports": 106,
 "Science": 105,
-"Geography": 104,
-"Nature": 104,
+"Geography": 105,
+"Nature": 105,
 "Technology": 105
 }
 }
