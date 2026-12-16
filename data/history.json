@@ -962,7 +962,12 @@
 "7125e5a929e59668fb7ba790f6b1f1b064cdfd38",
 "66ce05bef729304e856a587141ee022915318718",
 "f9bd11fcbe4586a1da0135143ff3615150557c11",
-"8222899642d8e4ec11912c12c2e9595489615579"
+"8222899642d8e4ec11912c12c2e9595489615579",
+"fcea035793c75e8514329c0306f797419cdb1bd4",
+"b3d3c988f696c7fb0124b26e3153a5904276672c",
+"bbb61ca5577a7bd1641572abe3ebbaa254ce8e6c",
+"9750c5d3c51275d9e31069ee469f196b0859dbaa",
+"5eac918a2987911ef71b60bf48cadc95f85cb2cc"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1927,7 +1932,12 @@
 "What type of motorcycle race is the Indianapolis 500?",
 "What did silk worms feed on during ancient times?",
 "What currency is named after the Yen tree?",
-"During the ice age, what happens to the Earth's axis tilt?"
+"During the ice age, what happens to the Earth's axis tilt?",
+"What angle in a right triangle equals 90 degrees?",
+"What did the ancient god Vulcan create?",
+"What director made Battleship Potemkin?",
+"What did Tesla invent that is used in modern AC power?",
+"What creates Victoria Falls’ thunderous roar?"
 ],
 "answers": [
 "picasso",
@@ -2882,7 +2892,12 @@
 "sprint",
 "mulberry leaves",
 "philippines pesos",
-"changes"
+"changes",
+"90",
+"forges",
+"dovzhenko",
+"alternating current ac",
+"waterfall flow"
 ],
 "subjects": [
 "cubism",
@@ -3837,7 +3852,12 @@
 "motorcycle race",
 "chinese silk",
 "yen philippine",
-"ice age"
+"ice age",
+"pythagoras theorem",
+"vulcan",
+"battleship potemkin",
+"nicola tesla",
+"victoria falls"
 ],
 "subtopics": {
 "World History": 27,
@@ -3847,7 +3867,7 @@
 "Languages and Alphabets": 35,
 "Sports and Olympics": 53,
 "Chemistry": 18,
-"Oceans, Rivers and Mountains": 26,
+"Oceans, Rivers and Mountains": 27,
 "Plants and Trees": 35,
 "Transport and Vehicles": 36,
 "Currencies and Flags": 27,
@@ -3861,26 +3881,26 @@
 "Animals and Wildlife": 35,
 "Human Body": 18,
 "Technology and Computers": 35,
-"Famous Scientists": 26,
+"Famous Scientists": 27,
 "World Geography": 27,
 "Literature and Authors": 26,
-"Mythology": 35,
+"Mythology": 36,
 "Countries and Capitals": 26,
-"Movies and Cinema (general)": 26,
+"Movies and Cinema (general)": 27,
 "Ancient Civilizations": 27,
 "Space and Astronomy": 18,
-"Physics": 17,
+"Physics": 18,
 "Biology": 17
 },
 "cats": {
-"History": 106,
+"History": 107,
 "Finance": 1,
-"Pop Culture": 106,
+"Pop Culture": 107,
 "Math": 106,
-"Food & Culture": 105,
+"Food & Culture": 106,
 "Sports": 106,
-"Science": 105,
-"Geography": 106,
+"Science": 106,
+"Geography": 107,
 "Nature": 106,
 "Technology": 106
 }
