@@ -972,7 +972,12 @@
 "5b2ce035f8890816206797be68d149010f2d2dbd",
 "e879d3d9203f43c24c67495ef87816884a6f786c",
 "c483f66b80353b6b56f31063cf568528c9fb3277",
-"79a13cc132edaec39393207cda9fdd053da38a3a"
+"79a13cc132edaec39393207cda9fdd053da38a3a",
+"d4339be24139342890f3acf5208855fc4faad7f6",
+"2318e19b2fb78c990ac9fa7d002464e7eaed91e5",
+"1605dbbd1ee85b7dfbb1b3885ab8745e222bd5c9",
+"a3e83195fc66324373501f236440b850ed535638",
+"0e6b734e02016ff814a723862134e823704d0c14"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1947,7 +1952,12 @@
 "What number is the key in Fermat's factorization method?",
 "What does Zigbee use to communicate?",
 "Which sport did the Pony Express riders excel in?",
-"What do penguins do in a colony?"
+"What do penguins do in a colony?",
+"What part of the yucca plant produces seeds?",
+"What did the Perseverance rover discover on Mars in 2021?",
+"What savory pastry is Samosa traditionally filled with?",
+"Who invented the blast furnace used in iron smelting?",
+"What country has the famous Yankee Stadium?"
 ],
 "answers": [
 "picasso",
@@ -2912,7 +2922,12 @@
 "2",
 "short radio waves",
 "racing",
-"feed and protect young"
+"feed and protect young",
+"yucca flower stalk",
+"microbes",
+"tofu",
+"benjamin huntsman",
+"usa"
 ],
 "subjects": [
 "cubism",
@@ -3877,7 +3892,12 @@
 "fermat factorization method",
 "zigbee network",
 "pony express",
-"penguin colony"
+"penguin colony",
+"yucca tree",
+"mars 2021 rover discovery",
+"samosa",
+"iron smelting",
+"yankee stadium"
 ],
 "subtopics": {
 "World History": 27,
@@ -3892,9 +3912,9 @@
 "Transport and Vehicles": 36,
 "Currencies and Flags": 27,
 "Everyday Science": 17,
-"Famous Inventions": 26,
-"Food and Drinks": 35,
-"World Records": 53,
+"Famous Inventions": 27,
+"Food and Drinks": 36,
+"World Records": 54,
 "Weather and Climate": 36,
 "Music": 27,
 "Architecture and Landmarks": 35,
@@ -3905,22 +3925,22 @@
 "World Geography": 27,
 "Literature and Authors": 26,
 "Mythology": 36,
-"Countries and Capitals": 26,
+"Countries and Capitals": 27,
 "Movies and Cinema (general)": 27,
 "Ancient Civilizations": 27,
 "Space and Astronomy": 18,
 "Physics": 18,
-"Biology": 17
+"Biology": 18
 },
 "cats": {
-"History": 107,
+"History": 108,
 "Finance": 1,
 "Pop Culture": 107,
 "Math": 107,
-"Food & Culture": 107,
-"Sports": 107,
-"Science": 106,
-"Geography": 107,
+"Food & Culture": 108,
+"Sports": 108,
+"Science": 107,
+"Geography": 108,
 "Nature": 107,
 "Technology": 107
 }
