@@ -967,7 +967,12 @@
 "b3d3c988f696c7fb0124b26e3153a5904276672c",
 "bbb61ca5577a7bd1641572abe3ebbaa254ce8e6c",
 "9750c5d3c51275d9e31069ee469f196b0859dbaa",
-"5eac918a2987911ef71b60bf48cadc95f85cb2cc"
+"5eac918a2987911ef71b60bf48cadc95f85cb2cc",
+"e93c4094cdabed15682f7809b8e5d8484614537f",
+"5b2ce035f8890816206797be68d149010f2d2dbd",
+"e879d3d9203f43c24c67495ef87816884a6f786c",
+"c483f66b80353b6b56f31063cf568528c9fb3277",
+"79a13cc132edaec39393207cda9fdd053da38a3a"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1937,7 +1942,12 @@
 "What did the ancient god Vulcan create?",
 "What director made Battleship Potemkin?",
 "What did Tesla invent that is used in modern AC power?",
-"What creates Victoria Falls’ thunderous roar?"
+"What creates Victoria Falls’ thunderous roar?",
+"What does the Hebrew letter aleph sound like?",
+"What number is the key in Fermat's factorization method?",
+"What does Zigbee use to communicate?",
+"Which sport did the Pony Express riders excel in?",
+"What do penguins do in a colony?"
 ],
 "answers": [
 "picasso",
@@ -2897,7 +2907,12 @@
 "forges",
 "dovzhenko",
 "alternating current ac",
-"waterfall flow"
+"waterfall flow",
+"a",
+"2",
+"short radio waves",
+"racing",
+"feed and protect young"
 ],
 "subjects": [
 "cubism",
@@ -3857,15 +3872,20 @@
 "vulcan",
 "battleship potemkin",
 "nicola tesla",
-"victoria falls"
+"victoria falls",
+"hebrew aleph",
+"fermat factorization method",
+"zigbee network",
+"pony express",
+"penguin colony"
 ],
 "subtopics": {
 "World History": 27,
 "Business and Trade": 1,
 "Art and Painting": 27,
-"Mathematics": 106,
-"Languages and Alphabets": 35,
-"Sports and Olympics": 53,
+"Mathematics": 107,
+"Languages and Alphabets": 36,
+"Sports and Olympics": 54,
 "Chemistry": 18,
 "Oceans, Rivers and Mountains": 27,
 "Plants and Trees": 35,
@@ -3878,9 +3898,9 @@
 "Weather and Climate": 36,
 "Music": 27,
 "Architecture and Landmarks": 35,
-"Animals and Wildlife": 35,
+"Animals and Wildlife": 36,
 "Human Body": 18,
-"Technology and Computers": 35,
+"Technology and Computers": 36,
 "Famous Scientists": 27,
 "World Geography": 27,
 "Literature and Authors": 26,
@@ -3896,12 +3916,12 @@
 "History": 107,
 "Finance": 1,
 "Pop Culture": 107,
-"Math": 106,
-"Food & Culture": 106,
-"Sports": 106,
+"Math": 107,
+"Food & Culture": 107,
+"Sports": 107,
 "Science": 106,
 "Geography": 107,
-"Nature": 106,
-"Technology": 106
+"Nature": 107,
+"Technology": 107
 }
 }
