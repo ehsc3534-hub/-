@@ -977,7 +977,12 @@
 "2318e19b2fb78c990ac9fa7d002464e7eaed91e5",
 "1605dbbd1ee85b7dfbb1b3885ab8745e222bd5c9",
 "a3e83195fc66324373501f236440b850ed535638",
-"0e6b734e02016ff814a723862134e823704d0c14"
+"0e6b734e02016ff814a723862134e823704d0c14",
+"c6bb4cf5e863d65b4abfbd988453d0046c19602c",
+"a84301ea81adbb50b537fa96e0e2628280426ced",
+"8c10aa4f5314008ca79267f3aee9c59239291113",
+"915793bc2f1e9be4bbb7feacc646005732aa2931",
+"eba2ffae8a021162b501bf4909aedc02d2abe996"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1957,7 +1962,12 @@
 "What did the Perseverance rover discover on Mars in 2021?",
 "What savory pastry is Samosa traditionally filled with?",
 "Who invented the blast furnace used in iron smelting?",
-"What country has the famous Yankee Stadium?"
+"What country has the famous Yankee Stadium?",
+"Who won the Nobel Literature Prize for 'And Quiet Flows the Don'??",
+"What number divides 12 and 18 exactly?",
+"What type of wood does a Yew tree produce?",
+"What architectural feature is associated with Akhenaten's temples?",
+"What powers the remote control that turns off lights?"
 ],
 "answers": [
 "picasso",
@@ -2927,7 +2937,12 @@
 "microbes",
 "tofu",
 "benjamin huntsman",
-"usa"
+"usa",
+"sholokhov",
+"6",
+"yew wood",
+"gateways",
+"battery"
 ],
 "subjects": [
 "cubism",
@@ -3897,33 +3912,38 @@
 "mars 2021 rover discovery",
 "samosa",
 "iron smelting",
-"yankee stadium"
+"yankee stadium",
+"nobel",
+"greatest common divisor",
+"yew tree",
+"pharaoh akhenaten",
+"electric battery"
 ],
 "subtopics": {
 "World History": 27,
 "Business and Trade": 1,
 "Art and Painting": 27,
-"Mathematics": 107,
+"Mathematics": 108,
 "Languages and Alphabets": 36,
 "Sports and Olympics": 54,
 "Chemistry": 18,
 "Oceans, Rivers and Mountains": 27,
-"Plants and Trees": 35,
+"Plants and Trees": 36,
 "Transport and Vehicles": 36,
 "Currencies and Flags": 27,
-"Everyday Science": 17,
+"Everyday Science": 18,
 "Famous Inventions": 27,
 "Food and Drinks": 36,
 "World Records": 54,
 "Weather and Climate": 36,
 "Music": 27,
-"Architecture and Landmarks": 35,
+"Architecture and Landmarks": 36,
 "Animals and Wildlife": 36,
 "Human Body": 18,
 "Technology and Computers": 36,
 "Famous Scientists": 27,
 "World Geography": 27,
-"Literature and Authors": 26,
+"Literature and Authors": 27,
 "Mythology": 36,
 "Countries and Capitals": 27,
 "Movies and Cinema (general)": 27,
@@ -3935,13 +3955,13 @@
 "cats": {
 "History": 108,
 "Finance": 1,
-"Pop Culture": 107,
-"Math": 107,
+"Pop Culture": 108,
+"Math": 108,
 "Food & Culture": 108,
 "Sports": 108,
-"Science": 107,
+"Science": 108,
 "Geography": 108,
-"Nature": 107,
-"Technology": 107
+"Nature": 108,
+"Technology": 108
 }
 }
