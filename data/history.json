@@ -982,7 +982,12 @@
 "a84301ea81adbb50b537fa96e0e2628280426ced",
 "8c10aa4f5314008ca79267f3aee9c59239291113",
 "915793bc2f1e9be4bbb7feacc646005732aa2931",
-"eba2ffae8a021162b501bf4909aedc02d2abe996"
+"eba2ffae8a021162b501bf4909aedc02d2abe996",
+"2aca425b4222585599092f8066bee74d055aea67",
+"b2ddd13c22df2311ced4f059c89a0dd32e8f7fde",
+"907d91e7a781b6e4bd251018e76276bd857988d1",
+"fb4f5266a153163ba403dd12b1c93d1aae897e0e",
+"62b14188f288d791403a53b840d3a6c9848a5ff0"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1967,7 +1972,12 @@
 "What number divides 12 and 18 exactly?",
 "What type of wood does a Yew tree produce?",
 "What architectural feature is associated with Akhenaten's temples?",
-"What powers the remote control that turns off lights?"
+"What powers the remote control that turns off lights?",
+"What was the airship named 'Hindenburg' made of?",
+"What causes the aurora borealis?",
+"What is the world's lightest person in kilograms?",
+"What do monks use the Ethiopic alphabet for?",
+"What does Rutherford scattering do to particles?"
 ],
 "answers": [
 "picasso",
@@ -2942,7 +2952,12 @@
 "6",
 "yew wood",
 "gateways",
-"battery"
+"battery",
+"hindemetal",
+"solar wind",
+"32",
+"write prayers",
+"explains interactions with atoms"
 ],
 "subjects": [
 "cubism",
@@ -3917,24 +3932,29 @@
 "greatest common divisor",
 "yew tree",
 "pharaoh akhenaten",
-"electric battery"
+"electric battery",
+"airship",
+"aurora borealis",
+"lightest person",
+"ethiopic alphabet",
+"rutherford scattering"
 ],
 "subtopics": {
 "World History": 27,
 "Business and Trade": 1,
 "Art and Painting": 27,
-"Mathematics": 108,
-"Languages and Alphabets": 36,
+"Mathematics": 109,
+"Languages and Alphabets": 37,
 "Sports and Olympics": 54,
 "Chemistry": 18,
 "Oceans, Rivers and Mountains": 27,
 "Plants and Trees": 36,
-"Transport and Vehicles": 36,
+"Transport and Vehicles": 37,
 "Currencies and Flags": 27,
 "Everyday Science": 18,
 "Famous Inventions": 27,
 "Food and Drinks": 36,
-"World Records": 54,
+"World Records": 55,
 "Weather and Climate": 36,
 "Music": 27,
 "Architecture and Landmarks": 36,
@@ -3948,7 +3968,7 @@
 "Countries and Capitals": 27,
 "Movies and Cinema (general)": 27,
 "Ancient Civilizations": 27,
-"Space and Astronomy": 18,
+"Space and Astronomy": 19,
 "Physics": 18,
 "Biology": 18
 },
@@ -3956,12 +3976,12 @@
 "History": 108,
 "Finance": 1,
 "Pop Culture": 108,
-"Math": 108,
-"Food & Culture": 108,
-"Sports": 108,
-"Science": 108,
+"Math": 109,
+"Food & Culture": 109,
+"Sports": 109,
+"Science": 109,
 "Geography": 108,
 "Nature": 108,
-"Technology": 108
+"Technology": 109
 }
 }
