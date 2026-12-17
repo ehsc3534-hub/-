@@ -1002,7 +1002,12 @@
 "a370bc2c9911102e1f09e04460337ac1d7a4d23d",
 "432331e2c153177809f58094fb4481e316dd7f22",
 "f76254677b6167f90902710aeb6141109ce0eb03",
-"8cec2626ca821cadcc51e8bcbf50a0c318a0e978"
+"8cec2626ca821cadcc51e8bcbf50a0c318a0e978",
+"ec67248b80021fe9a9894872dad8be726673c4c1",
+"baf47b8d74a15437d6869146df82f8a2085c5794",
+"eb0dd5b54fba14d76dd9d6927c629b0eb27d6815",
+"b8e079b298240e21b046b8c4c7b191a054d31124",
+"daccbffb8994f60161a0e99a287945d8dca833c7"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2007,7 +2012,12 @@
 "What unique disease does the Tasmanian Devil have?",
 "What was the primary purpose of Chinese kites?",
 "What does the Carnot efficiency approach?",
-"What uses virtual reality to simulate environments?"
+"What uses virtual reality to simulate environments?",
+"Which torch relay route started in Greece?",
+"What type of gluten does soba buckwheat contain?",
+"What grows inside a cacao pod?",
+"What grows on Madagascan spiny forests?",
+"What does Vivekananda mean in English?"
 ],
 "answers": [
 "picasso",
@@ -3002,7 +3012,12 @@
 "dermoid papilloma",
 "entertainment",
 "100",
-"games"
+"games",
+"piraeus to athens",
+"glutenfree",
+"cacao beans",
+"orchids",
+"advocate of vedanta"
 ],
 "subjects": [
 "cubism",
@@ -3997,7 +4012,12 @@
 "tasmanian devil",
 "chinese kite",
 "carnot cycle",
-"virtual reality"
+"virtual reality",
+"olympic torch",
+"soba buckwheat",
+"cacao pod",
+"madagascar spiny",
+"vivekananda"
 ],
 "subtopics": {
 "World History": 28,
@@ -4005,15 +4025,15 @@
 "Art and Painting": 27,
 "Mathematics": 111,
 "Languages and Alphabets": 37,
-"Sports and Olympics": 55,
+"Sports and Olympics": 56,
 "Chemistry": 18,
 "Oceans, Rivers and Mountains": 28,
-"Plants and Trees": 36,
+"Plants and Trees": 37,
 "Transport and Vehicles": 37,
 "Currencies and Flags": 28,
 "Everyday Science": 19,
 "Famous Inventions": 27,
-"Food and Drinks": 36,
+"Food and Drinks": 37,
 "World Records": 55,
 "Weather and Climate": 37,
 "Music": 28,
@@ -4022,8 +4042,8 @@
 "Human Body": 18,
 "Technology and Computers": 37,
 "Famous Scientists": 27,
-"World Geography": 27,
-"Literature and Authors": 27,
+"World Geography": 28,
+"Literature and Authors": 28,
 "Mythology": 37,
 "Countries and Capitals": 27,
 "Movies and Cinema (general)": 28,
@@ -4035,13 +4055,13 @@
 "cats": {
 "History": 110,
 "Finance": 1,
-"Pop Culture": 110,
+"Pop Culture": 111,
 "Math": 111,
-"Food & Culture": 110,
-"Sports": 110,
+"Food & Culture": 111,
+"Sports": 111,
 "Science": 110,
-"Geography": 110,
-"Nature": 110,
+"Geography": 111,
+"Nature": 111,
 "Technology": 111
 }
 }
