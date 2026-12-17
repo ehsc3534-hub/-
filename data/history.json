@@ -987,7 +987,12 @@
 "b2ddd13c22df2311ced4f059c89a0dd32e8f7fde",
 "907d91e7a781b6e4bd251018e76276bd857988d1",
 "fb4f5266a153163ba403dd12b1c93d1aae897e0e",
-"62b14188f288d791403a53b840d3a6c9848a5ff0"
+"62b14188f288d791403a53b840d3a6c9848a5ff0",
+"6912891f381a2962d4b996caa450ca93761d18e3",
+"8e62d65ecba0ff2758310bb27243f3920137f37c",
+"85808e5353aadd86e7ddb4acfdcbf7e1776ba20f",
+"acc2c78550c5608cf313f87e15371101d106ba8b",
+"af165fa9b9ce505cbc040bb03293ab2ac0758df4"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1977,7 +1982,12 @@
 "What causes the aurora borealis?",
 "What is the world's lightest person in kilograms?",
 "What do monks use the Ethiopic alphabet for?",
-"What does Rutherford scattering do to particles?"
+"What does Rutherford scattering do to particles?",
+"What notes form the first bar of 'Mary Had a Little Lamb'?",
+"What direction does a Chinook wind blow?",
+"What is Mauna Kea's tallest peak?",
+"What did Qin Shi Huang unify China with?",
+"What do artistic gymnasts perform on the balance beam?"
 ],
 "answers": [
 "picasso",
@@ -2957,7 +2967,12 @@
 "solar wind",
 "32",
 "write prayers",
-"explains interactions with atoms"
+"explains interactions with atoms",
+"dfg",
+"southerly",
+"mount mauna kea",
+"standard script",
+"swings"
 ],
 "subjects": [
 "cubism",
@@ -3937,17 +3952,22 @@
 "aurora borealis",
 "lightest person",
 "ethiopic alphabet",
-"rutherford scattering"
+"rutherford scattering",
+"flute melody",
+"chinook wind",
+"mauna kea",
+"imperial china",
+"artistic gymnastics"
 ],
 "subtopics": {
-"World History": 27,
+"World History": 28,
 "Business and Trade": 1,
 "Art and Painting": 27,
 "Mathematics": 109,
 "Languages and Alphabets": 37,
-"Sports and Olympics": 54,
+"Sports and Olympics": 55,
 "Chemistry": 18,
-"Oceans, Rivers and Mountains": 27,
+"Oceans, Rivers and Mountains": 28,
 "Plants and Trees": 36,
 "Transport and Vehicles": 37,
 "Currencies and Flags": 27,
@@ -3955,8 +3975,8 @@
 "Famous Inventions": 27,
 "Food and Drinks": 36,
 "World Records": 55,
-"Weather and Climate": 36,
-"Music": 27,
+"Weather and Climate": 37,
+"Music": 28,
 "Architecture and Landmarks": 36,
 "Animals and Wildlife": 36,
 "Human Body": 18,
@@ -3973,15 +3993,15 @@
 "Biology": 18
 },
 "cats": {
-"History": 108,
+"History": 109,
 "Finance": 1,
-"Pop Culture": 108,
+"Pop Culture": 109,
 "Math": 109,
 "Food & Culture": 109,
-"Sports": 109,
+"Sports": 110,
 "Science": 109,
-"Geography": 108,
-"Nature": 108,
+"Geography": 109,
+"Nature": 109,
 "Technology": 109
 }
 }
