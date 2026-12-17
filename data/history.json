@@ -1012,7 +1012,12 @@
 "196029cf8c072cb640101e262e1fc94477ef7935",
 "e66f970b45f28fbf9ff6a0ec8ab19a8f1bd7151d",
 "194aeaa220da77feb94ab6a667e50496576804e2",
-"867f9813776bfee5be8390fbf14c5a2461b81368"
+"867f9813776bfee5be8390fbf14c5a2461b81368",
+"40279dc82dedb4860ca9e891e8c63b9c86a7bfee",
+"953848efebefc31c86e763c2bb010810659a0d69",
+"24ec18d25567a0aa0a9b26df3021d8c3dcba0716",
+"a4871a5e103c3f1951febbe33200224b9b8905d0",
+"df35fd91f02c3f54116fd3dabdc9b24f63707212"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2027,7 +2032,12 @@
 "What did Margaret Neville Cook invent?",
 "What type of noodle is known as 'Lupia'?",
 "What architectural style is the Potala Palace in?",
-"Which Congolese leader is known for the Ebola response?"
+"Which Congolese leader is known for the Ebola response?",
+"What did Pascal's calculator calculate?",
+"What do sesame seeds primarily grow on?",
+"What do Japanese artists traditionally use to depict cherry blossoms?",
+"What element has Curie as its unit for measuring magnetic susceptibility?",
+"What Lie Group does Sophus Lie study extensively?"
 ],
 "answers": [
 "picasso",
@@ -3032,7 +3042,12 @@
 "the electric blanket",
 "tangyuan",
 "thangka",
-"patricia mukendi"
+"patricia mukendi",
+"numbers",
+"trees",
+"sakura",
+"cobalt",
+"special linear group"
 ],
 "subjects": [
 "cubism",
@@ -4037,22 +4052,27 @@
 "margaret neville cook",
 "chinese noodle",
 "potala palace",
-"congo leader"
+"congo leader",
+"papal",
+"sesame seeds",
+"sakura",
+"curie measurement",
+"sophus lie"
 ],
 "subtopics": {
 "World History": 28,
 "Business and Trade": 1,
-"Art and Painting": 27,
-"Mathematics": 111,
+"Art and Painting": 28,
+"Mathematics": 112,
 "Languages and Alphabets": 37,
 "Sports and Olympics": 56,
-"Chemistry": 18,
+"Chemistry": 19,
 "Oceans, Rivers and Mountains": 28,
-"Plants and Trees": 37,
+"Plants and Trees": 38,
 "Transport and Vehicles": 37,
 "Currencies and Flags": 28,
 "Everyday Science": 19,
-"Famous Inventions": 27,
+"Famous Inventions": 28,
 "Food and Drinks": 38,
 "World Records": 55,
 "Weather and Climate": 37,
@@ -4073,15 +4093,15 @@
 "Biology": 18
 },
 "cats": {
-"History": 111,
+"History": 112,
 "Finance": 1,
-"Pop Culture": 111,
-"Math": 111,
+"Pop Culture": 112,
+"Math": 112,
 "Food & Culture": 112,
 "Sports": 111,
-"Science": 111,
+"Science": 112,
 "Geography": 112,
-"Nature": 111,
+"Nature": 112,
 "Technology": 112
 }
 }
