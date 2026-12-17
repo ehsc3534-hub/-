@@ -1007,7 +1007,12 @@
 "baf47b8d74a15437d6869146df82f8a2085c5794",
 "eb0dd5b54fba14d76dd9d6927c629b0eb27d6815",
 "b8e079b298240e21b046b8c4c7b191a054d31124",
-"daccbffb8994f60161a0e99a287945d8dca833c7"
+"daccbffb8994f60161a0e99a287945d8dca833c7",
+"a52fdf7e142194883d97e10b31112144f2b8f0b2",
+"196029cf8c072cb640101e262e1fc94477ef7935",
+"e66f970b45f28fbf9ff6a0ec8ab19a8f1bd7151d",
+"194aeaa220da77feb94ab6a667e50496576804e2",
+"867f9813776bfee5be8390fbf14c5a2461b81368"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2017,7 +2022,12 @@
 "What type of gluten does soba buckwheat contain?",
 "What grows inside a cacao pod?",
 "What grows on Madagascan spiny forests?",
-"What does Vivekananda mean in English?"
+"What does Vivekananda mean in English?",
+"What stops blood flow in cardiac arrest?",
+"What did Margaret Neville Cook invent?",
+"What type of noodle is known as 'Lupia'?",
+"What architectural style is the Potala Palace in?",
+"Which Congolese leader is known for the Ebola response?"
 ],
 "answers": [
 "picasso",
@@ -3017,7 +3027,12 @@
 "glutenfree",
 "cacao beans",
 "orchids",
-"advocate of vedanta"
+"advocate of vedanta",
+"pulse",
+"the electric blanket",
+"tangyuan",
+"thangka",
+"patricia mukendi"
 ],
 "subjects": [
 "cubism",
@@ -4017,7 +4032,12 @@
 "soba buckwheat",
 "cacao pod",
 "madagascar spiny",
-"vivekananda"
+"vivekananda",
+"cardiac arrest",
+"margaret neville cook",
+"chinese noodle",
+"potala palace",
+"congo leader"
 ],
 "subtopics": {
 "World History": 28,
@@ -4033,19 +4053,19 @@
 "Currencies and Flags": 28,
 "Everyday Science": 19,
 "Famous Inventions": 27,
-"Food and Drinks": 37,
+"Food and Drinks": 38,
 "World Records": 55,
 "Weather and Climate": 37,
 "Music": 28,
-"Architecture and Landmarks": 37,
+"Architecture and Landmarks": 38,
 "Animals and Wildlife": 37,
-"Human Body": 18,
+"Human Body": 19,
 "Technology and Computers": 37,
-"Famous Scientists": 27,
+"Famous Scientists": 28,
 "World Geography": 28,
 "Literature and Authors": 28,
 "Mythology": 37,
-"Countries and Capitals": 27,
+"Countries and Capitals": 28,
 "Movies and Cinema (general)": 28,
 "Ancient Civilizations": 28,
 "Space and Astronomy": 19,
@@ -4053,15 +4073,15 @@
 "Biology": 18
 },
 "cats": {
-"History": 110,
+"History": 111,
 "Finance": 1,
 "Pop Culture": 111,
 "Math": 111,
-"Food & Culture": 111,
+"Food & Culture": 112,
 "Sports": 111,
-"Science": 110,
-"Geography": 111,
+"Science": 111,
+"Geography": 112,
 "Nature": 111,
-"Technology": 111
+"Technology": 112
 }
 }
