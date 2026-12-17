@@ -997,7 +997,12 @@
 "9ce39ae3523db5305c13c8f09a0849476dfc6047",
 "eda6a046b4095747ebce2839b78bd277abef8731",
 "c839481701c0143a13e294b58b825a5470566917",
-"63bac031dca26feed71bed5a1967f9c7d4f06aea"
+"63bac031dca26feed71bed5a1967f9c7d4f06aea",
+"f5592c775835ac72194900c26f1a120be4b68462",
+"a370bc2c9911102e1f09e04460337ac1d7a4d23d",
+"432331e2c153177809f58094fb4481e316dd7f22",
+"f76254677b6167f90902710aeb6141109ce0eb03",
+"8cec2626ca821cadcc51e8bcbf50a0c318a0e978"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1997,7 +2002,12 @@
 "What does a nonagon have?",
 "What currency has a denomination of 10000 in Japanese Kotonoha notes?",
 "What happens to air near a lightning strike?",
-"Who was worshipped as the sun god in ancient Egypt?"
+"Who was worshipped as the sun god in ancient Egypt?",
+"Who composed the opera 'The Hunchback of Notre Dame'??",
+"What unique disease does the Tasmanian Devil have?",
+"What was the primary purpose of Chinese kites?",
+"What does the Carnot efficiency approach?",
+"What uses virtual reality to simulate environments?"
 ],
 "answers": [
 "picasso",
@@ -2987,7 +2997,12 @@
 "9 sides",
 "yen",
 "ricochets",
-"ra"
+"ra",
+"gounouilou",
+"dermoid papilloma",
+"entertainment",
+"100",
+"games"
 ],
 "subjects": [
 "cubism",
@@ -3977,13 +3992,18 @@
 "nonagon construction",
 "japanese kimono",
 "lightning strike",
-"sun god cult"
+"sun god cult",
+"the hunchback of notre dame opera",
+"tasmanian devil",
+"chinese kite",
+"carnot cycle",
+"virtual reality"
 ],
 "subtopics": {
 "World History": 28,
 "Business and Trade": 1,
 "Art and Painting": 27,
-"Mathematics": 110,
+"Mathematics": 111,
 "Languages and Alphabets": 37,
 "Sports and Olympics": 55,
 "Chemistry": 18,
@@ -3998,30 +4018,30 @@
 "Weather and Climate": 37,
 "Music": 28,
 "Architecture and Landmarks": 37,
-"Animals and Wildlife": 36,
+"Animals and Wildlife": 37,
 "Human Body": 18,
-"Technology and Computers": 36,
+"Technology and Computers": 37,
 "Famous Scientists": 27,
 "World Geography": 27,
 "Literature and Authors": 27,
 "Mythology": 37,
 "Countries and Capitals": 27,
-"Movies and Cinema (general)": 27,
-"Ancient Civilizations": 27,
+"Movies and Cinema (general)": 28,
+"Ancient Civilizations": 28,
 "Space and Astronomy": 19,
 "Physics": 18,
 "Biology": 18
 },
 "cats": {
-"History": 109,
+"History": 110,
 "Finance": 1,
-"Pop Culture": 109,
-"Math": 110,
+"Pop Culture": 110,
+"Math": 111,
 "Food & Culture": 110,
 "Sports": 110,
 "Science": 110,
 "Geography": 110,
-"Nature": 109,
-"Technology": 110
+"Nature": 110,
+"Technology": 111
 }
 }
