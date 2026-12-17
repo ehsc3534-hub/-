@@ -992,7 +992,12 @@
 "8e62d65ecba0ff2758310bb27243f3920137f37c",
 "85808e5353aadd86e7ddb4acfdcbf7e1776ba20f",
 "acc2c78550c5608cf313f87e15371101d106ba8b",
-"af165fa9b9ce505cbc040bb03293ab2ac0758df4"
+"af165fa9b9ce505cbc040bb03293ab2ac0758df4",
+"0483675bf67e670380dd94f083d9bc5196f3f573",
+"9ce39ae3523db5305c13c8f09a0849476dfc6047",
+"eda6a046b4095747ebce2839b78bd277abef8731",
+"c839481701c0143a13e294b58b825a5470566917",
+"63bac031dca26feed71bed5a1967f9c7d4f06aea"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -1987,7 +1992,12 @@
 "What direction does a Chinook wind blow?",
 "What is Mauna Kea's tallest peak?",
 "What did Qin Shi Huang unify China with?",
-"What do artistic gymnasts perform on the balance beam?"
+"What do artistic gymnasts perform on the balance beam?",
+"Which Tower in China was originally built for?",
+"What does a nonagon have?",
+"What currency has a denomination of 10000 in Japanese Kotonoha notes?",
+"What happens to air near a lightning strike?",
+"Who was worshipped as the sun god in ancient Egypt?"
 ],
 "answers": [
 "picasso",
@@ -2972,7 +2982,12 @@
 "southerly",
 "mount mauna kea",
 "standard script",
-"swings"
+"swings",
+"religion",
+"9 sides",
+"yen",
+"ricochets",
+"ra"
 ],
 "subjects": [
 "cubism",
@@ -3957,34 +3972,39 @@
 "chinook wind",
 "mauna kea",
 "imperial china",
-"artistic gymnastics"
+"artistic gymnastics",
+"towering buddha",
+"nonagon construction",
+"japanese kimono",
+"lightning strike",
+"sun god cult"
 ],
 "subtopics": {
 "World History": 28,
 "Business and Trade": 1,
 "Art and Painting": 27,
-"Mathematics": 109,
+"Mathematics": 110,
 "Languages and Alphabets": 37,
 "Sports and Olympics": 55,
 "Chemistry": 18,
 "Oceans, Rivers and Mountains": 28,
 "Plants and Trees": 36,
 "Transport and Vehicles": 37,
-"Currencies and Flags": 27,
-"Everyday Science": 18,
+"Currencies and Flags": 28,
+"Everyday Science": 19,
 "Famous Inventions": 27,
 "Food and Drinks": 36,
 "World Records": 55,
 "Weather and Climate": 37,
 "Music": 28,
-"Architecture and Landmarks": 36,
+"Architecture and Landmarks": 37,
 "Animals and Wildlife": 36,
 "Human Body": 18,
 "Technology and Computers": 36,
 "Famous Scientists": 27,
 "World Geography": 27,
 "Literature and Authors": 27,
-"Mythology": 36,
+"Mythology": 37,
 "Countries and Capitals": 27,
 "Movies and Cinema (general)": 27,
 "Ancient Civilizations": 27,
@@ -3996,12 +4016,12 @@
 "History": 109,
 "Finance": 1,
 "Pop Culture": 109,
-"Math": 109,
-"Food & Culture": 109,
+"Math": 110,
+"Food & Culture": 110,
 "Sports": 110,
-"Science": 109,
-"Geography": 109,
+"Science": 110,
+"Geography": 110,
 "Nature": 109,
-"Technology": 109
+"Technology": 110
 }
 }
