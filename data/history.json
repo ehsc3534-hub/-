@@ -1027,7 +1027,12 @@
 "22d42ba048279d711cbe61fe1c9a51d275a7a42d",
 "73760f37255b499a0ba51903cd885570d2fad126",
 "18ef2bd67c5a27bf8d66f8eea7bfc2c333eec999",
-"4cf8ac14e6e20c43f283232d47ee4fadcd3fd160"
+"4cf8ac14e6e20c43f283232d47ee4fadcd3fd160",
+"f272febf9364b38163f2c028c081088396932a62",
+"d29b034e95542d7915499897a2ac4dcbeebce6a4",
+"e9a616b475a6a9b38ed03823d6c5ce3b3926d139",
+"1d024895019d623122534cb0ee81290e3c530e32",
+"ae846a73c4cd49bf00ce36b8d52181f32d22c7b6"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2057,7 +2062,12 @@
 "What did the dodo bird do?",
 "What is the main goal of a rugby tackle?",
 "Who proposed the equivalence principle in Einstein's theory?",
-"What does a pyramid's shape minimize structural stress?"
+"What does a pyramid's shape minimize structural stress?",
+"What does the Ramanujan series sum to?",
+"How many pits are in a Mancala board?",
+"What habitat do Siberian tigers prefer?",
+"What is the Op. 9 No. 2 Chopin nocturne known for?",
+"What causes a cooling degree day to occur?"
 ],
 "answers": [
 "picasso",
@@ -3077,7 +3087,12 @@
 "eat seeds",
 "knock the player out",
 "wolfgang ernst lorenz rosenfeld",
-"elliptical"
+"elliptical",
+"1",
+"12",
+"taiga forests",
+"famous",
+"temperature below 18c"
 ],
 "subjects": [
 "cubism",
@@ -4097,13 +4112,18 @@
 "dodo bird",
 "rugby tackle",
 "einstein theory",
-"pharaohs pyramids"
+"pharaohs pyramids",
+"ramanujan series",
+"mancala",
+"siberian tigers",
+"chopin nocturne",
+"cooling degree day"
 ],
 "subtopics": {
 "World History": 28,
 "Business and Trade": 1,
 "Art and Painting": 29,
-"Mathematics": 113,
+"Mathematics": 114,
 "Languages and Alphabets": 37,
 "Sports and Olympics": 57,
 "Chemistry": 19,
@@ -4114,16 +4134,16 @@
 "Everyday Science": 19,
 "Famous Inventions": 28,
 "Food and Drinks": 38,
-"World Records": 56,
-"Weather and Climate": 37,
+"World Records": 57,
+"Weather and Climate": 38,
 "Music": 28,
 "Architecture and Landmarks": 38,
 "Animals and Wildlife": 38,
 "Human Body": 19,
 "Technology and Computers": 37,
 "Famous Scientists": 29,
-"World Geography": 28,
-"Literature and Authors": 28,
+"World Geography": 29,
+"Literature and Authors": 29,
 "Mythology": 38,
 "Countries and Capitals": 29,
 "Movies and Cinema (general)": 28,
@@ -4135,13 +4155,13 @@
 "cats": {
 "History": 113,
 "Finance": 1,
-"Pop Culture": 113,
-"Math": 113,
+"Pop Culture": 114,
+"Math": 114,
 "Food & Culture": 113,
-"Sports": 113,
+"Sports": 114,
 "Science": 113,
-"Geography": 113,
-"Nature": 113,
+"Geography": 114,
+"Nature": 114,
 "Technology": 113
 }
 }
