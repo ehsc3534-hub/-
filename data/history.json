@@ -1037,7 +1037,12 @@
 "aac88ae67b204c7aba00efea5081f3c368d81d9a",
 "96a106fcc6c30abb5e64b6c8b6a35abab73c0e64",
 "8ca7f3a30d8ef8548ed4232baa8bef2948eab772",
-"6198933db48690211a2db11ca857886748d11328"
+"6198933db48690211a2db11ca857886748d11328",
+"04cab1c14757d35d35a9d57c5068f39dd38eab32",
+"1e17980ed187993f89a8b61a4f6ba1bcc335ae0f",
+"bea148c00df795c8c94bfe41ea8eefe9207bbe0b",
+"d06608299734ca907174bd8b3aa20105e44415fb",
+"a7704a309da4f20f05b3420a3c2fe3066cb0732c"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2077,7 +2082,12 @@
 "What do Buddhist altars often contain?",
 "What type of GPU uses HBM?",
 "Who painted the Ishtar Gate in 575 BCE?",
-"What is the purpose of the tennis toss?"
+"What is the purpose of the tennis toss?",
+"What defeated the Mongol Empire during the Battle of Ain Jalut?",
+"Which mountain summit can be reached from the Everest Base Camp?",
+"What is the sum of the first five natural numbers?",
+"What causes bones to become less dense?",
+"What did J.J. Johnson use to compose 'Jazz Cat'?"
 ],
 "answers": [
 "picasso",
@@ -3107,7 +3117,12 @@
 "buddha statue",
 "gddr6",
 "baktrian king",
-"to decide the server"
+"to decide the server",
+"mamluks",
+"mount everest summit",
+"15",
+"low calcium intake",
+"piano"
 ],
 "subjects": [
 "cubism",
@@ -4137,17 +4152,22 @@
 "buddhist altar",
 "gpu tech",
 "persian art",
-"tennis serve"
+"tennis serve",
+"mongol empire",
+"everest base camp",
+"cardanos method",
+"bone density",
+"jazz cat"
 ],
 "subtopics": {
-"World History": 28,
+"World History": 29,
 "Business and Trade": 1,
 "Art and Painting": 29,
-"Mathematics": 114,
+"Mathematics": 115,
 "Languages and Alphabets": 38,
 "Sports and Olympics": 58,
 "Chemistry": 19,
-"Oceans, Rivers and Mountains": 28,
+"Oceans, Rivers and Mountains": 29,
 "Plants and Trees": 38,
 "Transport and Vehicles": 38,
 "Currencies and Flags": 28,
@@ -4156,10 +4176,10 @@
 "Food and Drinks": 38,
 "World Records": 57,
 "Weather and Climate": 38,
-"Music": 28,
+"Music": 29,
 "Architecture and Landmarks": 38,
 "Animals and Wildlife": 38,
-"Human Body": 19,
+"Human Body": 20,
 "Technology and Computers": 38,
 "Famous Scientists": 29,
 "World Geography": 29,
@@ -4173,14 +4193,14 @@
 "Biology": 19
 },
 "cats": {
-"History": 114,
+"History": 115,
 "Finance": 1,
-"Pop Culture": 114,
-"Math": 114,
+"Pop Culture": 115,
+"Math": 115,
 "Food & Culture": 114,
 "Sports": 115,
-"Science": 114,
-"Geography": 114,
+"Science": 115,
+"Geography": 115,
 "Nature": 114,
 "Technology": 114
 }
