@@ -1067,7 +1067,12 @@
 "c053e1d69f3ee0125ec30997a3a25feab378c96b",
 "3f2cf48bdd8f0f542874c44cbe1bd22f5d2cfcd4",
 "bf9dec887b9a0d4996aaf633c29f06f4efccdd03",
-"21814605fd3a0579693fe5d33f560ee5efe75194"
+"21814605fd3a0579693fe5d33f560ee5efe75194",
+"ea4a698b1485a65a387c49b7f35f68743b3ac595",
+"dcbf27d8cb8e16014931189812fdae95480a3d58",
+"1cc78f5e766dcffcd16f64596e4b4f91803a7cc7",
+"0ec2a9640cdbf0fd88d61c02e001ce14ab81b8a3",
+"847a1a0713cb55bd79906f0bbd4e02df6b4ff6c6"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2137,7 +2142,12 @@
 "What company invented the first color inkjet printer?",
 "What shape forms the chains of hanging cables?",
 "Which Hawaiian hao script character represents the number 9?",
-"What does a USB hub do?"
+"What does a USB hub do?",
+"What is the unique feature of the Kobuk snowdrift?",
+"What secret cave was featured in 'The Fifth Element'??",
+"What sport uses the Haka as a warm-up?",
+"What is the highest peak within the canyon du Menance?",
+"What animal produces the loudest howl in the night?"
 ],
 "answers": [
 "picasso",
@@ -3197,7 +3207,12 @@
 "hp",
 "catenary",
 "9",
-"expands usb connections"
+"expands usb connections",
+"circular shape",
+"caves of marrakech",
+"w rugby",
+"mount blanc",
+"gray wolf"
 ],
 "subjects": [
 "cubism",
@@ -4257,7 +4272,12 @@
 "printer",
 "catenary",
 "hawaiian hao script",
-"usb hub"
+"usb hub",
+"kobuk snowdrift",
+"secret cave",
+"haka",
+"canyon du menance",
+"wolf howl"
 ],
 "subtopics": {
 "World History": 30,
@@ -4265,28 +4285,28 @@
 "Art and Painting": 30,
 "Mathematics": 118,
 "Languages and Alphabets": 40,
-"Sports and Olympics": 58,
+"Sports and Olympics": 59,
 "Chemistry": 19,
 "Oceans, Rivers and Mountains": 30,
 "Plants and Trees": 39,
 "Transport and Vehicles": 39,
 "Currencies and Flags": 29,
-"Everyday Science": 19,
+"Everyday Science": 20,
 "Famous Inventions": 30,
 "Food and Drinks": 39,
 "World Records": 59,
 "Weather and Climate": 39,
 "Music": 29,
 "Architecture and Landmarks": 39,
-"Animals and Wildlife": 39,
+"Animals and Wildlife": 40,
 "Human Body": 20,
 "Technology and Computers": 40,
 "Famous Scientists": 29,
-"World Geography": 29,
+"World Geography": 30,
 "Literature and Authors": 29,
 "Mythology": 39,
 "Countries and Capitals": 29,
-"Movies and Cinema (general)": 29,
+"Movies and Cinema (general)": 30,
 "Ancient Civilizations": 29,
 "Space and Astronomy": 20,
 "Physics": 19,
@@ -4295,13 +4315,13 @@
 "cats": {
 "History": 118,
 "Finance": 1,
-"Pop Culture": 117,
+"Pop Culture": 118,
 "Math": 118,
 "Food & Culture": 118,
-"Sports": 117,
-"Science": 117,
-"Geography": 117,
-"Nature": 117,
+"Sports": 118,
+"Science": 118,
+"Geography": 118,
+"Nature": 118,
 "Technology": 118
 }
 }
