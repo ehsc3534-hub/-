@@ -1047,7 +1047,12 @@
 "a47c6f5c820e6b4edd62c11dcc87ad2d90095046",
 "c8bb68cee0db31546a983bd30f04f36e5823ceef",
 "1b01a3914f875a8df2b5cbbefc19ba0313ddff82",
-"cb19853008957b33693dc8bc3670163b5ee96892"
+"cb19853008957b33693dc8bc3670163b5ee96892",
+"9fe2e3a967658faf2502c6c473e703988bae4ebb",
+"cf924d47934f2f037b33a7dc1bfc02f6fae3ac99",
+"07a09e30448bbce53360e5f38720de7f36ba5d71",
+"22816ca9f6466789b6a691f6cd208d86bbf21a21",
+"7a3483914a5c266c1003fa6cca9f171230f57eb2"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2097,7 +2102,12 @@
 "What do dolphins use echolocation for?",
 "What type of dumplings are siu mai?",
 "Which saga film stars the actress who played Lara Croft?",
-"What series does Lambert derive the Basel problem solution from?"
+"What series does Lambert derive the Basel problem solution from?",
+"What happened to the eye of a storm when it made landfall?",
+"What did Sputnik I launch into space?",
+"Who holds the record for the longest fingernails?",
+"What mythical forest is associated with Odin's hall?",
+"What does a bicycle bell alert to in a parking lot?"
 ],
 "answers": [
 "picasso",
@@ -3137,7 +3147,12 @@
 "locating prey",
 "puff pastry",
 "tomb raider",
-"lambert series"
+"lambert series",
+"vanished",
+"a satellite",
+"takashi nishiyama",
+"valhalla forest",
+"parkers"
 ],
 "subjects": [
 "cubism",
@@ -4177,7 +4192,12 @@
 "dolphin show",
 "dim sum",
 "saga universe",
-"lambert series"
+"lambert series",
+"tropical storm",
+"sputnik satellite",
+"longest fingernail",
+"mythical forest",
+"bicycle bell"
 ],
 "subtopics": {
 "World History": 29,
@@ -4189,13 +4209,13 @@
 "Chemistry": 19,
 "Oceans, Rivers and Mountains": 29,
 "Plants and Trees": 38,
-"Transport and Vehicles": 38,
+"Transport and Vehicles": 39,
 "Currencies and Flags": 28,
 "Everyday Science": 19,
-"Famous Inventions": 28,
+"Famous Inventions": 29,
 "Food and Drinks": 39,
-"World Records": 57,
-"Weather and Climate": 38,
+"World Records": 58,
+"Weather and Climate": 39,
 "Music": 29,
 "Architecture and Landmarks": 38,
 "Animals and Wildlife": 39,
@@ -4204,7 +4224,7 @@
 "Famous Scientists": 29,
 "World Geography": 29,
 "Literature and Authors": 29,
-"Mythology": 38,
+"Mythology": 39,
 "Countries and Capitals": 29,
 "Movies and Cinema (general)": 29,
 "Ancient Civilizations": 29,
@@ -4213,15 +4233,15 @@
 "Biology": 19
 },
 "cats": {
-"History": 115,
+"History": 116,
 "Finance": 1,
 "Pop Culture": 116,
 "Math": 116,
-"Food & Culture": 115,
-"Sports": 115,
+"Food & Culture": 116,
+"Sports": 116,
 "Science": 115,
 "Geography": 115,
-"Nature": 115,
-"Technology": 115
+"Nature": 116,
+"Technology": 116
 }
 }
