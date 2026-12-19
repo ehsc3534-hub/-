@@ -1042,7 +1042,12 @@
 "1e17980ed187993f89a8b61a4f6ba1bcc335ae0f",
 "bea148c00df795c8c94bfe41ea8eefe9207bbe0b",
 "d06608299734ca907174bd8b3aa20105e44415fb",
-"a7704a309da4f20f05b3420a3c2fe3066cb0732c"
+"a7704a309da4f20f05b3420a3c2fe3066cb0732c",
+"937069b40716af1b8e0531572e18faba2583f9e6",
+"a47c6f5c820e6b4edd62c11dcc87ad2d90095046",
+"c8bb68cee0db31546a983bd30f04f36e5823ceef",
+"1b01a3914f875a8df2b5cbbefc19ba0313ddff82",
+"cb19853008957b33693dc8bc3670163b5ee96892"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2087,7 +2092,12 @@
 "Which mountain summit can be reached from the Everest Base Camp?",
 "What is the sum of the first five natural numbers?",
 "What causes bones to become less dense?",
-"What did J.J. Johnson use to compose 'Jazz Cat'?"
+"What did J.J. Johnson use to compose 'Jazz Cat'?",
+"What does a neuron do in the brain?",
+"What do dolphins use echolocation for?",
+"What type of dumplings are siu mai?",
+"Which saga film stars the actress who played Lara Croft?",
+"What series does Lambert derive the Basel problem solution from?"
 ],
 "answers": [
 "picasso",
@@ -3122,7 +3132,12 @@
 "mount everest summit",
 "15",
 "low calcium intake",
-"piano"
+"piano",
+"processes signals",
+"locating prey",
+"puff pastry",
+"tomb raider",
+"lambert series"
 ],
 "subjects": [
 "cubism",
@@ -4157,13 +4172,18 @@
 "everest base camp",
 "cardanos method",
 "bone density",
-"jazz cat"
+"jazz cat",
+"machine learning",
+"dolphin show",
+"dim sum",
+"saga universe",
+"lambert series"
 ],
 "subtopics": {
 "World History": 29,
 "Business and Trade": 1,
 "Art and Painting": 29,
-"Mathematics": 115,
+"Mathematics": 116,
 "Languages and Alphabets": 38,
 "Sports and Olympics": 58,
 "Chemistry": 19,
@@ -4173,20 +4193,20 @@
 "Currencies and Flags": 28,
 "Everyday Science": 19,
 "Famous Inventions": 28,
-"Food and Drinks": 38,
+"Food and Drinks": 39,
 "World Records": 57,
 "Weather and Climate": 38,
 "Music": 29,
 "Architecture and Landmarks": 38,
-"Animals and Wildlife": 38,
+"Animals and Wildlife": 39,
 "Human Body": 20,
-"Technology and Computers": 38,
+"Technology and Computers": 39,
 "Famous Scientists": 29,
 "World Geography": 29,
 "Literature and Authors": 29,
 "Mythology": 38,
 "Countries and Capitals": 29,
-"Movies and Cinema (general)": 28,
+"Movies and Cinema (general)": 29,
 "Ancient Civilizations": 29,
 "Space and Astronomy": 19,
 "Physics": 19,
@@ -4195,13 +4215,13 @@
 "cats": {
 "History": 115,
 "Finance": 1,
-"Pop Culture": 115,
-"Math": 115,
-"Food & Culture": 114,
+"Pop Culture": 116,
+"Math": 116,
+"Food & Culture": 115,
 "Sports": 115,
 "Science": 115,
 "Geography": 115,
-"Nature": 114,
-"Technology": 114
+"Nature": 115,
+"Technology": 115
 }
 }
