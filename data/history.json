@@ -1052,7 +1052,12 @@
 "cf924d47934f2f037b33a7dc1bfc02f6fae3ac99",
 "07a09e30448bbce53360e5f38720de7f36ba5d71",
 "22816ca9f6466789b6a691f6cd208d86bbf21a21",
-"7a3483914a5c266c1003fa6cca9f171230f57eb2"
+"7a3483914a5c266c1003fa6cca9f171230f57eb2",
+"965b7a71eacf578736c9a0a1101e4ca1204377da",
+"e262cdac3979cb1ed65cb7c190e310a81f720a7b",
+"dbce12d91c9dccbb5f69f6d0b1023c12b2da4e9f",
+"d7f64418917ba9e75fe2403acd6c8da824c7be17",
+"9d2a62b22f707fd430c87cda312ae3f3570457eb"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2107,7 +2112,12 @@
 "What did Sputnik I launch into space?",
 "Who holds the record for the longest fingernails?",
 "What mythical forest is associated with Odin's hall?",
-"What does a bicycle bell alert to in a parking lot?"
+"What does a bicycle bell alert to in a parking lot?",
+"What does an asteroid hit Earth for?",
+"What currency is used in Colombia?",
+"What does a sunflower produce?",
+"What ancient system used symbols for numbers?",
+"What did the Great Hanshin Earthquake of 1995 measure on the Richter scale?"
 ],
 "answers": [
 "picasso",
@@ -3152,7 +3162,12 @@
 "a satellite",
 "takashi nishiyama",
 "valhalla forest",
-"parkers"
+"parkers",
+"to cause impact",
+"colombian peso",
+"sunflower seed",
+"greek numeral system",
+"73"
 ],
 "subjects": [
 "cubism",
@@ -4197,24 +4212,29 @@
 "sputnik satellite",
 "longest fingernail",
 "mythical forest",
-"bicycle bell"
+"bicycle bell",
+"asteroid defense",
+"colombian flag",
+"sunflower seed",
+"greek numeral system",
+"japan quake"
 ],
 "subtopics": {
 "World History": 29,
 "Business and Trade": 1,
 "Art and Painting": 29,
-"Mathematics": 116,
+"Mathematics": 117,
 "Languages and Alphabets": 38,
 "Sports and Olympics": 58,
 "Chemistry": 19,
 "Oceans, Rivers and Mountains": 29,
-"Plants and Trees": 38,
+"Plants and Trees": 39,
 "Transport and Vehicles": 39,
-"Currencies and Flags": 28,
+"Currencies and Flags": 29,
 "Everyday Science": 19,
 "Famous Inventions": 29,
 "Food and Drinks": 39,
-"World Records": 58,
+"World Records": 59,
 "Weather and Climate": 39,
 "Music": 29,
 "Architecture and Landmarks": 38,
@@ -4228,7 +4248,7 @@
 "Countries and Capitals": 29,
 "Movies and Cinema (general)": 29,
 "Ancient Civilizations": 29,
-"Space and Astronomy": 19,
+"Space and Astronomy": 20,
 "Physics": 19,
 "Biology": 19
 },
@@ -4236,12 +4256,12 @@
 "History": 116,
 "Finance": 1,
 "Pop Culture": 116,
-"Math": 116,
+"Math": 117,
 "Food & Culture": 116,
-"Sports": 116,
-"Science": 115,
-"Geography": 115,
-"Nature": 116,
+"Sports": 117,
+"Science": 116,
+"Geography": 116,
+"Nature": 117,
 "Technology": 116
 }
 }
