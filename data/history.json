@@ -1057,7 +1057,12 @@
 "e262cdac3979cb1ed65cb7c190e310a81f720a7b",
 "dbce12d91c9dccbb5f69f6d0b1023c12b2da4e9f",
 "d7f64418917ba9e75fe2403acd6c8da824c7be17",
-"9d2a62b22f707fd430c87cda312ae3f3570457eb"
+"9d2a62b22f707fd430c87cda312ae3f3570457eb",
+"996fcd277e06f8c5fc5ae0e74fb94a3ba6c25cf5",
+"163efce413bb2f069f4ff8b60391beeeaa965913",
+"7c9144e2587832c839e06d86a574ab47830b63b7",
+"4283df05e04cbc9ca7e53aae1bc005e0510ad996",
+"dcb23b4d07c2602e7d887914eae1e55a10c987ed"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2117,7 +2122,12 @@
 "What currency is used in Colombia?",
 "What does a sunflower produce?",
 "What ancient system used symbols for numbers?",
-"What did the Great Hanshin Earthquake of 1995 measure on the Richter scale?"
+"What did the Great Hanshin Earthquake of 1995 measure on the Richter scale?",
+"What technique was used to create Renaissance tapestries?",
+"What did the fur trade lead to regarding the Siberian population?",
+"What is the deepest point of Victoria Harbour?",
+"Which Swahili letter sounds like English 'j'?",
+"What shape is an arch in architecture?"
 ],
 "answers": [
 "picasso",
@@ -3167,7 +3177,12 @@
 "colombian peso",
 "sunflower seed",
 "greek numeral system",
-"73"
+"73",
+"knitting",
+"exodus",
+"south china sea",
+"kw",
+"circular"
 ],
 "subjects": [
 "cubism",
@@ -4217,17 +4232,22 @@
 "colombian flag",
 "sunflower seed",
 "greek numeral system",
-"japan quake"
+"japan quake",
+"renaissance tapestry",
+"siberian fur trade",
+"victoria harbour",
+"swahili alphabet",
+"architects blueprint"
 ],
 "subtopics": {
-"World History": 29,
+"World History": 30,
 "Business and Trade": 1,
-"Art and Painting": 29,
+"Art and Painting": 30,
 "Mathematics": 117,
-"Languages and Alphabets": 38,
+"Languages and Alphabets": 39,
 "Sports and Olympics": 58,
 "Chemistry": 19,
-"Oceans, Rivers and Mountains": 29,
+"Oceans, Rivers and Mountains": 30,
 "Plants and Trees": 39,
 "Transport and Vehicles": 39,
 "Currencies and Flags": 29,
@@ -4237,7 +4257,7 @@
 "World Records": 59,
 "Weather and Climate": 39,
 "Music": 29,
-"Architecture and Landmarks": 38,
+"Architecture and Landmarks": 39,
 "Animals and Wildlife": 39,
 "Human Body": 20,
 "Technology and Computers": 39,
@@ -4253,15 +4273,15 @@
 "Biology": 19
 },
 "cats": {
-"History": 116,
+"History": 117,
 "Finance": 1,
-"Pop Culture": 116,
+"Pop Culture": 117,
 "Math": 117,
-"Food & Culture": 116,
+"Food & Culture": 117,
 "Sports": 117,
 "Science": 116,
-"Geography": 116,
+"Geography": 117,
 "Nature": 117,
-"Technology": 116
+"Technology": 117
 }
 }
