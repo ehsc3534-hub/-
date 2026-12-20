@@ -1072,7 +1072,12 @@
 "dcbf27d8cb8e16014931189812fdae95480a3d58",
 "1cc78f5e766dcffcd16f64596e4b4f91803a7cc7",
 "0ec2a9640cdbf0fd88d61c02e001ce14ab81b8a3",
-"847a1a0713cb55bd79906f0bbd4e02df6b4ff6c6"
+"847a1a0713cb55bd79906f0bbd4e02df6b4ff6c6",
+"f3c4c89dc14c0073e951406db9d8cd5406100214",
+"ef42b73c70805256023f51001cd11c62bba50b6e",
+"a789f5d430c7b7065b0cdc323e1523fabffe93fb",
+"09f2154c15e85b3816b3725c721fc9f8363df226",
+"033a98bde884c3148ddb5cac5875799e6bdf0f4e"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2147,7 +2152,12 @@
 "What secret cave was featured in 'The Fifth Element'??",
 "What sport uses the Haka as a warm-up?",
 "What is the highest peak within the canyon du Menance?",
-"What animal produces the loudest howl in the night?"
+"What animal produces the loudest howl in the night?",
+"What ancient legend suggests Atlantis was located where?",
+"What currency uses pound banknotes?",
+"What ionizes hydrogen in water?",
+"What causes the texture difference in gluten-free baked goods?",
+"What does a tram tunnel allow?"
 ],
 "answers": [
 "picasso",
@@ -3212,7 +3222,12 @@
 "caves of marrakech",
 "w rugby",
 "mount blanc",
-"gray wolf"
+"gray wolf",
+"beneath the sea",
+"pound sterling",
+"h",
+"absence of gluten",
+"movement"
 ],
 "subjects": [
 "cubism",
@@ -4277,7 +4292,12 @@
 "secret cave",
 "haka",
 "canyon du menance",
-"wolf howl"
+"wolf howl",
+"atlantis legend",
+"pound banknote",
+"radio waves",
+"gluten free",
+"tram tunnel"
 ],
 "subtopics": {
 "World History": 30,
@@ -4286,14 +4306,14 @@
 "Mathematics": 118,
 "Languages and Alphabets": 40,
 "Sports and Olympics": 59,
-"Chemistry": 19,
+"Chemistry": 20,
 "Oceans, Rivers and Mountains": 30,
 "Plants and Trees": 39,
-"Transport and Vehicles": 39,
-"Currencies and Flags": 29,
+"Transport and Vehicles": 40,
+"Currencies and Flags": 30,
 "Everyday Science": 20,
 "Famous Inventions": 30,
-"Food and Drinks": 39,
+"Food and Drinks": 40,
 "World Records": 59,
 "Weather and Climate": 39,
 "Music": 29,
@@ -4307,21 +4327,21 @@
 "Mythology": 39,
 "Countries and Capitals": 29,
 "Movies and Cinema (general)": 30,
-"Ancient Civilizations": 29,
+"Ancient Civilizations": 30,
 "Space and Astronomy": 20,
 "Physics": 19,
 "Biology": 20
 },
 "cats": {
-"History": 118,
+"History": 119,
 "Finance": 1,
 "Pop Culture": 118,
 "Math": 118,
-"Food & Culture": 118,
+"Food & Culture": 119,
 "Sports": 118,
-"Science": 118,
-"Geography": 118,
+"Science": 119,
+"Geography": 119,
 "Nature": 118,
-"Technology": 118
+"Technology": 119
 }
 }
