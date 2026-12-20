@@ -1092,7 +1092,12 @@
 "92747808313b134addcfde3150275b7cc2d780e8",
 "a089d55432bfa0adbb67086c9793e387e8f0d14a",
 "b5970cb2c9b9db0eb438e419f8eb9c7aae8ebab9",
-"f55c598241aac44f77f806d5ebb24af45c1a72fd"
+"f55c598241aac44f77f806d5ebb24af45c1a72fd",
+"8018b2dac5353d9e2032f80af3f1651871272de2",
+"c763e965eae897891406118ab31846714d760117",
+"1a817d74a9cf0bc5d3671d31969edb0d1d3bcba8",
+"a8bda3a0ee3d13b2eef3b9ef97196cfb6794ebd4",
+"d02dc9997551190cc315500eb6556b52d9eb5ee8"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2187,7 +2192,12 @@
 "What shape is a rugby ball?",
 "What does a boomerang do when thrown correctly?",
 "What novel by Gabrielle Zevin features a bookstore?",
-"What does a jaguar roar sound like?"
+"What does a jaguar roar sound like?",
+"Which country is known for its cappuccino culture?",
+"What shape is a 3D sphere considered in topology?",
+"What does the Olympic flag represent?",
+"What material was used for the Temple of Hephaestus roof?",
+"What did Kurt Gödel contribute to mathematics?"
 ],
 "answers": [
 "picasso",
@@ -3272,7 +3282,12 @@
 "oval",
 "returns",
 "everything everything",
-"purr"
+"purr",
+"italy",
+"spherical",
+"nations",
+"brass",
+"incompleteness theorems"
 ],
 "subjects": [
 "cubism",
@@ -4357,15 +4372,20 @@
 "rugby union ball",
 "aboriginal art",
 "gabrielle zevin",
-"jaguar"
+"jaguar",
+"cappuccino",
+"poincar conjecture",
+"olympic flag",
+"temple of hephaestus",
+"kurt godel"
 ],
 "subtopics": {
 "World History": 30,
 "Business and Trade": 1,
 "Art and Painting": 30,
-"Mathematics": 120,
+"Mathematics": 121,
 "Languages and Alphabets": 40,
-"Sports and Olympics": 60,
+"Sports and Olympics": 61,
 "Chemistry": 20,
 "Oceans, Rivers and Mountains": 30,
 "Plants and Trees": 40,
@@ -4377,12 +4397,12 @@
 "World Records": 60,
 "Weather and Climate": 40,
 "Music": 30,
-"Architecture and Landmarks": 40,
+"Architecture and Landmarks": 41,
 "Animals and Wildlife": 41,
 "Human Body": 20,
 "Technology and Computers": 40,
-"Famous Scientists": 30,
-"World Geography": 30,
+"Famous Scientists": 31,
+"World Geography": 31,
 "Literature and Authors": 31,
 "Mythology": 40,
 "Countries and Capitals": 30,
@@ -4393,15 +4413,15 @@
 "Biology": 20
 },
 "cats": {
-"History": 120,
+"History": 121,
 "Finance": 1,
 "Pop Culture": 121,
-"Math": 120,
+"Math": 121,
 "Food & Culture": 120,
-"Sports": 120,
+"Sports": 121,
 "Science": 120,
-"Geography": 120,
+"Geography": 121,
 "Nature": 121,
-"Technology": 120
+"Technology": 121
 }
 }
