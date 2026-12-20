@@ -1087,7 +1087,12 @@
 "ab254a700060ca6fe232e3c1a1f766e2ef2330e3",
 "adeb6166ca4ca50184fb7a0ae4db0753331a3388",
 "f9d4df67fdbc93cbdc3cc7e99392a472a7ac64b1",
-"46e23146f74a12f1f8f24f7a454517663f823217"
+"46e23146f74a12f1f8f24f7a454517663f823217",
+"9a3837b1252ea82875faca44d77bf83bb50ad26f",
+"92747808313b134addcfde3150275b7cc2d780e8",
+"a089d55432bfa0adbb67086c9793e387e8f0d14a",
+"b5970cb2c9b9db0eb438e419f8eb9c7aae8ebab9",
+"f55c598241aac44f77f806d5ebb24af45c1a72fd"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2177,7 +2182,12 @@
 "What do jade plants prefer?",
 "What distinctive feature does Château de Chambord have?",
 "What genre of music did Bobby McFerrin specialize in?",
-"What does the Einstein field equations describe?"
+"What does the Einstein field equations describe?",
+"What force caused the 2011 Japanese tsunami?",
+"What shape is a rugby ball?",
+"What does a boomerang do when thrown correctly?",
+"What novel by Gabrielle Zevin features a bookstore?",
+"What does a jaguar roar sound like?"
 ],
 "answers": [
 "picasso",
@@ -3257,7 +3267,12 @@
 "dry soil",
 "multiple towers",
 "chamber music",
-"gravity"
+"gravity",
+"earthquakes",
+"oval",
+"returns",
+"everything everything",
+"purr"
 ],
 "subjects": [
 "cubism",
@@ -4337,7 +4352,12 @@
 "jade plant",
 "chteau de chambord",
 "folk singer",
-"einstein field equations"
+"einstein field equations",
+"japanese tsunami",
+"rugby union ball",
+"aboriginal art",
+"gabrielle zevin",
+"jaguar"
 ],
 "subtopics": {
 "World History": 30,
@@ -4345,7 +4365,7 @@
 "Art and Painting": 30,
 "Mathematics": 120,
 "Languages and Alphabets": 40,
-"Sports and Olympics": 59,
+"Sports and Olympics": 60,
 "Chemistry": 20,
 "Oceans, Rivers and Mountains": 30,
 "Plants and Trees": 40,
@@ -4358,30 +4378,30 @@
 "Weather and Climate": 40,
 "Music": 30,
 "Architecture and Landmarks": 40,
-"Animals and Wildlife": 40,
+"Animals and Wildlife": 41,
 "Human Body": 20,
 "Technology and Computers": 40,
 "Famous Scientists": 30,
 "World Geography": 30,
-"Literature and Authors": 30,
+"Literature and Authors": 31,
 "Mythology": 40,
-"Countries and Capitals": 29,
+"Countries and Capitals": 30,
 "Movies and Cinema (general)": 30,
 "Ancient Civilizations": 30,
 "Space and Astronomy": 20,
-"Physics": 19,
+"Physics": 20,
 "Biology": 20
 },
 "cats": {
 "History": 120,
 "Finance": 1,
-"Pop Culture": 120,
+"Pop Culture": 121,
 "Math": 120,
 "Food & Culture": 120,
-"Sports": 119,
-"Science": 119,
-"Geography": 119,
-"Nature": 120,
+"Sports": 120,
+"Science": 120,
+"Geography": 120,
+"Nature": 121,
 "Technology": 120
 }
 }
