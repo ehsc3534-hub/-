@@ -1082,7 +1082,12 @@
 "c7321dbe549d53b291f962281a018ce271883b64",
 "710a55fd93ba904e1a4b6a7c5f39277a07830b19",
 "4aeddb8c27ceda9a2a27c63363bccce8841b8f9a",
-"64b85f78ee86e73615243a1cd2e91504cc0b193a"
+"64b85f78ee86e73615243a1cd2e91504cc0b193a",
+"30e9c6b2cf1a765489ca904c130775554f088d66",
+"ab254a700060ca6fe232e3c1a1f766e2ef2330e3",
+"adeb6166ca4ca50184fb7a0ae4db0753331a3388",
+"f9d4df67fdbc93cbdc3cc7e99392a472a7ac64b1",
+"46e23146f74a12f1f8f24f7a454517663f823217"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2167,7 +2172,12 @@
 "What Shih Tzu holds the world record for the most lives?",
 "Who wrote 'The Little Prince'?",
 "Which river flooded the city of Venice in 1966?",
-"Who proposed the concept of superposition in quantum mechanics?"
+"Who proposed the concept of superposition in quantum mechanics?",
+"Who built the Parthenon?",
+"What do jade plants prefer?",
+"What distinctive feature does Château de Chambord have?",
+"What genre of music did Bobby McFerrin specialize in?",
+"What does the Einstein field equations describe?"
 ],
 "answers": [
 "picasso",
@@ -3242,7 +3252,12 @@
 "250",
 "saintexupry",
 "adige",
-"schrodinger"
+"schrodinger",
+"the greeks",
+"dry soil",
+"multiple towers",
+"chamber music",
+"gravity"
 ],
 "subjects": [
 "cubism",
@@ -4317,18 +4332,23 @@
 "shih tzu",
 "amelie",
 "flood event",
-"schrodinger equation"
+"schrodinger equation",
+"ancient wisdom temple",
+"jade plant",
+"chteau de chambord",
+"folk singer",
+"einstein field equations"
 ],
 "subtopics": {
 "World History": 30,
 "Business and Trade": 1,
 "Art and Painting": 30,
-"Mathematics": 119,
+"Mathematics": 120,
 "Languages and Alphabets": 40,
 "Sports and Olympics": 59,
 "Chemistry": 20,
 "Oceans, Rivers and Mountains": 30,
-"Plants and Trees": 39,
+"Plants and Trees": 40,
 "Transport and Vehicles": 40,
 "Currencies and Flags": 30,
 "Everyday Science": 20,
@@ -4336,15 +4356,15 @@
 "Food and Drinks": 40,
 "World Records": 60,
 "Weather and Climate": 40,
-"Music": 29,
-"Architecture and Landmarks": 39,
+"Music": 30,
+"Architecture and Landmarks": 40,
 "Animals and Wildlife": 40,
 "Human Body": 20,
 "Technology and Computers": 40,
 "Famous Scientists": 30,
 "World Geography": 30,
 "Literature and Authors": 30,
-"Mythology": 39,
+"Mythology": 40,
 "Countries and Capitals": 29,
 "Movies and Cinema (general)": 30,
 "Ancient Civilizations": 30,
@@ -4355,13 +4375,13 @@
 "cats": {
 "History": 120,
 "Finance": 1,
-"Pop Culture": 119,
-"Math": 119,
-"Food & Culture": 119,
+"Pop Culture": 120,
+"Math": 120,
+"Food & Culture": 120,
 "Sports": 119,
 "Science": 119,
 "Geography": 119,
-"Nature": 119,
-"Technology": 119
+"Nature": 120,
+"Technology": 120
 }
 }
