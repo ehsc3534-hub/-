@@ -1077,7 +1077,12 @@
 "ef42b73c70805256023f51001cd11c62bba50b6e",
 "a789f5d430c7b7065b0cdc323e1523fabffe93fb",
 "09f2154c15e85b3816b3725c721fc9f8363df226",
-"033a98bde884c3148ddb5cac5875799e6bdf0f4e"
+"033a98bde884c3148ddb5cac5875799e6bdf0f4e",
+"29c08d27864ab3f1e8bace5931ec8f6f5e124b95",
+"c7321dbe549d53b291f962281a018ce271883b64",
+"710a55fd93ba904e1a4b6a7c5f39277a07830b19",
+"4aeddb8c27ceda9a2a27c63363bccce8841b8f9a",
+"64b85f78ee86e73615243a1cd2e91504cc0b193a"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2157,7 +2162,12 @@
 "What currency uses pound banknotes?",
 "What ionizes hydrogen in water?",
 "What causes the texture difference in gluten-free baked goods?",
-"What does a tram tunnel allow?"
+"What does a tram tunnel allow?",
+"What does a Feynman diagram represent in physics?",
+"What Shih Tzu holds the world record for the most lives?",
+"Who wrote 'The Little Prince'?",
+"Which river flooded the city of Venice in 1966?",
+"Who proposed the concept of superposition in quantum mechanics?"
 ],
 "answers": [
 "picasso",
@@ -3227,7 +3237,12 @@
 "pound sterling",
 "h",
 "absence of gluten",
-"movement"
+"movement",
+"particles interactions",
+"250",
+"saintexupry",
+"adige",
+"schrodinger"
 ],
 "subjects": [
 "cubism",
@@ -4297,13 +4312,18 @@
 "pound banknote",
 "radio waves",
 "gluten free",
-"tram tunnel"
+"tram tunnel",
+"feynman diagrams",
+"shih tzu",
+"amelie",
+"flood event",
+"schrodinger equation"
 ],
 "subtopics": {
 "World History": 30,
 "Business and Trade": 1,
 "Art and Painting": 30,
-"Mathematics": 118,
+"Mathematics": 119,
 "Languages and Alphabets": 40,
 "Sports and Olympics": 59,
 "Chemistry": 20,
@@ -4314,16 +4334,16 @@
 "Everyday Science": 20,
 "Famous Inventions": 30,
 "Food and Drinks": 40,
-"World Records": 59,
-"Weather and Climate": 39,
+"World Records": 60,
+"Weather and Climate": 40,
 "Music": 29,
 "Architecture and Landmarks": 39,
 "Animals and Wildlife": 40,
 "Human Body": 20,
 "Technology and Computers": 40,
-"Famous Scientists": 29,
+"Famous Scientists": 30,
 "World Geography": 30,
-"Literature and Authors": 29,
+"Literature and Authors": 30,
 "Mythology": 39,
 "Countries and Capitals": 29,
 "Movies and Cinema (general)": 30,
@@ -4333,15 +4353,15 @@
 "Biology": 20
 },
 "cats": {
-"History": 119,
+"History": 120,
 "Finance": 1,
-"Pop Culture": 118,
-"Math": 118,
+"Pop Culture": 119,
+"Math": 119,
 "Food & Culture": 119,
-"Sports": 118,
+"Sports": 119,
 "Science": 119,
 "Geography": 119,
-"Nature": 118,
+"Nature": 119,
 "Technology": 119
 }
 }
