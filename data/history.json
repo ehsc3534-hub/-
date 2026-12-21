@@ -1112,7 +1112,12 @@
 "d130196157152046ef69b36c3d58672727a8afc0",
 "96c4897deabb1b0d8c1180684b212c87bc73914a",
 "5160356b1c61c9e35ccd2e7c73cd7fffce20b4b0",
-"e394ace0cd8f50772d3c7d446ac201aa6566d696"
+"e394ace0cd8f50772d3c7d446ac201aa6566d696",
+"a9f011e684e0a2756d8bc7bef5949e619dedd004",
+"2c4e6e283a746a47ee3b517899e1a264a2eb4a1f",
+"e3f275056e9c0467aeeaa4a60c3f549b927c0807",
+"4e0e1ad819c6d0b4b5a721bf311ae6c9679b4be1",
+"8877314b2ac2ec5add2898b6c8bfffc39deda13e"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2227,7 +2232,12 @@
 "What attracts insect prey to Venus Flytrap leaves?",
 "What language does Java derive from?",
 "What causes lightning during a thunderstorm?",
-"What event did Su Bingtian participate in at the Beijing Winter Olympics?"
+"What event did Su Bingtian participate in at the Beijing Winter Olympics?",
+"What does the Vandermonde determinant equal to when all columns are identical?",
+"What is used to brew ginger vinegar?",
+"What shape is the Coca-Cola bottle?",
+"What does the Caribbean Sandbar form over time?",
+"What actor played El Mariachi in the 1992 film?"
 ],
 "answers": [
 "picasso",
@@ -3332,7 +3342,12 @@
 "sweet nectar",
 "c",
 "heat energy",
-"mens 100m sprint"
+"mens 100m sprint",
+"0",
+"distilled water",
+"bottle shape",
+"coral reef",
+"salon escobar"
 ],
 "subjects": [
 "cubism",
@@ -4437,23 +4452,28 @@
 "leaf carnivorous mechanism",
 "java programming",
 "thunderstorm",
-"beijing winter"
+"beijing winter",
+"vandermonde determinant",
+"ginger vinegar brewing",
+"coca cola bottle",
+"caribbean sandbar",
+"hola mundo"
 ],
 "subtopics": {
 "World History": 30,
 "Business and Trade": 1,
 "Art and Painting": 31,
-"Mathematics": 122,
+"Mathematics": 123,
 "Languages and Alphabets": 41,
 "Sports and Olympics": 62,
 "Chemistry": 20,
-"Oceans, Rivers and Mountains": 30,
+"Oceans, Rivers and Mountains": 31,
 "Plants and Trees": 41,
 "Transport and Vehicles": 41,
 "Currencies and Flags": 30,
 "Everyday Science": 21,
-"Famous Inventions": 30,
-"Food and Drinks": 40,
+"Famous Inventions": 31,
+"Food and Drinks": 41,
 "World Records": 61,
 "Weather and Climate": 41,
 "Music": 30,
@@ -4466,21 +4486,21 @@
 "Literature and Authors": 31,
 "Mythology": 41,
 "Countries and Capitals": 31,
-"Movies and Cinema (general)": 30,
+"Movies and Cinema (general)": 31,
 "Ancient Civilizations": 31,
 "Space and Astronomy": 20,
 "Physics": 21,
 "Biology": 21
 },
 "cats": {
-"History": 122,
+"History": 123,
 "Finance": 1,
-"Pop Culture": 122,
-"Math": 122,
-"Food & Culture": 122,
+"Pop Culture": 123,
+"Math": 123,
+"Food & Culture": 123,
 "Sports": 123,
 "Science": 123,
-"Geography": 122,
+"Geography": 123,
 "Nature": 123,
 "Technology": 123
 }
