@@ -1107,7 +1107,12 @@
 "029936d6e55de6876f6e13426c58ac1166ea10c7",
 "fe4b8697f8caec506cf6ad289bf89a84f8cdd8f7",
 "a78b464b3d2bdca8ce9df7332aaba81fc3eb7502",
-"993c9d0fb22da586d361aa28cdf9a8449c7876f4"
+"993c9d0fb22da586d361aa28cdf9a8449c7876f4",
+"182c82b22c23154e4d5036333d85357e19c3ebbc",
+"d130196157152046ef69b36c3d58672727a8afc0",
+"96c4897deabb1b0d8c1180684b212c87bc73914a",
+"5160356b1c61c9e35ccd2e7c73cd7fffce20b4b0",
+"e394ace0cd8f50772d3c7d446ac201aa6566d696"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2217,7 +2222,12 @@
 "What did the first moon rover transport?",
 "What does an Indian mango tree produce?",
 "What does a snowshoe rabbit's white fur help it do?",
-"What does Zermelo's theorem apply to?"
+"What does Zermelo's theorem apply to?",
+"In which city did Carthage once stand?",
+"What attracts insect prey to Venus Flytrap leaves?",
+"What language does Java derive from?",
+"What causes lightning during a thunderstorm?",
+"What event did Su Bingtian participate in at the Beijing Winter Olympics?"
 ],
 "answers": [
 "picasso",
@@ -3317,7 +3327,12 @@
 "sample rock",
 "mangoes",
 "camouflage in snow",
-"sets"
+"sets",
+"syracuse",
+"sweet nectar",
+"c",
+"heat energy",
+"mens 100m sprint"
 ],
 "subjects": [
 "cubism",
@@ -4417,7 +4432,12 @@
 "moon rover",
 "indian mangoes",
 "snowshoe rabbit",
-"zermelos theorem"
+"zermelos theorem",
+"punic war",
+"leaf carnivorous mechanism",
+"java programming",
+"thunderstorm",
+"beijing winter"
 ],
 "subtopics": {
 "World History": 30,
@@ -4425,7 +4445,7 @@
 "Art and Painting": 31,
 "Mathematics": 122,
 "Languages and Alphabets": 41,
-"Sports and Olympics": 61,
+"Sports and Olympics": 62,
 "Chemistry": 20,
 "Oceans, Rivers and Mountains": 30,
 "Plants and Trees": 41,
@@ -4435,22 +4455,22 @@
 "Famous Inventions": 30,
 "Food and Drinks": 40,
 "World Records": 61,
-"Weather and Climate": 40,
+"Weather and Climate": 41,
 "Music": 30,
 "Architecture and Landmarks": 41,
 "Animals and Wildlife": 41,
 "Human Body": 20,
-"Technology and Computers": 40,
+"Technology and Computers": 41,
 "Famous Scientists": 31,
 "World Geography": 31,
 "Literature and Authors": 31,
 "Mythology": 41,
-"Countries and Capitals": 30,
+"Countries and Capitals": 31,
 "Movies and Cinema (general)": 30,
 "Ancient Civilizations": 31,
 "Space and Astronomy": 20,
 "Physics": 21,
-"Biology": 20
+"Biology": 21
 },
 "cats": {
 "History": 122,
@@ -4458,10 +4478,10 @@
 "Pop Culture": 122,
 "Math": 122,
 "Food & Culture": 122,
-"Sports": 122,
-"Science": 122,
-"Geography": 121,
-"Nature": 122,
-"Technology": 122
+"Sports": 123,
+"Science": 123,
+"Geography": 122,
+"Nature": 123,
+"Technology": 123
 }
 }
