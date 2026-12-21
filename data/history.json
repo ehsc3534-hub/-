@@ -1102,7 +1102,12 @@
 "ceca789cd66887a60331c3170c4d9c0fbba689f0",
 "24e700a560f3f793b1f2743afff330881ecc1b29",
 "d48e0775b828a189d882583ec2486eb968c5e463",
-"c649d50c3e35ac85355284dd74382d1932e5e4ed"
+"c649d50c3e35ac85355284dd74382d1932e5e4ed",
+"bb1a47ae654103766cc87de97c24bcb1c51742dc",
+"029936d6e55de6876f6e13426c58ac1166ea10c7",
+"fe4b8697f8caec506cf6ad289bf89a84f8cdd8f7",
+"a78b464b3d2bdca8ce9df7332aaba81fc3eb7502",
+"993c9d0fb22da586d361aa28cdf9a8449c7876f4"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2207,7 +2212,12 @@
 "What British Bulldog letter is used in the word 'Bulldog'?",
 "What does a Hyperloop use for propulsion?",
 "Which ancient civilization used the Kios of Pharaoh?",
-"Who painted Guernica?"
+"Who painted Guernica?",
+"What did Merlin use his magic wand for?",
+"What did the first moon rover transport?",
+"What does an Indian mango tree produce?",
+"What does a snowshoe rabbit's white fur help it do?",
+"What does Zermelo's theorem apply to?"
 ],
 "answers": [
 "picasso",
@@ -3302,7 +3312,12 @@
 "d",
 "magnets",
 "ancient egyptians",
-"pablo picasso"
+"pablo picasso",
+"healed",
+"sample rock",
+"mangoes",
+"camouflage in snow",
+"sets"
 ],
 "subjects": [
 "cubism",
@@ -4397,24 +4412,29 @@
 "british bulldog",
 "hyperloop",
 "ancient stone",
-"picassos guernica"
+"picassos guernica",
+"merlins magic wand",
+"moon rover",
+"indian mangoes",
+"snowshoe rabbit",
+"zermelos theorem"
 ],
 "subtopics": {
 "World History": 30,
 "Business and Trade": 1,
 "Art and Painting": 31,
-"Mathematics": 121,
+"Mathematics": 122,
 "Languages and Alphabets": 41,
 "Sports and Olympics": 61,
 "Chemistry": 20,
 "Oceans, Rivers and Mountains": 30,
-"Plants and Trees": 40,
+"Plants and Trees": 41,
 "Transport and Vehicles": 41,
 "Currencies and Flags": 30,
-"Everyday Science": 20,
+"Everyday Science": 21,
 "Famous Inventions": 30,
 "Food and Drinks": 40,
-"World Records": 60,
+"World Records": 61,
 "Weather and Climate": 40,
 "Music": 30,
 "Architecture and Landmarks": 41,
@@ -4424,7 +4444,7 @@
 "Famous Scientists": 31,
 "World Geography": 31,
 "Literature and Authors": 31,
-"Mythology": 40,
+"Mythology": 41,
 "Countries and Capitals": 30,
 "Movies and Cinema (general)": 30,
 "Ancient Civilizations": 31,
@@ -4436,12 +4456,12 @@
 "History": 122,
 "Finance": 1,
 "Pop Culture": 122,
-"Math": 121,
-"Food & Culture": 121,
-"Sports": 121,
-"Science": 121,
+"Math": 122,
+"Food & Culture": 122,
+"Sports": 122,
+"Science": 122,
 "Geography": 121,
-"Nature": 121,
+"Nature": 122,
 "Technology": 122
 }
 }
