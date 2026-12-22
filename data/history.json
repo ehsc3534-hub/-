@@ -1122,7 +1122,12 @@
 "dc0b9ce0b2d72bafed79425e99a7302425af5dab",
 "df454af7b10e842102db79a5b96be2372798b318",
 "c138e6322c5cd1c0b33b59e06c44d76bae16cb63",
-"b28406a6d932ffbdfd0892e284b55942207fa004"
+"b28406a6d932ffbdfd0892e284b55942207fa004",
+"03f81b0c144e323f1245ee75fada4d98d0a296d0",
+"db506de9a9981c33c6d9f6d5e684fc17f0c77971",
+"3120ae91d6c4a8a8b66b2d2049b4e2d8a5b64eb4",
+"366612e78270e58ee16ce3066c50e1c3b4fcdeb1",
+"15dc4098f9c3c6608458b2560881985192391d99"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2247,7 +2252,12 @@
 "What key is often used in Blues slide guitar compositions?",
 "What religion did Mohandas Gandhi practice?",
 "What does a decimal point represent in math?",
-"What Greek alphabet did Plato use?"
+"What Greek alphabet did Plato use?",
+"What is the largest megalodon tooth found?",
+"Which currency is printed on the back of a 50 yuan note?",
+"How many popes have the name Benedict?",
+"What does a flying fox bat use to navigate?",
+"What ancient civilization used the Babylonian tablet for mathematical calculations?"
 ],
 "answers": [
 "picasso",
@@ -3362,7 +3372,12 @@
 "g",
 "hinduism",
 "base10",
-"ionian"
+"ionian",
+"c3 meters",
+"rmb",
+"16",
+"sonar",
+"babylonians"
 ],
 "subjects": [
 "cubism",
@@ -4477,10 +4492,15 @@
 "blues slide guitar",
 "gandhi",
 "darwin theory",
-"ancient greek philosophy"
+"ancient greek philosophy",
+"megalodon teeth",
+"chinese yuan",
+"pope benedict viii",
+"flying fox bat",
+"babylonian tablet"
 ],
 "subtopics": {
-"World History": 31,
+"World History": 32,
 "Business and Trade": 1,
 "Art and Painting": 31,
 "Mathematics": 124,
@@ -4489,17 +4509,17 @@
 "Chemistry": 20,
 "Oceans, Rivers and Mountains": 31,
 "Plants and Trees": 41,
-"Transport and Vehicles": 41,
-"Currencies and Flags": 30,
+"Transport and Vehicles": 42,
+"Currencies and Flags": 31,
 "Everyday Science": 21,
 "Famous Inventions": 31,
 "Food and Drinks": 41,
-"World Records": 61,
+"World Records": 62,
 "Weather and Climate": 41,
 "Music": 31,
 "Architecture and Landmarks": 41,
 "Animals and Wildlife": 42,
-"Human Body": 20,
+"Human Body": 21,
 "Technology and Computers": 41,
 "Famous Scientists": 31,
 "World Geography": 31,
@@ -4513,15 +4533,15 @@
 "Biology": 21
 },
 "cats": {
-"History": 124,
+"History": 125,
 "Finance": 1,
 "Pop Culture": 124,
 "Math": 124,
 "Food & Culture": 124,
-"Sports": 123,
-"Science": 123,
-"Geography": 123,
+"Sports": 124,
+"Science": 124,
+"Geography": 124,
 "Nature": 124,
-"Technology": 123
+"Technology": 124
 }
 }
