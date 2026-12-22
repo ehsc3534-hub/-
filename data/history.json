@@ -1147,7 +1147,12 @@
 "cf489a287ee98b22cb28829b8a84b367e9ea8ed8",
 "23fa6747f7c2cb8a075513cf9b85e2c9d08cbae3",
 "47971a2641e598978533681d612f63869b527404",
-"707631218d9d967633c11a4329f8d046a10baba2"
+"707631218d9d967633c11a4329f8d046a10baba2",
+"f6672d53fe79ad25e5179d0c2a2e42e7ba4ac8b3",
+"3f7d07022caac23e4b213371abe82b406a2c5ac0",
+"d93973704c73586e8c21a051d4aeccd37eec695e",
+"d4233c307c12c243e5f3ea7d3f787ce49f60e9e2",
+"a302d90783b119bf5a043056ef013f189f9409a4"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2297,7 +2302,12 @@
 "What spice is used to create Sichuan peppercorns?",
 "What causes panda belly in humans?",
 "What powered the first successful rocket launch?",
-"What mathematical Chua circuit property makes it chaotic?"
+"What mathematical Chua circuit property makes it chaotic?",
+"What language does HN use for its backend?",
+"What ancient symbol did the Chinese scroll use?",
+"What was the main purpose of the pyramids at Giza?",
+"What does the Cherokee syllabary represent?",
+"What can lynx eyes do that humans cannot?"
 ],
 "answers": [
 "picasso",
@@ -3437,7 +3447,12 @@
 "fennel",
 "pregnancy",
 "n1",
-"inductor resistance"
+"inductor resistance",
+"go",
+"fu",
+"burial places for pharaohs",
+"a language",
+"see in the dark"
 ],
 "subjects": [
 "cubism",
@@ -4577,14 +4592,19 @@
 "szechuan pepper",
 "panda belly",
 "space rocket",
-"chua"
+"chua",
+"hacker news",
+"chinese scroll",
+"pyramid at giza",
+"cherokee syllabary",
+"lynx eyesight"
 ],
 "subtopics": {
 "World History": 32,
 "Business and Trade": 1,
-"Art and Painting": 31,
+"Art and Painting": 32,
 "Mathematics": 127,
-"Languages and Alphabets": 42,
+"Languages and Alphabets": 43,
 "Sports and Olympics": 63,
 "Chemistry": 21,
 "Oceans, Rivers and Mountains": 32,
@@ -4598,11 +4618,11 @@
 "Weather and Climate": 42,
 "Music": 32,
 "Architecture and Landmarks": 42,
-"Animals and Wildlife": 42,
+"Animals and Wildlife": 43,
 "Human Body": 22,
-"Technology and Computers": 42,
+"Technology and Computers": 43,
 "Famous Scientists": 32,
-"World Geography": 31,
+"World Geography": 32,
 "Literature and Authors": 32,
 "Mythology": 42,
 "Countries and Capitals": 31,
@@ -4615,13 +4635,13 @@
 "cats": {
 "History": 127,
 "Finance": 1,
-"Pop Culture": 126,
+"Pop Culture": 127,
 "Math": 127,
-"Food & Culture": 126,
+"Food & Culture": 127,
 "Sports": 126,
 "Science": 127,
-"Geography": 126,
-"Nature": 126,
-"Technology": 126
+"Geography": 127,
+"Nature": 127,
+"Technology": 127
 }
 }
