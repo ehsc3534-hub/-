@@ -1117,7 +1117,12 @@
 "2c4e6e283a746a47ee3b517899e1a264a2eb4a1f",
 "e3f275056e9c0467aeeaa4a60c3f549b927c0807",
 "4e0e1ad819c6d0b4b5a721bf311ae6c9679b4be1",
-"8877314b2ac2ec5add2898b6c8bfffc39deda13e"
+"8877314b2ac2ec5add2898b6c8bfffc39deda13e",
+"e249676d7f60cd4a15b923ecda53c1cb1d56ed76",
+"dc0b9ce0b2d72bafed79425e99a7302425af5dab",
+"df454af7b10e842102db79a5b96be2372798b318",
+"c138e6322c5cd1c0b33b59e06c44d76bae16cb63",
+"b28406a6d932ffbdfd0892e284b55942207fa004"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2237,7 +2242,12 @@
 "What is used to brew ginger vinegar?",
 "What shape is the Coca-Cola bottle?",
 "What does the Caribbean Sandbar form over time?",
-"What actor played El Mariachi in the 1992 film?"
+"What actor played El Mariachi in the 1992 film?",
+"What type of animal is an orangutan?",
+"What key is often used in Blues slide guitar compositions?",
+"What religion did Mohandas Gandhi practice?",
+"What does a decimal point represent in math?",
+"What Greek alphabet did Plato use?"
 ],
 "answers": [
 "picasso",
@@ -3347,7 +3357,12 @@
 "distilled water",
 "bottle shape",
 "coral reef",
-"salon escobar"
+"salon escobar",
+"primate",
+"g",
+"hinduism",
+"base10",
+"ionian"
 ],
 "subjects": [
 "cubism",
@@ -4457,14 +4472,19 @@
 "ginger vinegar brewing",
 "coca cola bottle",
 "caribbean sandbar",
-"hola mundo"
+"hola mundo",
+"orangotang",
+"blues slide guitar",
+"gandhi",
+"darwin theory",
+"ancient greek philosophy"
 ],
 "subtopics": {
-"World History": 30,
+"World History": 31,
 "Business and Trade": 1,
 "Art and Painting": 31,
-"Mathematics": 123,
-"Languages and Alphabets": 41,
+"Mathematics": 124,
+"Languages and Alphabets": 42,
 "Sports and Olympics": 62,
 "Chemistry": 20,
 "Oceans, Rivers and Mountains": 31,
@@ -4476,9 +4496,9 @@
 "Food and Drinks": 41,
 "World Records": 61,
 "Weather and Climate": 41,
-"Music": 30,
+"Music": 31,
 "Architecture and Landmarks": 41,
-"Animals and Wildlife": 41,
+"Animals and Wildlife": 42,
 "Human Body": 20,
 "Technology and Computers": 41,
 "Famous Scientists": 31,
@@ -4493,15 +4513,15 @@
 "Biology": 21
 },
 "cats": {
-"History": 123,
+"History": 124,
 "Finance": 1,
-"Pop Culture": 123,
-"Math": 123,
-"Food & Culture": 123,
+"Pop Culture": 124,
+"Math": 124,
+"Food & Culture": 124,
 "Sports": 123,
 "Science": 123,
 "Geography": 123,
-"Nature": 123,
+"Nature": 124,
 "Technology": 123
 }
 }
