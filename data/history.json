@@ -1142,7 +1142,12 @@
 "dc65b2dc963b045addbc1ede7b06a0f1ffc01985",
 "f05a68c050a4ca06f76e7863ed8e8c1fa520689c",
 "2e45729d7f21009fd749381b49f68b6f9b90fce3",
-"0ef1c77bc0c8147c405c9dc1062e71114063c2ad"
+"0ef1c77bc0c8147c405c9dc1062e71114063c2ad",
+"d461a3c4af7021f12df844385dad9f033fd3e155",
+"cf489a287ee98b22cb28829b8a84b367e9ea8ed8",
+"23fa6747f7c2cb8a075513cf9b85e2c9d08cbae3",
+"47971a2641e598978533681d612f63869b527404",
+"707631218d9d967633c11a4329f8d046a10baba2"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2287,7 +2292,12 @@
 "Which dimension allows a needle to rotate within a set?",
 "What type of tuning is used on a Celtic harp?",
 "What does the Congo River flow through?",
-"What does a neural lace integrate into the human brain?"
+"What does a neural lace integrate into the human brain?",
+"What did Pekinesis use to improve its sprint times?",
+"What spice is used to create Sichuan peppercorns?",
+"What causes panda belly in humans?",
+"What powered the first successful rocket launch?",
+"What mathematical Chua circuit property makes it chaotic?"
 ],
 "answers": [
 "picasso",
@@ -3422,7 +3432,12 @@
 "two",
 "scotish",
 "central african rainforest",
-"neural interface"
+"neural interface",
+"pepsi",
+"fennel",
+"pregnancy",
+"n1",
+"inductor resistance"
 ],
 "subjects": [
 "cubism",
@@ -4557,29 +4572,34 @@
 "kakeya needle problem",
 "celtic harp",
 "congo river",
-"neural lace"
+"neural lace",
+"pekinesis",
+"szechuan pepper",
+"panda belly",
+"space rocket",
+"chua"
 ],
 "subtopics": {
 "World History": 32,
 "Business and Trade": 1,
 "Art and Painting": 31,
-"Mathematics": 126,
+"Mathematics": 127,
 "Languages and Alphabets": 42,
-"Sports and Olympics": 62,
+"Sports and Olympics": 63,
 "Chemistry": 21,
 "Oceans, Rivers and Mountains": 32,
 "Plants and Trees": 42,
 "Transport and Vehicles": 42,
 "Currencies and Flags": 32,
 "Everyday Science": 21,
-"Famous Inventions": 31,
-"Food and Drinks": 41,
+"Famous Inventions": 32,
+"Food and Drinks": 42,
 "World Records": 63,
 "Weather and Climate": 42,
 "Music": 32,
 "Architecture and Landmarks": 42,
 "Animals and Wildlife": 42,
-"Human Body": 21,
+"Human Body": 22,
 "Technology and Computers": 42,
 "Famous Scientists": 32,
 "World Geography": 31,
@@ -4593,13 +4613,13 @@
 "Biology": 21
 },
 "cats": {
-"History": 126,
+"History": 127,
 "Finance": 1,
 "Pop Culture": 126,
-"Math": 126,
-"Food & Culture": 125,
-"Sports": 125,
-"Science": 126,
+"Math": 127,
+"Food & Culture": 126,
+"Sports": 126,
+"Science": 127,
 "Geography": 126,
 "Nature": 126,
 "Technology": 126
