@@ -1127,7 +1127,12 @@
 "db506de9a9981c33c6d9f6d5e684fc17f0c77971",
 "3120ae91d6c4a8a8b66b2d2049b4e2d8a5b64eb4",
 "366612e78270e58ee16ce3066c50e1c3b4fcdeb1",
-"15dc4098f9c3c6608458b2560881985192391d99"
+"15dc4098f9c3c6608458b2560881985192391d99",
+"b6b0f2787c02137a6863370dd5111d788650bd3b",
+"1eddb389786c9bb20cff0e04a9c5cfb0fb312b07",
+"3b4c5cbedc4f0dfdc4579c4808bab741d655b4bc",
+"f4e222e3b462394fb1d01dd087f787c66c8a04cc",
+"afa18d3ccf82c83c7194a98ca792a11adaaea9a4"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2257,7 +2262,12 @@
 "Which currency is printed on the back of a 50 yuan note?",
 "How many popes have the name Benedict?",
 "What does a flying fox bat use to navigate?",
-"What ancient civilization used the Babylonian tablet for mathematical calculations?"
+"What ancient civilization used the Babylonian tablet for mathematical calculations?",
+"What record-breaking marathon pace does Kenenisa Bekele hold?",
+"Who authored the novel 'Monaansa'?",
+"Who granted the Midas touch to King Midas?",
+"What causes the formation of desert dunes?",
+"What currency does Krone note refer to?"
 ],
 "answers": [
 "picasso",
@@ -3377,7 +3387,12 @@
 "rmb",
 "16",
 "sonar",
-"babylonians"
+"babylonians",
+"200",
+"j d salinger",
+"a god or goddess",
+"wind erosion",
+"danish krone"
 ],
 "subjects": [
 "cubism",
@@ -4497,7 +4512,12 @@
 "chinese yuan",
 "pope benedict viii",
 "flying fox bat",
-"babylonian tablet"
+"babylonian tablet",
+"marathon pace",
+"mona",
+"midas touch",
+"desert dunes",
+"krone note"
 ],
 "subtopics": {
 "World History": 32,
@@ -4510,12 +4530,12 @@
 "Oceans, Rivers and Mountains": 31,
 "Plants and Trees": 41,
 "Transport and Vehicles": 42,
-"Currencies and Flags": 31,
+"Currencies and Flags": 32,
 "Everyday Science": 21,
 "Famous Inventions": 31,
 "Food and Drinks": 41,
-"World Records": 62,
-"Weather and Climate": 41,
+"World Records": 63,
+"Weather and Climate": 42,
 "Music": 31,
 "Architecture and Landmarks": 41,
 "Animals and Wildlife": 42,
@@ -4523,8 +4543,8 @@
 "Technology and Computers": 41,
 "Famous Scientists": 31,
 "World Geography": 31,
-"Literature and Authors": 31,
-"Mythology": 41,
+"Literature and Authors": 32,
+"Mythology": 42,
 "Countries and Capitals": 31,
 "Movies and Cinema (general)": 31,
 "Ancient Civilizations": 31,
@@ -4535,13 +4555,13 @@
 "cats": {
 "History": 125,
 "Finance": 1,
-"Pop Culture": 124,
+"Pop Culture": 125,
 "Math": 124,
-"Food & Culture": 124,
-"Sports": 124,
+"Food & Culture": 125,
+"Sports": 125,
 "Science": 124,
-"Geography": 124,
-"Nature": 124,
+"Geography": 125,
+"Nature": 125,
 "Technology": 124
 }
 }
