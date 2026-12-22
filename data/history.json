@@ -1132,7 +1132,12 @@
 "1eddb389786c9bb20cff0e04a9c5cfb0fb312b07",
 "3b4c5cbedc4f0dfdc4579c4808bab741d655b4bc",
 "f4e222e3b462394fb1d01dd087f787c66c8a04cc",
-"afa18d3ccf82c83c7194a98ca792a11adaaea9a4"
+"afa18d3ccf82c83c7194a98ca792a11adaaea9a4",
+"f1c386735ce1995c205640c59e19b6a6e835eae0",
+"a244e6083d76e7d99c4ebf3783db70625b4b88c9",
+"af06080c090061ea58c9aaa48e6b7ef25a8856f1",
+"d074ffacd672fdf136185b00b78f8a5e354e05d7",
+"6a0641ecaf84ef19512f743875fe024f2064ca43"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2267,7 +2272,12 @@
 "Who authored the novel 'Monaansa'?",
 "Who granted the Midas touch to King Midas?",
 "What causes the formation of desert dunes?",
-"What currency does Krone note refer to?"
+"What currency does Krone note refer to?",
+"What is the pascal splay in mathematics?",
+"What structure marks a zebra crossing on a road?",
+"What does carbon do in diamond formation?",
+"What did Viktor Frankl believe was the primary source of human strength?",
+"What blooms in the spring on jasmine plants?"
 ],
 "answers": [
 "picasso",
@@ -3392,7 +3402,12 @@
 "j d salinger",
 "a god or goddess",
 "wind erosion",
-"danish krone"
+"danish krone",
+"binary tree",
+"crossing sign",
+"forms bonds",
+"meaning of life",
+"jasmines"
 ],
 "subjects": [
 "cubism",
@@ -4517,18 +4532,23 @@
 "mona",
 "midas touch",
 "desert dunes",
-"krone note"
+"krone note",
+"pascal splay",
+"zebra crossing",
+"diamonds rare",
+"viktor frankl",
+"jasmine plant"
 ],
 "subtopics": {
 "World History": 32,
 "Business and Trade": 1,
 "Art and Painting": 31,
-"Mathematics": 124,
+"Mathematics": 125,
 "Languages and Alphabets": 42,
 "Sports and Olympics": 62,
-"Chemistry": 20,
+"Chemistry": 21,
 "Oceans, Rivers and Mountains": 31,
-"Plants and Trees": 41,
+"Plants and Trees": 42,
 "Transport and Vehicles": 42,
 "Currencies and Flags": 32,
 "Everyday Science": 21,
@@ -4537,11 +4557,11 @@
 "World Records": 63,
 "Weather and Climate": 42,
 "Music": 31,
-"Architecture and Landmarks": 41,
+"Architecture and Landmarks": 42,
 "Animals and Wildlife": 42,
 "Human Body": 21,
 "Technology and Computers": 41,
-"Famous Scientists": 31,
+"Famous Scientists": 32,
 "World Geography": 31,
 "Literature and Authors": 32,
 "Mythology": 42,
@@ -4553,15 +4573,15 @@
 "Biology": 21
 },
 "cats": {
-"History": 125,
+"History": 126,
 "Finance": 1,
 "Pop Culture": 125,
-"Math": 124,
+"Math": 125,
 "Food & Culture": 125,
 "Sports": 125,
-"Science": 124,
+"Science": 125,
 "Geography": 125,
-"Nature": 125,
-"Technology": 124
+"Nature": 126,
+"Technology": 125
 }
 }
