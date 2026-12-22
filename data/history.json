@@ -1137,7 +1137,12 @@
 "a244e6083d76e7d99c4ebf3783db70625b4b88c9",
 "af06080c090061ea58c9aaa48e6b7ef25a8856f1",
 "d074ffacd672fdf136185b00b78f8a5e354e05d7",
-"6a0641ecaf84ef19512f743875fe024f2064ca43"
+"6a0641ecaf84ef19512f743875fe024f2064ca43",
+"fa1e023f20a433db59595a22d6f2ddeec0d26f22",
+"dc65b2dc963b045addbc1ede7b06a0f1ffc01985",
+"f05a68c050a4ca06f76e7863ed8e8c1fa520689c",
+"2e45729d7f21009fd749381b49f68b6f9b90fce3",
+"0ef1c77bc0c8147c405c9dc1062e71114063c2ad"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2277,7 +2282,12 @@
 "What structure marks a zebra crossing on a road?",
 "What does carbon do in diamond formation?",
 "What did Viktor Frankl believe was the primary source of human strength?",
-"What blooms in the spring on jasmine plants?"
+"What blooms in the spring on jasmine plants?",
+"What does antimatter collide with?",
+"Which dimension allows a needle to rotate within a set?",
+"What type of tuning is used on a Celtic harp?",
+"What does the Congo River flow through?",
+"What does a neural lace integrate into the human brain?"
 ],
 "answers": [
 "picasso",
@@ -3407,7 +3417,12 @@
 "crossing sign",
 "forms bonds",
 "meaning of life",
-"jasmines"
+"jasmines",
+"protons",
+"two",
+"scotish",
+"central african rainforest",
+"neural interface"
 ],
 "subjects": [
 "cubism",
@@ -4537,17 +4552,22 @@
 "zebra crossing",
 "diamonds rare",
 "viktor frankl",
-"jasmine plant"
+"jasmine plant",
+"antimatter particle",
+"kakeya needle problem",
+"celtic harp",
+"congo river",
+"neural lace"
 ],
 "subtopics": {
 "World History": 32,
 "Business and Trade": 1,
 "Art and Painting": 31,
-"Mathematics": 125,
+"Mathematics": 126,
 "Languages and Alphabets": 42,
 "Sports and Olympics": 62,
 "Chemistry": 21,
-"Oceans, Rivers and Mountains": 31,
+"Oceans, Rivers and Mountains": 32,
 "Plants and Trees": 42,
 "Transport and Vehicles": 42,
 "Currencies and Flags": 32,
@@ -4556,11 +4576,11 @@
 "Food and Drinks": 41,
 "World Records": 63,
 "Weather and Climate": 42,
-"Music": 31,
+"Music": 32,
 "Architecture and Landmarks": 42,
 "Animals and Wildlife": 42,
 "Human Body": 21,
-"Technology and Computers": 41,
+"Technology and Computers": 42,
 "Famous Scientists": 32,
 "World Geography": 31,
 "Literature and Authors": 32,
@@ -4568,20 +4588,20 @@
 "Countries and Capitals": 31,
 "Movies and Cinema (general)": 31,
 "Ancient Civilizations": 31,
-"Space and Astronomy": 20,
+"Space and Astronomy": 21,
 "Physics": 21,
 "Biology": 21
 },
 "cats": {
 "History": 126,
 "Finance": 1,
-"Pop Culture": 125,
-"Math": 125,
+"Pop Culture": 126,
+"Math": 126,
 "Food & Culture": 125,
 "Sports": 125,
-"Science": 125,
-"Geography": 125,
+"Science": 126,
+"Geography": 126,
 "Nature": 126,
-"Technology": 125
+"Technology": 126
 }
 }
