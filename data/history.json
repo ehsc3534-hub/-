@@ -1157,7 +1157,12 @@
 "3fa0ebef9045d9a69728c765acfe6bcab701ee89",
 "f52d5b1137a4096f754e968ea22980dbf2dfd1fc",
 "749189c271c6fc9ef244c79c0e296853828534a7",
-"cf821d2b5033fde2c9cbc7fb30b8ca3dbcf18a8e"
+"cf821d2b5033fde2c9cbc7fb30b8ca3dbcf18a8e",
+"8f80fc558e01a6e028647f46f4c6073e8aab4fb6",
+"7cbb119274079241500a317079c833c53e8d5abc",
+"552d65e35de954f2132dd83c4f1bd5d578ac6649",
+"401fe96da442a6fa48bf69d523434762f53c388e",
+"71448a0f310e8b6b216968d3c9e5a736c1db1022"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2317,7 +2322,12 @@
 "What do quasars do?",
 "What symbol does the Aztec Sun Stone represent?",
 "What does a Calabi–Yau manifold do?",
-"What country has a star and emblem as its flag?"
+"What country has a star and emblem as its flag?",
+"What creature had one eye in the middle of its forehead?",
+"What do Mayan pyramids grow on?",
+"Who won the 2016 Ryder Cup?",
+"What caused the DeLong crash in 1912?",
+"Who played Forrest Gump in the movie?"
 ],
 "answers": [
 "picasso",
@@ -3467,7 +3477,12 @@
 "emit light",
 "olmocalp",
 "compactify spacetime",
-"philippines"
+"philippines",
+"cyclops",
+"plants",
+"americans",
+"shipwreck",
+"robert deniro"
 ],
 "subjects": [
 "cubism",
@@ -4617,7 +4632,12 @@
 "quasar",
 "aztec sun stone",
 "calabiyau manifold",
-"philippines manila"
+"philippines manila",
+"mythical cyclopes",
+"mayan pyramids",
+"ryder cup",
+"car crash",
+"forest gump"
 ],
 "subtopics": {
 "World History": 32,
@@ -4625,11 +4645,11 @@
 "Art and Painting": 32,
 "Mathematics": 128,
 "Languages and Alphabets": 43,
-"Sports and Olympics": 63,
+"Sports and Olympics": 64,
 "Chemistry": 21,
 "Oceans, Rivers and Mountains": 32,
-"Plants and Trees": 42,
-"Transport and Vehicles": 42,
+"Plants and Trees": 43,
+"Transport and Vehicles": 43,
 "Currencies and Flags": 32,
 "Everyday Science": 21,
 "Famous Inventions": 32,
@@ -4644,9 +4664,9 @@
 "Famous Scientists": 32,
 "World Geography": 32,
 "Literature and Authors": 32,
-"Mythology": 42,
+"Mythology": 43,
 "Countries and Capitals": 32,
-"Movies and Cinema (general)": 31,
+"Movies and Cinema (general)": 32,
 "Ancient Civilizations": 32,
 "Space and Astronomy": 21,
 "Physics": 22,
@@ -4655,13 +4675,13 @@
 "cats": {
 "History": 128,
 "Finance": 1,
-"Pop Culture": 127,
+"Pop Culture": 128,
 "Math": 128,
-"Food & Culture": 127,
-"Sports": 127,
+"Food & Culture": 128,
+"Sports": 128,
 "Science": 128,
 "Geography": 128,
-"Nature": 127,
-"Technology": 127
+"Nature": 128,
+"Technology": 128
 }
 }
