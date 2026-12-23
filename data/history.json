@@ -1167,7 +1167,12 @@
 "1e4d3bf8ae36867cd36c78f2054badd8931d0277",
 "c7185eebb8b4484dcf7057c0b11ed81c386190e3",
 "983ee4269cb8927dcce7743d36db854d38c946aa",
-"e7286df7a0c524a75b6275a9851bbc94dbc37779"
+"e7286df7a0c524a75b6275a9851bbc94dbc37779",
+"c656aeea6cfc96a5c493d176dcbb2f5adef7d600",
+"2905899a4f9501bb7d24d9ff9cdab279db6a7db1",
+"28a7dccd747026e1a4b5114194b267eb6af5ee93",
+"48ad05159744a55b40d9ba038a507288b5ce45b9",
+"688e7e2ad812cab36a27ce86e8b3303956a9fbcb"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2337,7 +2342,12 @@
 "What is the property of binomial coefficients in Pascal's Triangle?",
 "What material did the Incas use to make their ropes?",
 "What causes the term 'tempest' in weather?",
-"Which St Basil's church is located in Moscow?"
+"Which St Basil's church is located in Moscow?",
+"What position does Bryce Harper play in baseball?",
+"What musical technique is used in Hendrix's 'Voodoo Child'?",
+"What type of food processor is a dough mixer?",
+"What country uses the flag with a red cross?",
+"What causes the unique weather patterns on the Tibetan Plateau?"
 ],
 "answers": [
 "picasso",
@@ -3497,7 +3507,12 @@
 "symmetry",
 "coca leaves",
 "strong wind",
-"st basils cathedral"
+"st basils cathedral",
+"cf",
+"sitar fingering",
+"standing mixer",
+"switzerland",
+"moisture convergence"
 ],
 "subjects": [
 "cubism",
@@ -4657,7 +4672,12 @@
 "pascal triangle",
 "incan rope bridges",
 "tempest",
-"st basils"
+"st basils",
+"bryce harper",
+"guitar solo",
+"dough mixer",
+"swiss flag",
+"tibet plateau"
 ],
 "subtopics": {
 "World History": 32,
@@ -4665,18 +4685,18 @@
 "Art and Painting": 32,
 "Mathematics": 129,
 "Languages and Alphabets": 43,
-"Sports and Olympics": 64,
+"Sports and Olympics": 65,
 "Chemistry": 21,
 "Oceans, Rivers and Mountains": 32,
 "Plants and Trees": 43,
 "Transport and Vehicles": 43,
-"Currencies and Flags": 32,
-"Everyday Science": 21,
+"Currencies and Flags": 33,
+"Everyday Science": 22,
 "Famous Inventions": 32,
-"Food and Drinks": 42,
+"Food and Drinks": 43,
 "World Records": 64,
 "Weather and Climate": 43,
-"Music": 32,
+"Music": 33,
 "Architecture and Landmarks": 43,
 "Animals and Wildlife": 43,
 "Human Body": 22,
@@ -4695,12 +4715,12 @@
 "cats": {
 "History": 129,
 "Finance": 1,
-"Pop Culture": 128,
+"Pop Culture": 129,
 "Math": 129,
-"Food & Culture": 128,
-"Sports": 128,
-"Science": 129,
-"Geography": 128,
+"Food & Culture": 129,
+"Sports": 129,
+"Science": 130,
+"Geography": 129,
 "Nature": 129,
 "Technology": 129
 }
