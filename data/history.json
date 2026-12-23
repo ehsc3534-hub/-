@@ -1162,7 +1162,12 @@
 "7cbb119274079241500a317079c833c53e8d5abc",
 "552d65e35de954f2132dd83c4f1bd5d578ac6649",
 "401fe96da442a6fa48bf69d523434762f53c388e",
-"71448a0f310e8b6b216968d3c9e5a736c1db1022"
+"71448a0f310e8b6b216968d3c9e5a736c1db1022",
+"3514d68dd9165610e73914f4baeeeafbd9f24b12",
+"1e4d3bf8ae36867cd36c78f2054badd8931d0277",
+"c7185eebb8b4484dcf7057c0b11ed81c386190e3",
+"983ee4269cb8927dcce7743d36db854d38c946aa",
+"e7286df7a0c524a75b6275a9851bbc94dbc37779"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2327,7 +2332,12 @@
 "What do Mayan pyramids grow on?",
 "Who won the 2016 Ryder Cup?",
 "What caused the DeLong crash in 1912?",
-"Who played Forrest Gump in the movie?"
+"Who played Forrest Gump in the movie?",
+"What does a dragon fruit's seed pouch contain?",
+"What is the property of binomial coefficients in Pascal's Triangle?",
+"What material did the Incas use to make their ropes?",
+"What causes the term 'tempest' in weather?",
+"Which St Basil's church is located in Moscow?"
 ],
 "answers": [
 "picasso",
@@ -3482,7 +3492,12 @@
 "plants",
 "americans",
 "shipwreck",
-"robert deniro"
+"robert deniro",
+"juice",
+"symmetry",
+"coca leaves",
+"strong wind",
+"st basils cathedral"
 ],
 "subjects": [
 "cubism",
@@ -4637,13 +4652,18 @@
 "mayan pyramids",
 "ryder cup",
 "car crash",
-"forest gump"
+"forest gump",
+"dragon fruit",
+"pascal triangle",
+"incan rope bridges",
+"tempest",
+"st basils"
 ],
 "subtopics": {
 "World History": 32,
 "Business and Trade": 1,
 "Art and Painting": 32,
-"Mathematics": 128,
+"Mathematics": 129,
 "Languages and Alphabets": 43,
 "Sports and Olympics": 64,
 "Chemistry": 21,
@@ -4655,9 +4675,9 @@
 "Famous Inventions": 32,
 "Food and Drinks": 42,
 "World Records": 64,
-"Weather and Climate": 42,
+"Weather and Climate": 43,
 "Music": 32,
-"Architecture and Landmarks": 42,
+"Architecture and Landmarks": 43,
 "Animals and Wildlife": 43,
 "Human Body": 22,
 "Technology and Computers": 43,
@@ -4667,21 +4687,21 @@
 "Mythology": 43,
 "Countries and Capitals": 32,
 "Movies and Cinema (general)": 32,
-"Ancient Civilizations": 32,
+"Ancient Civilizations": 33,
 "Space and Astronomy": 21,
 "Physics": 22,
-"Biology": 21
+"Biology": 22
 },
 "cats": {
-"History": 128,
+"History": 129,
 "Finance": 1,
 "Pop Culture": 128,
-"Math": 128,
+"Math": 129,
 "Food & Culture": 128,
 "Sports": 128,
-"Science": 128,
+"Science": 129,
 "Geography": 128,
-"Nature": 128,
-"Technology": 128
+"Nature": 129,
+"Technology": 129
 }
 }
