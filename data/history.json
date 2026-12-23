@@ -1177,7 +1177,12 @@
 "9ce4800edf71e7fa8f5e7c988b7879c3edaa4f23",
 "6a0c211d77e8042b8f67aac609e66045f809887a",
 "2d64d711aedf3fafd724df71e7b541c9bed562c6",
-"d4477fc884bc8d1aef2c61f59bd43c039e1989e8"
+"d4477fc884bc8d1aef2c61f59bd43c039e1989e8",
+"0a719abe0e885046080a807b54cbfcd4b15a2fc5",
+"0df3b8009a6c1dac801f8f874c6bac817f767dbb",
+"d5ced47330f231566fbf27d3e4605750e4da7791",
+"386d12466b4c94b8309a8dcbcd97421557abe8f6",
+"428dafd8e661152ad439f12f0e359016f7bfabc4"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2357,7 +2362,12 @@
 "What distance does the fastest Viking Run cover?",
 "Which author is known for the novel 'Invisible Man'??",
 "What number is the product of four and nine?",
-"What does fungi do on the forest floor?"
+"What does fungi do on the forest floor?",
+"What does a denial of service attack target?",
+"What type of drink is sake?",
+"Which country produces the Mexican zucchini?",
+"What did caffeine make possible in coffee?",
+"What happens when gases dissolve in water?"
 ],
 "answers": [
 "picasso",
@@ -3527,7 +3537,12 @@
 "17 km",
 "gates",
 "36",
-"break down organic matter"
+"break down organic matter",
+"servers",
+"japanese wine",
+"mexico",
+"alertness",
+"they form solutions"
 ],
 "subjects": [
 "cubism",
@@ -4697,7 +4712,12 @@
 "viking run",
 "novel genius",
 "lattice path",
-"forest floor"
+"forest floor",
+"cyber warfare",
+"sake",
+"mexican zucchini",
+"caffeine",
+"chemical equilibrium"
 ],
 "subtopics": {
 "World History": 33,
@@ -4706,26 +4726,26 @@
 "Mathematics": 130,
 "Languages and Alphabets": 43,
 "Sports and Olympics": 65,
-"Chemistry": 21,
+"Chemistry": 22,
 "Oceans, Rivers and Mountains": 32,
 "Plants and Trees": 44,
 "Transport and Vehicles": 43,
 "Currencies and Flags": 33,
 "Everyday Science": 22,
-"Famous Inventions": 32,
-"Food and Drinks": 43,
+"Famous Inventions": 33,
+"Food and Drinks": 44,
 "World Records": 65,
 "Weather and Climate": 43,
 "Music": 33,
 "Architecture and Landmarks": 43,
 "Animals and Wildlife": 43,
 "Human Body": 22,
-"Technology and Computers": 43,
+"Technology and Computers": 44,
 "Famous Scientists": 32,
 "World Geography": 32,
 "Literature and Authors": 33,
 "Mythology": 43,
-"Countries and Capitals": 32,
+"Countries and Capitals": 33,
 "Movies and Cinema (general)": 32,
 "Ancient Civilizations": 33,
 "Space and Astronomy": 21,
@@ -4733,15 +4753,15 @@
 "Biology": 22
 },
 "cats": {
-"History": 130,
+"History": 131,
 "Finance": 1,
 "Pop Culture": 130,
 "Math": 130,
-"Food & Culture": 129,
+"Food & Culture": 130,
 "Sports": 130,
-"Science": 130,
-"Geography": 129,
+"Science": 131,
+"Geography": 130,
 "Nature": 130,
-"Technology": 129
+"Technology": 130
 }
 }
