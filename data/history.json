@@ -1172,7 +1172,12 @@
 "2905899a4f9501bb7d24d9ff9cdab279db6a7db1",
 "28a7dccd747026e1a4b5114194b267eb6af5ee93",
 "48ad05159744a55b40d9ba038a507288b5ce45b9",
-"688e7e2ad812cab36a27ce86e8b3303956a9fbcb"
+"688e7e2ad812cab36a27ce86e8b3303956a9fbcb",
+"8833cdf7d228ceebad678be48dcca8a94949010f",
+"9ce4800edf71e7fa8f5e7c988b7879c3edaa4f23",
+"6a0c211d77e8042b8f67aac609e66045f809887a",
+"2d64d711aedf3fafd724df71e7b541c9bed562c6",
+"d4477fc884bc8d1aef2c61f59bd43c039e1989e8"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2347,7 +2352,12 @@
 "What musical technique is used in Hendrix's 'Voodoo Child'?",
 "What type of food processor is a dough mixer?",
 "What country uses the flag with a red cross?",
-"What causes the unique weather patterns on the Tibetan Plateau?"
+"What causes the unique weather patterns on the Tibetan Plateau?",
+"Who designed the Temple of Dendur's distinctive exterior?",
+"What distance does the fastest Viking Run cover?",
+"Which author is known for the novel 'Invisible Man'??",
+"What number is the product of four and nine?",
+"What does fungi do on the forest floor?"
 ],
 "answers": [
 "picasso",
@@ -3512,7 +3522,12 @@
 "sitar fingering",
 "standing mixer",
 "switzerland",
-"moisture convergence"
+"moisture convergence",
+"nubians",
+"17 km",
+"gates",
+"36",
+"break down organic matter"
 ],
 "subjects": [
 "cubism",
@@ -4677,24 +4692,29 @@
 "guitar solo",
 "dough mixer",
 "swiss flag",
-"tibet plateau"
+"tibet plateau",
+"temple of dendur",
+"viking run",
+"novel genius",
+"lattice path",
+"forest floor"
 ],
 "subtopics": {
-"World History": 32,
+"World History": 33,
 "Business and Trade": 1,
 "Art and Painting": 32,
-"Mathematics": 129,
+"Mathematics": 130,
 "Languages and Alphabets": 43,
 "Sports and Olympics": 65,
 "Chemistry": 21,
 "Oceans, Rivers and Mountains": 32,
-"Plants and Trees": 43,
+"Plants and Trees": 44,
 "Transport and Vehicles": 43,
 "Currencies and Flags": 33,
 "Everyday Science": 22,
 "Famous Inventions": 32,
 "Food and Drinks": 43,
-"World Records": 64,
+"World Records": 65,
 "Weather and Climate": 43,
 "Music": 33,
 "Architecture and Landmarks": 43,
@@ -4703,7 +4723,7 @@
 "Technology and Computers": 43,
 "Famous Scientists": 32,
 "World Geography": 32,
-"Literature and Authors": 32,
+"Literature and Authors": 33,
 "Mythology": 43,
 "Countries and Capitals": 32,
 "Movies and Cinema (general)": 32,
@@ -4713,15 +4733,15 @@
 "Biology": 22
 },
 "cats": {
-"History": 129,
+"History": 130,
 "Finance": 1,
-"Pop Culture": 129,
-"Math": 129,
+"Pop Culture": 130,
+"Math": 130,
 "Food & Culture": 129,
-"Sports": 129,
+"Sports": 130,
 "Science": 130,
 "Geography": 129,
-"Nature": 129,
+"Nature": 130,
 "Technology": 129
 }
 }
