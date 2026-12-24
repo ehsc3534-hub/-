@@ -1187,7 +1187,12 @@
 "73a2ff98da326e1f053c498c08314d8c1af5b6de",
 "a3602e7cca8d619b0e97665524f412fc0f0ce735",
 "0dc9227d65702236e0caa6ac1ddfd6efeb98a949",
-"cd72e15b9edd70b2f71d67c6aa5ad1f6df31a6c8"
+"cd72e15b9edd70b2f71d67c6aa5ad1f6df31a6c8",
+"2372748fd4d4fb4f70aa28c53e5efc2f6035596f",
+"45f54e9c003df67363176d6b6e3af76ef5ebabd5",
+"c655399240f48490f6030b1281c4d7eed023b66e",
+"d3ed004f48ae29356d74565124b6eb36551ca2b3",
+"baf1f101bed90524fef6c39aafdd8a1d9fffc922"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2377,7 +2382,12 @@
 "What causes high pressure systems to form?",
 "What makes a car a sedan?",
 "What material is lighter than air and used in early astronaut suits?",
-"What did Leonardo da Vinci's 'Horse' depict?"
+"What did Leonardo da Vinci's 'Horse' depict?",
+"What script is used in India's national anthem?",
+"What is the largest island in the Galapagos?",
+"What property do the Bernoulli numbers have?",
+"What ancient structure inspired the design of modern obelisks?",
+"What does Fleming's right-hand rule determine?"
 ],
 "answers": [
 "picasso",
@@ -3557,7 +3567,12 @@
 "warm air rising",
 "length",
 "mythical gas",
-"a horse"
+"a horse",
+"devanagari",
+"san cristobah",
+"integer values",
+"egyptian obelisk",
+"magnetic field direction"
 ],
 "subjects": [
 "cubism",
@@ -4737,14 +4752,19 @@
 "icy peaks",
 "sedan",
 "astronaut suit",
-"renaissance helmet"
+"renaissance helmet",
+"hindi script",
+"galapagos islands",
+"bernoullis inequality",
+"obelisk",
+"flemings righthand rule"
 ],
 "subtopics": {
 "World History": 33,
 "Business and Trade": 1,
 "Art and Painting": 33,
-"Mathematics": 131,
-"Languages and Alphabets": 43,
+"Mathematics": 132,
+"Languages and Alphabets": 44,
 "Sports and Olympics": 65,
 "Chemistry": 22,
 "Oceans, Rivers and Mountains": 32,
@@ -4757,12 +4777,12 @@
 "World Records": 66,
 "Weather and Climate": 44,
 "Music": 33,
-"Architecture and Landmarks": 43,
+"Architecture and Landmarks": 44,
 "Animals and Wildlife": 43,
 "Human Body": 22,
 "Technology and Computers": 44,
-"Famous Scientists": 32,
-"World Geography": 32,
+"Famous Scientists": 33,
+"World Geography": 33,
 "Literature and Authors": 33,
 "Mythology": 43,
 "Countries and Capitals": 33,
@@ -4773,15 +4793,15 @@
 "Biology": 22
 },
 "cats": {
-"History": 131,
+"History": 132,
 "Finance": 1,
 "Pop Culture": 131,
-"Math": 131,
-"Food & Culture": 130,
+"Math": 132,
+"Food & Culture": 131,
 "Sports": 131,
 "Science": 131,
-"Geography": 130,
+"Geography": 131,
 "Nature": 131,
-"Technology": 131
+"Technology": 132
 }
 }
