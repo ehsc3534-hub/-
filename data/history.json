@@ -1202,7 +1202,12 @@
 "a9deb0580f07dda0961df05683f9605cb2051376",
 "3ac0bc22a3827b536ee0ee89adb8dce56934380a",
 "ebb10541aefdf6b372221fd46d924d88b561f8c6",
-"e6832a51cd9753c5dc6946fca93c58b3786ee09e"
+"e6832a51cd9753c5dc6946fca93c58b3786ee09e",
+"e46bc24d6f9b4b7a771f31fddf4f690a6f45ddfb",
+"73b336c5e5221c13727197fcd3989120c1af9f2a",
+"8fef5f9f737bb155174a4d6efa33d0a918c731fb",
+"96cf1a3a633baf3a51623927ac955179a1c8e1e7",
+"9fb58b5e6a3b2435631c7a661fd4af0d95ddc997"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2407,7 +2412,12 @@
 "What shape minimizes a pyramid's surface area?",
 "What colors are on the Euro flag?",
 "What is the diameter of a carbon nanotube?",
-"What does the Vietnamese name 'Nguyen' originate from?"
+"What does the Vietnamese name 'Nguyen' originate from?",
+"What is the longest narwhal tusk found?",
+"What granted rights to Huguenots under the Edict of Nantes?",
+"Who wrote the classic Chinese opera 'The Peony Pavilion'?",
+"What grows on a cocoa tree?",
+"What does Web3 enable?"
 ],
 "answers": [
 "picasso",
@@ -3602,7 +3612,12 @@
 "squarebase",
 "gold and blue",
 "1 nanometer",
-"china"
+"china",
+"10 feet",
+"france",
+"guan hanqing",
+"cocoa beans",
+"decentralization"
 ],
 "subjects": [
 "cubism",
@@ -4797,10 +4812,15 @@
 "architectural design",
 "euro flag",
 "carbon nanotube",
-"vietnamese names"
+"vietnamese names",
+"narwhal",
+"edict of nantes",
+"chinese opera",
+"cocoa farm",
+"web3"
 ],
 "subtopics": {
-"World History": 33,
+"World History": 34,
 "Business and Trade": 1,
 "Art and Painting": 33,
 "Mathematics": 133,
@@ -4808,22 +4828,22 @@
 "Sports and Olympics": 66,
 "Chemistry": 23,
 "Oceans, Rivers and Mountains": 33,
-"Plants and Trees": 44,
+"Plants and Trees": 45,
 "Transport and Vehicles": 44,
 "Currencies and Flags": 34,
 "Everyday Science": 22,
 "Famous Inventions": 33,
 "Food and Drinks": 44,
-"World Records": 66,
+"World Records": 67,
 "Weather and Climate": 44,
 "Music": 33,
 "Architecture and Landmarks": 44,
 "Animals and Wildlife": 44,
 "Human Body": 22,
-"Technology and Computers": 44,
+"Technology and Computers": 45,
 "Famous Scientists": 33,
 "World Geography": 33,
-"Literature and Authors": 33,
+"Literature and Authors": 34,
 "Mythology": 44,
 "Countries and Capitals": 33,
 "Movies and Cinema (general)": 33,
@@ -4833,15 +4853,15 @@
 "Biology": 22
 },
 "cats": {
-"History": 132,
+"History": 133,
 "Finance": 1,
-"Pop Culture": 132,
+"Pop Culture": 133,
 "Math": 133,
 "Food & Culture": 133,
-"Sports": 132,
+"Sports": 133,
 "Science": 133,
 "Geography": 133,
-"Nature": 132,
-"Technology": 132
+"Nature": 133,
+"Technology": 133
 }
 }
