@@ -1192,7 +1192,12 @@
 "45f54e9c003df67363176d6b6e3af76ef5ebabd5",
 "c655399240f48490f6030b1281c4d7eed023b66e",
 "d3ed004f48ae29356d74565124b6eb36551ca2b3",
-"baf1f101bed90524fef6c39aafdd8a1d9fffc922"
+"baf1f101bed90524fef6c39aafdd8a1d9fffc922",
+"3fa082fdee000e761e742df6e7929942a21df287",
+"d257ee0b8137b033afb1746d8311d561a0937721",
+"01eeea7fcec664a65fdae85baf39e341e7872c37",
+"4af7fe7772c4843bd181a2d6aab8b5e59b77f52e",
+"7f174b0f07932221f78a2eff95385ca66cc048f3"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2387,7 +2392,12 @@
 "What is the largest island in the Galapagos?",
 "What property do the Bernoulli numbers have?",
 "What ancient structure inspired the design of modern obelisks?",
-"What does Fleming's right-hand rule determine?"
+"What does Fleming's right-hand rule determine?",
+"What do elephants eat in grasslands?",
+"Who was the FBI agent in 'The Silence of the Lambs'?",
+"What is at the center of our Milky Way galaxy?",
+"Which Egyptian god represented the sun's daily journey through the sky?",
+"What is the highest salt concentration found in Lake Tuz?"
 ],
 "answers": [
 "picasso",
@@ -3572,7 +3582,12 @@
 "san cristobah",
 "integer values",
 "egyptian obelisk",
-"magnetic field direction"
+"magnetic field direction",
+"electra",
+"dekker",
+"the black hole",
+"re",
+"70 grams per liter"
 ],
 "subjects": [
 "cubism",
@@ -4757,7 +4772,12 @@
 "galapagos islands",
 "bernoullis inequality",
 "obelisk",
-"flemings righthand rule"
+"flemings righthand rule",
+"elephant grass",
+"the silence of the lambs",
+"galactic center",
+"egyptian god",
+"lake tuz"
 ],
 "subtopics": {
 "World History": 33,
@@ -4767,7 +4787,7 @@
 "Languages and Alphabets": 44,
 "Sports and Olympics": 65,
 "Chemistry": 22,
-"Oceans, Rivers and Mountains": 32,
+"Oceans, Rivers and Mountains": 33,
 "Plants and Trees": 44,
 "Transport and Vehicles": 44,
 "Currencies and Flags": 33,
@@ -4778,30 +4798,30 @@
 "Weather and Climate": 44,
 "Music": 33,
 "Architecture and Landmarks": 44,
-"Animals and Wildlife": 43,
+"Animals and Wildlife": 44,
 "Human Body": 22,
 "Technology and Computers": 44,
 "Famous Scientists": 33,
 "World Geography": 33,
 "Literature and Authors": 33,
-"Mythology": 43,
+"Mythology": 44,
 "Countries and Capitals": 33,
-"Movies and Cinema (general)": 32,
+"Movies and Cinema (general)": 33,
 "Ancient Civilizations": 33,
-"Space and Astronomy": 21,
+"Space and Astronomy": 22,
 "Physics": 22,
 "Biology": 22
 },
 "cats": {
 "History": 132,
 "Finance": 1,
-"Pop Culture": 131,
+"Pop Culture": 132,
 "Math": 132,
-"Food & Culture": 131,
+"Food & Culture": 132,
 "Sports": 131,
-"Science": 131,
-"Geography": 131,
-"Nature": 131,
+"Science": 132,
+"Geography": 132,
+"Nature": 132,
 "Technology": 132
 }
 }
