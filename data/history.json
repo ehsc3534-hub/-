@@ -1197,7 +1197,12 @@
 "d257ee0b8137b033afb1746d8311d561a0937721",
 "01eeea7fcec664a65fdae85baf39e341e7872c37",
 "4af7fe7772c4843bd181a2d6aab8b5e59b77f52e",
-"7f174b0f07932221f78a2eff95385ca66cc048f3"
+"7f174b0f07932221f78a2eff95385ca66cc048f3",
+"06a0616d5d504fc3aad1ef7f353b6f115e8e0761",
+"a9deb0580f07dda0961df05683f9605cb2051376",
+"3ac0bc22a3827b536ee0ee89adb8dce56934380a",
+"ebb10541aefdf6b372221fd46d924d88b561f8c6",
+"e6832a51cd9753c5dc6946fca93c58b3786ee09e"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2397,7 +2402,12 @@
 "Who was the FBI agent in 'The Silence of the Lambs'?",
 "What is at the center of our Milky Way galaxy?",
 "Which Egyptian god represented the sun's daily journey through the sky?",
-"What is the highest salt concentration found in Lake Tuz?"
+"What is the highest salt concentration found in Lake Tuz?",
+"What event does the London Eye sponsor?",
+"What shape minimizes a pyramid's surface area?",
+"What colors are on the Euro flag?",
+"What is the diameter of a carbon nanotube?",
+"What does the Vietnamese name 'Nguyen' originate from?"
 ],
 "answers": [
 "picasso",
@@ -3587,7 +3597,12 @@
 "dekker",
 "the black hole",
 "re",
-"70 grams per liter"
+"70 grams per liter",
+"olympic games",
+"squarebase",
+"gold and blue",
+"1 nanometer",
+"china"
 ],
 "subjects": [
 "cubism",
@@ -4777,20 +4792,25 @@
 "the silence of the lambs",
 "galactic center",
 "egyptian god",
-"lake tuz"
+"lake tuz",
+"london eye",
+"architectural design",
+"euro flag",
+"carbon nanotube",
+"vietnamese names"
 ],
 "subtopics": {
 "World History": 33,
 "Business and Trade": 1,
 "Art and Painting": 33,
-"Mathematics": 132,
-"Languages and Alphabets": 44,
-"Sports and Olympics": 65,
-"Chemistry": 22,
+"Mathematics": 133,
+"Languages and Alphabets": 45,
+"Sports and Olympics": 66,
+"Chemistry": 23,
 "Oceans, Rivers and Mountains": 33,
 "Plants and Trees": 44,
 "Transport and Vehicles": 44,
-"Currencies and Flags": 33,
+"Currencies and Flags": 34,
 "Everyday Science": 22,
 "Famous Inventions": 33,
 "Food and Drinks": 44,
@@ -4816,11 +4836,11 @@
 "History": 132,
 "Finance": 1,
 "Pop Culture": 132,
-"Math": 132,
-"Food & Culture": 132,
-"Sports": 131,
-"Science": 132,
-"Geography": 132,
+"Math": 133,
+"Food & Culture": 133,
+"Sports": 132,
+"Science": 133,
+"Geography": 133,
 "Nature": 132,
 "Technology": 132
 }
