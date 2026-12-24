@@ -1182,7 +1182,12 @@
 "0df3b8009a6c1dac801f8f874c6bac817f767dbb",
 "d5ced47330f231566fbf27d3e4605750e4da7791",
 "386d12466b4c94b8309a8dcbcd97421557abe8f6",
-"428dafd8e661152ad439f12f0e359016f7bfabc4"
+"428dafd8e661152ad439f12f0e359016f7bfabc4",
+"ee4a320348c47be9a3c699eb6bbfac1147f109ee",
+"73a2ff98da326e1f053c498c08314d8c1af5b6de",
+"a3602e7cca8d619b0e97665524f412fc0f0ce735",
+"0dc9227d65702236e0caa6ac1ddfd6efeb98a949",
+"cd72e15b9edd70b2f71d67c6aa5ad1f6df31a6c8"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2367,7 +2372,12 @@
 "What type of drink is sake?",
 "Which country produces the Mexican zucchini?",
 "What did caffeine make possible in coffee?",
-"What happens when gases dissolve in water?"
+"What happens when gases dissolve in water?",
+"What number is the sum of 2 and 3?",
+"What causes high pressure systems to form?",
+"What makes a car a sedan?",
+"What material is lighter than air and used in early astronaut suits?",
+"What did Leonardo da Vinci's 'Horse' depict?"
 ],
 "answers": [
 "picasso",
@@ -3542,7 +3552,12 @@
 "japanese wine",
 "mexico",
 "alertness",
-"they form solutions"
+"they form solutions",
+"5",
+"warm air rising",
+"length",
+"mythical gas",
+"a horse"
 ],
 "subjects": [
 "cubism",
@@ -4717,25 +4732,30 @@
 "sake",
 "mexican zucchini",
 "caffeine",
-"chemical equilibrium"
+"chemical equilibrium",
+"josephus problem",
+"icy peaks",
+"sedan",
+"astronaut suit",
+"renaissance helmet"
 ],
 "subtopics": {
 "World History": 33,
 "Business and Trade": 1,
-"Art and Painting": 32,
-"Mathematics": 130,
+"Art and Painting": 33,
+"Mathematics": 131,
 "Languages and Alphabets": 43,
 "Sports and Olympics": 65,
 "Chemistry": 22,
 "Oceans, Rivers and Mountains": 32,
 "Plants and Trees": 44,
-"Transport and Vehicles": 43,
+"Transport and Vehicles": 44,
 "Currencies and Flags": 33,
 "Everyday Science": 22,
 "Famous Inventions": 33,
 "Food and Drinks": 44,
-"World Records": 65,
-"Weather and Climate": 43,
+"World Records": 66,
+"Weather and Climate": 44,
 "Music": 33,
 "Architecture and Landmarks": 43,
 "Animals and Wildlife": 43,
@@ -4755,13 +4775,13 @@
 "cats": {
 "History": 131,
 "Finance": 1,
-"Pop Culture": 130,
-"Math": 130,
+"Pop Culture": 131,
+"Math": 131,
 "Food & Culture": 130,
-"Sports": 130,
+"Sports": 131,
 "Science": 131,
 "Geography": 130,
-"Nature": 130,
-"Technology": 130
+"Nature": 131,
+"Technology": 131
 }
 }
