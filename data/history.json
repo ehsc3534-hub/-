@@ -1207,7 +1207,12 @@
 "73b336c5e5221c13727197fcd3989120c1af9f2a",
 "8fef5f9f737bb155174a4d6efa33d0a918c731fb",
 "96cf1a3a633baf3a51623927ac955179a1c8e1e7",
-"9fb58b5e6a3b2435631c7a661fd4af0d95ddc997"
+"9fb58b5e6a3b2435631c7a661fd4af0d95ddc997",
+"e78b0e97a465304c129ab82ed5627ccf34d3805d",
+"bed1a62fb7cdbc395f87fdc7d6e6aad09f2a6d37",
+"a52d06b0e6d008e81f07da3d827f32e5debc43f9",
+"6ee7f8e645eabcabd48d58092891f98d77526263",
+"31a474284e03c3996cc0aebdb51f89ce173c7182"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2417,7 +2422,12 @@
 "What granted rights to Huguenots under the Edict of Nantes?",
 "Who wrote the classic Chinese opera 'The Peony Pavilion'?",
 "What grows on a cocoa tree?",
-"What does Web3 enable?"
+"What does Web3 enable?",
+"Which style of paintings are Indian Miniatures?",
+"What did dragons breathe in Chinese mythology?",
+"What months are known for heavy monsoon rains in India?",
+"What invention helped Ed Sheeran with his singing?",
+"What ancient civilization used Brahmagupta's formula for calculating the area of a cyclic quadrilateral?"
 ],
 "answers": [
 "picasso",
@@ -3617,7 +3627,12 @@
 "france",
 "guan hanqing",
 "cocoa beans",
-"decentralization"
+"decentralization",
+"painting miniature",
+"fire",
+"julyaugust",
+"singing guitar",
+"ancient indians"
 ],
 "subjects": [
 "cubism",
@@ -4817,13 +4832,18 @@
 "edict of nantes",
 "chinese opera",
 "cocoa farm",
-"web3"
+"web3",
+"indian miniature",
+"dragons breath",
+"monsoon",
+"ed sheeran",
+"brahmagupta formula"
 ],
 "subtopics": {
 "World History": 34,
 "Business and Trade": 1,
-"Art and Painting": 33,
-"Mathematics": 133,
+"Art and Painting": 34,
+"Mathematics": 134,
 "Languages and Alphabets": 45,
 "Sports and Olympics": 66,
 "Chemistry": 23,
@@ -4832,10 +4852,10 @@
 "Transport and Vehicles": 44,
 "Currencies and Flags": 34,
 "Everyday Science": 22,
-"Famous Inventions": 33,
+"Famous Inventions": 34,
 "Food and Drinks": 44,
 "World Records": 67,
-"Weather and Climate": 44,
+"Weather and Climate": 45,
 "Music": 33,
 "Architecture and Landmarks": 44,
 "Animals and Wildlife": 44,
@@ -4844,7 +4864,7 @@
 "Famous Scientists": 33,
 "World Geography": 33,
 "Literature and Authors": 34,
-"Mythology": 44,
+"Mythology": 45,
 "Countries and Capitals": 33,
 "Movies and Cinema (general)": 33,
 "Ancient Civilizations": 33,
@@ -4853,15 +4873,15 @@
 "Biology": 22
 },
 "cats": {
-"History": 133,
+"History": 134,
 "Finance": 1,
-"Pop Culture": 133,
-"Math": 133,
-"Food & Culture": 133,
+"Pop Culture": 134,
+"Math": 134,
+"Food & Culture": 134,
 "Sports": 133,
 "Science": 133,
 "Geography": 133,
-"Nature": 133,
+"Nature": 134,
 "Technology": 133
 }
 }
