@@ -1217,7 +1217,12 @@
 "83a5ce4b0e5a5ecacbb619ae5f95464a97e8a79e",
 "603de6257bd2b2143579ff1ee56b2c61959e9a32",
 "132ef673df4d32c750275415fccad0813b03f42c",
-"2337f64af3fe81fb1ade3c4e2eabddd061eedd36"
+"2337f64af3fe81fb1ade3c4e2eabddd061eedd36",
+"50c656762c3a97c5aa76ed2925e0e589974194c8",
+"f62218a22314f89c37e9171bd670e88f5686a4a3",
+"d49f139f01e8c2638bff080b8c90db1c64e227ac",
+"deba05140205d26761e2aa594ee653acc8ae2e10",
+"6b9f2d140476903d41cef6f9586cdaa43840d42e"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2437,7 +2442,12 @@
 "What ocean surrounds Paradise Cove?",
 "What do kiwis lay in their eggs?",
 "What is the height of Cristo Redentor in meters?",
-"What was the first use of the term 'fryer' in cooking?"
+"What was the first use of the term 'fryer' in cooking?",
+"What is the ball used in Futsal made of?",
+"What golden spiral appears in the Mona Lisa's smile?",
+"What do djembe drums represent in West African culture?",
+"What animal do camel caravans primarily transport?",
+"What unique feature do kakapo birds have in their feathers?"
 ],
 "answers": [
 "picasso",
@@ -3647,7 +3657,12 @@
 "pacific ocean",
 "shells",
 "71",
-"deepfat fryer"
+"deepfat fryer",
+"plastic",
+"facial",
+"spiritual rituals",
+"camels",
+"mirror spots"
 ],
 "subjects": [
 "cubism",
@@ -4857,28 +4872,33 @@
 "paradise cove",
 "kiwi egg",
 "cristo redentor",
-"fryer"
+"fryer",
+"futsal",
+"golden spiral",
+"african djembe",
+"camel caravan",
+"kakapo bird"
 ],
 "subtopics": {
 "World History": 34,
 "Business and Trade": 1,
 "Art and Painting": 34,
-"Mathematics": 134,
+"Mathematics": 135,
 "Languages and Alphabets": 45,
-"Sports and Olympics": 67,
+"Sports and Olympics": 68,
 "Chemistry": 23,
 "Oceans, Rivers and Mountains": 34,
 "Plants and Trees": 45,
-"Transport and Vehicles": 44,
+"Transport and Vehicles": 45,
 "Currencies and Flags": 34,
 "Everyday Science": 22,
 "Famous Inventions": 34,
 "Food and Drinks": 45,
 "World Records": 67,
 "Weather and Climate": 45,
-"Music": 33,
+"Music": 34,
 "Architecture and Landmarks": 45,
-"Animals and Wildlife": 44,
+"Animals and Wildlife": 45,
 "Human Body": 22,
 "Technology and Computers": 45,
 "Famous Scientists": 33,
@@ -4895,13 +4915,13 @@
 "cats": {
 "History": 134,
 "Finance": 1,
-"Pop Culture": 134,
-"Math": 134,
+"Pop Culture": 135,
+"Math": 135,
 "Food & Culture": 135,
-"Sports": 134,
+"Sports": 135,
 "Science": 134,
 "Geography": 134,
-"Nature": 134,
-"Technology": 134
+"Nature": 135,
+"Technology": 135
 }
 }
