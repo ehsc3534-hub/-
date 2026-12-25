@@ -1222,7 +1222,12 @@
 "f62218a22314f89c37e9171bd670e88f5686a4a3",
 "d49f139f01e8c2638bff080b8c90db1c64e227ac",
 "deba05140205d26761e2aa594ee653acc8ae2e10",
-"6b9f2d140476903d41cef6f9586cdaa43840d42e"
+"6b9f2d140476903d41cef6f9586cdaa43840d42e",
+"69062883c78bcecf1788c0363210b362bbe25a03",
+"a5b17b7847df675fc8c01f4e28b0fcdb4860b3ee",
+"21c1ddf42e78eb15ae90c0fb34eb1f4036cd446e",
+"9be5591437959cc11c33a17ed3d9e7a211ce4ed0",
+"4e508a4d192377d04c4aa6ebf391460cb28989a9"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2447,7 +2452,12 @@
 "What golden spiral appears in the Mona Lisa's smile?",
 "What do djembe drums represent in West African culture?",
 "What animal do camel caravans primarily transport?",
-"What unique feature do kakapo birds have in their feathers?"
+"What unique feature do kakapo birds have in their feathers?",
+"What dish is known as 'Ceviche' in Mexican cuisine?",
+"What heats the sun's outer atmosphere?",
+"What did the Hindu-Arabic numeral system simplify?",
+"Which Coppola film stars Marlon Brando?",
+"Which fish can swim at over 60 mph?"
 ],
 "answers": [
 "picasso",
@@ -3662,7 +3672,12 @@
 "facial",
 "spiritual rituals",
 "camels",
-"mirror spots"
+"mirror spots",
+"prawns",
+"helium",
+"counting",
+"the godfather",
+"tahitian kahumahi"
 ],
 "subjects": [
 "cubism",
@@ -4877,7 +4892,12 @@
 "golden spiral",
 "african djembe",
 "camel caravan",
-"kakapo bird"
+"kakapo bird",
+"mexican cuisine",
+"solar flares",
+"hinduarabic numeral",
+"coppola",
+"fastest fish"
 ],
 "subtopics": {
 "World History": 34,
@@ -4894,7 +4914,7 @@
 "Everyday Science": 22,
 "Famous Inventions": 34,
 "Food and Drinks": 45,
-"World Records": 67,
+"World Records": 68,
 "Weather and Climate": 45,
 "Music": 34,
 "Architecture and Landmarks": 45,
@@ -4905,22 +4925,22 @@
 "World Geography": 33,
 "Literature and Authors": 34,
 "Mythology": 45,
-"Countries and Capitals": 33,
-"Movies and Cinema (general)": 33,
-"Ancient Civilizations": 33,
-"Space and Astronomy": 22,
+"Countries and Capitals": 34,
+"Movies and Cinema (general)": 34,
+"Ancient Civilizations": 34,
+"Space and Astronomy": 23,
 "Physics": 22,
 "Biology": 23
 },
 "cats": {
-"History": 134,
+"History": 135,
 "Finance": 1,
-"Pop Culture": 135,
+"Pop Culture": 136,
 "Math": 135,
 "Food & Culture": 135,
-"Sports": 135,
-"Science": 134,
-"Geography": 134,
+"Sports": 136,
+"Science": 135,
+"Geography": 135,
 "Nature": 135,
 "Technology": 135
 }
