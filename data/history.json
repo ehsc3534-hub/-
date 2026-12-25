@@ -1232,7 +1232,12 @@
 "a91503c7e0a12c74cee9121b2b3e34c824257490",
 "1d85569d49882a3af6fa4070a28fa9059067ab7b",
 "87cedfc9e7b00d5ded98a6ce6acb49c4ad5460fe",
-"251d892704479cfa97fa257928de69ec1051100b"
+"251d892704479cfa97fa257928de69ec1051100b",
+"5dde4350f37dbf5abe499704815293cba9347958",
+"2929fb9e31bca7a9b22680a6e6d355c6ddf803d6",
+"c9cc0dbcf4f94a00de60118fcf69610197f070bb",
+"1c918518f4b984a60a30067f13222185c5793622",
+"c93a464bc9d8427983a1d6ccbce318ba76713db9"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2467,7 +2472,12 @@
 "What causes a flat tire?",
 "What creature did Greek Cerberus resemble?",
 "What causes a sonic boom?",
-"Who proved Fermat's Last Theorem?"
+"Who proved Fermat's Last Theorem?",
+"What do panda cubs look like at birth?",
+"What imaginary unit squared equals -1 in Euler's formula?",
+"What causes the Peru Trench to form?",
+"What do mochi rollers create?",
+"What do cricketers hit for six runs in a single hit?"
 ],
 "answers": [
 "picasso",
@@ -3692,7 +3702,12 @@
 "tire puncture",
 "three headed dog",
 "jet engines",
-"andr weil"
+"andr weil",
+"tiny and hairless",
+"i",
+"tectonic plate movement",
+"mochi rolls",
+"bowled over the wicket"
 ],
 "subjects": [
 "cubism",
@@ -4917,28 +4932,33 @@
 "auto repair",
 "greek cerberus hound",
 "sonic boom",
-"fermat equation"
+"fermat equation",
+"panda cub",
+"eulers elegant exponent",
+"peru trench",
+"mochi rolling",
+"cricket six"
 ],
 "subtopics": {
 "World History": 34,
 "Business and Trade": 1,
 "Art and Painting": 34,
-"Mathematics": 135,
+"Mathematics": 136,
 "Languages and Alphabets": 45,
-"Sports and Olympics": 68,
+"Sports and Olympics": 69,
 "Chemistry": 23,
-"Oceans, Rivers and Mountains": 34,
+"Oceans, Rivers and Mountains": 35,
 "Plants and Trees": 45,
 "Transport and Vehicles": 46,
 "Currencies and Flags": 34,
 "Everyday Science": 22,
 "Famous Inventions": 34,
-"Food and Drinks": 45,
+"Food and Drinks": 46,
 "World Records": 68,
 "Weather and Climate": 45,
 "Music": 34,
 "Architecture and Landmarks": 45,
-"Animals and Wildlife": 45,
+"Animals and Wildlife": 46,
 "Human Body": 22,
 "Technology and Computers": 45,
 "Famous Scientists": 34,
@@ -4956,12 +4976,12 @@
 "History": 136,
 "Finance": 1,
 "Pop Culture": 136,
-"Math": 135,
-"Food & Culture": 136,
-"Sports": 136,
+"Math": 136,
+"Food & Culture": 137,
+"Sports": 137,
 "Science": 136,
-"Geography": 136,
-"Nature": 135,
+"Geography": 137,
+"Nature": 136,
 "Technology": 136
 }
 }
