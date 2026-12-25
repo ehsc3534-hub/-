@@ -1227,7 +1227,12 @@
 "a5b17b7847df675fc8c01f4e28b0fcdb4860b3ee",
 "21c1ddf42e78eb15ae90c0fb34eb1f4036cd446e",
 "9be5591437959cc11c33a17ed3d9e7a211ce4ed0",
-"4e508a4d192377d04c4aa6ebf391460cb28989a9"
+"4e508a4d192377d04c4aa6ebf391460cb28989a9",
+"8d7f3d4edfe6fed22baae7f4c954837801013057",
+"a91503c7e0a12c74cee9121b2b3e34c824257490",
+"1d85569d49882a3af6fa4070a28fa9059067ab7b",
+"87cedfc9e7b00d5ded98a6ce6acb49c4ad5460fe",
+"251d892704479cfa97fa257928de69ec1051100b"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2457,7 +2462,12 @@
 "What heats the sun's outer atmosphere?",
 "What did the Hindu-Arabic numeral system simplify?",
 "Which Coppola film stars Marlon Brando?",
-"Which fish can swim at over 60 mph?"
+"Which fish can swim at over 60 mph?",
+"What does the Atacama Desert share with Peru?",
+"What causes a flat tire?",
+"What creature did Greek Cerberus resemble?",
+"What causes a sonic boom?",
+"Who proved Fermat's Last Theorem?"
 ],
 "answers": [
 "picasso",
@@ -3677,7 +3687,12 @@
 "helium",
 "counting",
 "the godfather",
-"tahitian kahumahi"
+"tahitian kahumahi",
+"altitude",
+"tire puncture",
+"three headed dog",
+"jet engines",
+"andr weil"
 ],
 "subjects": [
 "cubism",
@@ -4897,7 +4912,12 @@
 "solar flares",
 "hinduarabic numeral",
 "coppola",
-"fastest fish"
+"fastest fish",
+"peru desert",
+"auto repair",
+"greek cerberus hound",
+"sonic boom",
+"fermat equation"
 ],
 "subtopics": {
 "World History": 34,
@@ -4909,7 +4929,7 @@
 "Chemistry": 23,
 "Oceans, Rivers and Mountains": 34,
 "Plants and Trees": 45,
-"Transport and Vehicles": 45,
+"Transport and Vehicles": 46,
 "Currencies and Flags": 34,
 "Everyday Science": 22,
 "Famous Inventions": 34,
@@ -4921,27 +4941,27 @@
 "Animals and Wildlife": 45,
 "Human Body": 22,
 "Technology and Computers": 45,
-"Famous Scientists": 33,
-"World Geography": 33,
+"Famous Scientists": 34,
+"World Geography": 34,
 "Literature and Authors": 34,
-"Mythology": 45,
+"Mythology": 46,
 "Countries and Capitals": 34,
 "Movies and Cinema (general)": 34,
 "Ancient Civilizations": 34,
 "Space and Astronomy": 23,
-"Physics": 22,
+"Physics": 23,
 "Biology": 23
 },
 "cats": {
-"History": 135,
+"History": 136,
 "Finance": 1,
 "Pop Culture": 136,
 "Math": 135,
-"Food & Culture": 135,
+"Food & Culture": 136,
 "Sports": 136,
-"Science": 135,
-"Geography": 135,
+"Science": 136,
+"Geography": 136,
 "Nature": 135,
-"Technology": 135
+"Technology": 136
 }
 }
