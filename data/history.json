@@ -1237,7 +1237,12 @@
 "2929fb9e31bca7a9b22680a6e6d355c6ddf803d6",
 "c9cc0dbcf4f94a00de60118fcf69610197f070bb",
 "1c918518f4b984a60a30067f13222185c5793622",
-"c93a464bc9d8427983a1d6ccbce318ba76713db9"
+"c93a464bc9d8427983a1d6ccbce318ba76713db9",
+"d1c89aa59befc3a2847ec682be7a53a2f3d5bb94",
+"50a6e1508b1c5da007e88e946903491b777aea80",
+"d60a3555ba62f6444d777797bd2caecb0e95437a",
+"e05646fdd889e873543695345d0fd738af04130d",
+"75a3d1409854bf7c922da7738737528a2603ed00"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2477,7 +2482,12 @@
 "What imaginary unit squared equals -1 in Euler's formula?",
 "What causes the Peru Trench to form?",
 "What do mochi rollers create?",
-"What do cricketers hit for six runs in a single hit?"
+"What do cricketers hit for six runs in a single hit?",
+"Who wrote 'Cyrano de Bergerac'?",
+"What is the maximum degree of a cubic polynomial?",
+"What did Isaac Asimov contribute to science fiction novels?",
+"What does a quantum bit store?",
+"What does an ivy vine wrap around to survive?"
 ],
 "answers": [
 "picasso",
@@ -3707,7 +3717,12 @@
 "i",
 "tectonic plate movement",
 "mochi rolls",
-"bowled over the wicket"
+"bowled over the wicket",
+"rostand",
+"third",
+"robots",
+"information",
+"tree trunks"
 ],
 "subjects": [
 "cubism",
@@ -4937,22 +4952,27 @@
 "eulers elegant exponent",
 "peru trench",
 "mochi rolling",
-"cricket six"
+"cricket six",
+"cyrano love",
+"cubic equation",
+"slinky",
+"quantum bit",
+"ivy vine"
 ],
 "subtopics": {
 "World History": 34,
 "Business and Trade": 1,
 "Art and Painting": 34,
-"Mathematics": 136,
+"Mathematics": 137,
 "Languages and Alphabets": 45,
 "Sports and Olympics": 69,
 "Chemistry": 23,
 "Oceans, Rivers and Mountains": 35,
-"Plants and Trees": 45,
+"Plants and Trees": 46,
 "Transport and Vehicles": 46,
 "Currencies and Flags": 34,
 "Everyday Science": 22,
-"Famous Inventions": 34,
+"Famous Inventions": 35,
 "Food and Drinks": 46,
 "World Records": 68,
 "Weather and Climate": 45,
@@ -4960,10 +4980,10 @@
 "Architecture and Landmarks": 45,
 "Animals and Wildlife": 46,
 "Human Body": 22,
-"Technology and Computers": 45,
+"Technology and Computers": 46,
 "Famous Scientists": 34,
 "World Geography": 34,
-"Literature and Authors": 34,
+"Literature and Authors": 35,
 "Mythology": 46,
 "Countries and Capitals": 34,
 "Movies and Cinema (general)": 34,
@@ -4973,15 +4993,15 @@
 "Biology": 23
 },
 "cats": {
-"History": 136,
+"History": 137,
 "Finance": 1,
-"Pop Culture": 136,
-"Math": 136,
+"Pop Culture": 137,
+"Math": 137,
 "Food & Culture": 137,
 "Sports": 137,
 "Science": 136,
 "Geography": 137,
-"Nature": 136,
-"Technology": 136
+"Nature": 137,
+"Technology": 137
 }
 }
