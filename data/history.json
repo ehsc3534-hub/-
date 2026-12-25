@@ -1212,7 +1212,12 @@
 "bed1a62fb7cdbc395f87fdc7d6e6aad09f2a6d37",
 "a52d06b0e6d008e81f07da3d827f32e5debc43f9",
 "6ee7f8e645eabcabd48d58092891f98d77526263",
-"31a474284e03c3996cc0aebdb51f89ce173c7182"
+"31a474284e03c3996cc0aebdb51f89ce173c7182",
+"bcdfbc554e8e254ae92757bdca54eea5052fb351",
+"83a5ce4b0e5a5ecacbb619ae5f95464a97e8a79e",
+"603de6257bd2b2143579ff1ee56b2c61959e9a32",
+"132ef673df4d32c750275415fccad0813b03f42c",
+"2337f64af3fe81fb1ade3c4e2eabddd061eedd36"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2427,7 +2432,12 @@
 "What did dragons breathe in Chinese mythology?",
 "What months are known for heavy monsoon rains in India?",
 "What invention helped Ed Sheeran with his singing?",
-"What ancient civilization used Brahmagupta's formula for calculating the area of a cyclic quadrilateral?"
+"What ancient civilization used Brahmagupta's formula for calculating the area of a cyclic quadrilateral?",
+"What distance is a sprint triathlon swim?",
+"What ocean surrounds Paradise Cove?",
+"What do kiwis lay in their eggs?",
+"What is the height of Cristo Redentor in meters?",
+"What was the first use of the term 'fryer' in cooking?"
 ],
 "answers": [
 "picasso",
@@ -3632,7 +3642,12 @@
 "fire",
 "julyaugust",
 "singing guitar",
-"ancient indians"
+"ancient indians",
+"500m",
+"pacific ocean",
+"shells",
+"71",
+"deepfat fryer"
 ],
 "subjects": [
 "cubism",
@@ -4837,7 +4852,12 @@
 "dragons breath",
 "monsoon",
 "ed sheeran",
-"brahmagupta formula"
+"brahmagupta formula",
+"triathlon swim",
+"paradise cove",
+"kiwi egg",
+"cristo redentor",
+"fryer"
 ],
 "subtopics": {
 "World History": 34,
@@ -4845,19 +4865,19 @@
 "Art and Painting": 34,
 "Mathematics": 134,
 "Languages and Alphabets": 45,
-"Sports and Olympics": 66,
+"Sports and Olympics": 67,
 "Chemistry": 23,
-"Oceans, Rivers and Mountains": 33,
+"Oceans, Rivers and Mountains": 34,
 "Plants and Trees": 45,
 "Transport and Vehicles": 44,
 "Currencies and Flags": 34,
 "Everyday Science": 22,
 "Famous Inventions": 34,
-"Food and Drinks": 44,
+"Food and Drinks": 45,
 "World Records": 67,
 "Weather and Climate": 45,
 "Music": 33,
-"Architecture and Landmarks": 44,
+"Architecture and Landmarks": 45,
 "Animals and Wildlife": 44,
 "Human Body": 22,
 "Technology and Computers": 45,
@@ -4870,18 +4890,18 @@
 "Ancient Civilizations": 33,
 "Space and Astronomy": 22,
 "Physics": 22,
-"Biology": 22
+"Biology": 23
 },
 "cats": {
 "History": 134,
 "Finance": 1,
 "Pop Culture": 134,
 "Math": 134,
-"Food & Culture": 134,
-"Sports": 133,
-"Science": 133,
-"Geography": 133,
+"Food & Culture": 135,
+"Sports": 134,
+"Science": 134,
+"Geography": 134,
 "Nature": 134,
-"Technology": 133
+"Technology": 134
 }
 }
