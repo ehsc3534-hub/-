@@ -1262,7 +1262,12 @@
 "ae8f863d4784871532d2d92e75bf7cbedcd2b2f6",
 "9edf16e7ef81cb394d53f98489d74dd27f191ad1",
 "db10bb690a2dcbb68be4d50e755694f3a5e14630",
-"9db107f79ab1df2cac2c171d1de5d3ade40beee1"
+"9db107f79ab1df2cac2c171d1de5d3ade40beee1",
+"1b05a6b982f22085d43aaca66836035ff3805e20",
+"9bd9c0019c885509a2a046bec07cc97418dc5598",
+"151ab62f5c4e193160b517568b689547c106ce8f",
+"5ffc7879f4a354e0c9faeda935442e15b7fd69ee",
+"ed959033a5023566530dcde56bd79783809b4f81"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2527,7 +2532,12 @@
 "What type of sand covers the largest area on Earth?",
 "What script used Etruscan inscriptions?",
 "What does 5G allow for faster downloads?",
-"What caused the Chicxulub impact that led to the Cretaceous-Paleogene extinction?"
+"What caused the Chicxulub impact that led to the Cretaceous-Paleogene extinction?",
+"What does 'Säunna' mean in Finnish?",
+"What causes the dry winds in the Sahara?",
+"What material is used to build a taxi rank?",
+"What does the Polar Express hold for the fastest train journey distance?",
+"What country uses dollar stamps?"
 ],
 "answers": [
 "picasso",
@@ -3782,7 +3792,12 @@
 "sahara sand",
 "latinum",
 "images",
-"an asteroid impact"
+"an asteroid impact",
+"sauna",
+"desert breezes",
+"concrete",
+"600 miles",
+"united states"
 ],
 "subjects": [
 "cubism",
@@ -5037,25 +5052,30 @@
 "sahara sand",
 "etruscan alphabet",
 "5g network",
-"asteroid impacts"
+"asteroid impacts",
+"finnish sauna",
+"monotone sky",
+"taxi rank",
+"polar express",
+"dollar stamp"
 ],
 "subtopics": {
 "World History": 34,
 "Business and Trade": 1,
 "Art and Painting": 35,
 "Mathematics": 139,
-"Languages and Alphabets": 46,
+"Languages and Alphabets": 47,
 "Sports and Olympics": 70,
 "Chemistry": 23,
 "Oceans, Rivers and Mountains": 35,
 "Plants and Trees": 47,
-"Transport and Vehicles": 46,
-"Currencies and Flags": 34,
+"Transport and Vehicles": 47,
+"Currencies and Flags": 35,
 "Everyday Science": 23,
 "Famous Inventions": 35,
 "Food and Drinks": 47,
-"World Records": 69,
-"Weather and Climate": 46,
+"World Records": 70,
+"Weather and Climate": 47,
 "Music": 35,
 "Architecture and Landmarks": 46,
 "Animals and Wildlife": 46,
@@ -5077,11 +5097,11 @@
 "Finance": 1,
 "Pop Culture": 139,
 "Math": 139,
-"Food & Culture": 139,
-"Sports": 139,
+"Food & Culture": 140,
+"Sports": 140,
 "Science": 140,
-"Geography": 139,
-"Nature": 139,
-"Technology": 139
+"Geography": 140,
+"Nature": 140,
+"Technology": 140
 }
 }
