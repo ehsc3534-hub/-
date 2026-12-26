@@ -1252,7 +1252,12 @@
 "e4915bcd8dcdc60dc2287eda4271f3e2d6a73575",
 "03cfa3f97f08b0f440b8d78a69d16c8f30544980",
 "cae6f4407ba1af590e5c68996dd7dec8e5eed033",
-"f1d0a97ce3a6e1fbcccbc42d86ee09b77426c009"
+"f1d0a97ce3a6e1fbcccbc42d86ee09b77426c009",
+"7c6b73f079dd1a19e6ed24155df7e85a3bee4b3f",
+"1b385eabcf4027865eaf94c7eec4f029238f38ef",
+"2152fe7e2623d8679e40da6560c164a288da37ef",
+"dd1c08df6ecd7a4254413836f9c2faf2933fcdba",
+"4b9982d62db75efd9456eac3ba59e0f189a9ddc2"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2507,7 +2512,12 @@
 "What country's parliament building has a clock tower named Big Ben?",
 "What do fireflies use to communicate with each other?",
 "Who proposed the heliocentric model of the solar system?",
-"What causes hail formation in clouds?"
+"What causes hail formation in clouds?",
+"What do golf slam winners receive?",
+"What creates the buzzing sound in a kazoo?",
+"What does 2² equal?",
+"What does quantum tunneling allow particles to do?",
+"What ingredient gives soufflés their light texture?"
 ],
 "answers": [
 "picasso",
@@ -3752,7 +3762,12 @@
 "united kingdom",
 "chemical light",
 "copernicus",
-"ice crystal growth"
+"ice crystal growth",
+"mug",
+"vibrating reed",
+"4",
+"pass through barriers",
+"eggs"
 ],
 "subjects": [
 "cubism",
@@ -4997,15 +5012,20 @@
 "parliament building",
 "firefly",
 "copernicus heliocentrism",
-"hail"
+"hail",
+"golf slam",
+"kazoo sound",
+"jungfrau mountain",
+"quantum tunnel",
+"souffle maker"
 ],
 "subtopics": {
 "World History": 34,
 "Business and Trade": 1,
 "Art and Painting": 35,
-"Mathematics": 138,
+"Mathematics": 139,
 "Languages and Alphabets": 46,
-"Sports and Olympics": 69,
+"Sports and Olympics": 70,
 "Chemistry": 23,
 "Oceans, Rivers and Mountains": 35,
 "Plants and Trees": 46,
@@ -5013,10 +5033,10 @@
 "Currencies and Flags": 34,
 "Everyday Science": 23,
 "Famous Inventions": 35,
-"Food and Drinks": 46,
+"Food and Drinks": 47,
 "World Records": 69,
 "Weather and Climate": 46,
-"Music": 34,
+"Music": 35,
 "Architecture and Landmarks": 46,
 "Animals and Wildlife": 46,
 "Human Body": 23,
@@ -5029,17 +5049,17 @@
 "Movies and Cinema (general)": 34,
 "Ancient Civilizations": 34,
 "Space and Astronomy": 23,
-"Physics": 23,
+"Physics": 24,
 "Biology": 23
 },
 "cats": {
 "History": 138,
 "Finance": 1,
-"Pop Culture": 138,
-"Math": 138,
-"Food & Culture": 138,
-"Sports": 138,
-"Science": 138,
+"Pop Culture": 139,
+"Math": 139,
+"Food & Culture": 139,
+"Sports": 139,
+"Science": 139,
 "Geography": 138,
 "Nature": 138,
 "Technology": 138
