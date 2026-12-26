@@ -1257,7 +1257,12 @@
 "1b385eabcf4027865eaf94c7eec4f029238f38ef",
 "2152fe7e2623d8679e40da6560c164a288da37ef",
 "dd1c08df6ecd7a4254413836f9c2faf2933fcdba",
-"4b9982d62db75efd9456eac3ba59e0f189a9ddc2"
+"4b9982d62db75efd9456eac3ba59e0f189a9ddc2",
+"1665e82f5fa0968d4be54b8fce3a32a4a6bd6e35",
+"ae8f863d4784871532d2d92e75bf7cbedcd2b2f6",
+"9edf16e7ef81cb394d53f98489d74dd27f191ad1",
+"db10bb690a2dcbb68be4d50e755694f3a5e14630",
+"9db107f79ab1df2cac2c171d1de5d3ade40beee1"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2517,7 +2522,12 @@
 "What creates the buzzing sound in a kazoo?",
 "What does 2² equal?",
 "What does quantum tunneling allow particles to do?",
-"What ingredient gives soufflés their light texture?"
+"What ingredient gives soufflés their light texture?",
+"What does willow mist result from?",
+"What type of sand covers the largest area on Earth?",
+"What script used Etruscan inscriptions?",
+"What does 5G allow for faster downloads?",
+"What caused the Chicxulub impact that led to the Cretaceous-Paleogene extinction?"
 ],
 "answers": [
 "picasso",
@@ -3767,7 +3777,12 @@
 "vibrating reed",
 "4",
 "pass through barriers",
-"eggs"
+"eggs",
+"fog condensation",
+"sahara sand",
+"latinum",
+"images",
+"an asteroid impact"
 ],
 "subjects": [
 "cubism",
@@ -5017,7 +5032,12 @@
 "kazoo sound",
 "jungfrau mountain",
 "quantum tunnel",
-"souffle maker"
+"souffle maker",
+"willow mist",
+"sahara sand",
+"etruscan alphabet",
+"5g network",
+"asteroid impacts"
 ],
 "subtopics": {
 "World History": 34,
@@ -5028,7 +5048,7 @@
 "Sports and Olympics": 70,
 "Chemistry": 23,
 "Oceans, Rivers and Mountains": 35,
-"Plants and Trees": 46,
+"Plants and Trees": 47,
 "Transport and Vehicles": 46,
 "Currencies and Flags": 34,
 "Everyday Science": 23,
@@ -5040,28 +5060,28 @@
 "Architecture and Landmarks": 46,
 "Animals and Wildlife": 46,
 "Human Body": 23,
-"Technology and Computers": 46,
+"Technology and Computers": 47,
 "Famous Scientists": 35,
-"World Geography": 34,
+"World Geography": 35,
 "Literature and Authors": 35,
 "Mythology": 46,
 "Countries and Capitals": 35,
 "Movies and Cinema (general)": 34,
-"Ancient Civilizations": 34,
-"Space and Astronomy": 23,
+"Ancient Civilizations": 35,
+"Space and Astronomy": 24,
 "Physics": 24,
 "Biology": 23
 },
 "cats": {
-"History": 138,
+"History": 139,
 "Finance": 1,
 "Pop Culture": 139,
 "Math": 139,
 "Food & Culture": 139,
 "Sports": 139,
-"Science": 139,
-"Geography": 138,
-"Nature": 138,
-"Technology": 138
+"Science": 140,
+"Geography": 139,
+"Nature": 139,
+"Technology": 139
 }
 }
