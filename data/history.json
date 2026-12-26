@@ -1242,7 +1242,12 @@
 "50a6e1508b1c5da007e88e946903491b777aea80",
 "d60a3555ba62f6444d777797bd2caecb0e95437a",
 "e05646fdd889e873543695345d0fd738af04130d",
-"75a3d1409854bf7c922da7738737528a2603ed00"
+"75a3d1409854bf7c922da7738737528a2603ed00",
+"7a0a6a7ecccfccb292746c63853b194852a25025",
+"9c98fb60a11f4f5bb1d455d39b981f4639082538",
+"e787c4bde9cf06cf836d4bd3031e6addda303502",
+"391ddac42c31f9dded94aa864eba1401574c5722",
+"f38c3cc461e37d1924873d0db8544ca939702e35"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2487,7 +2492,12 @@
 "What is the maximum degree of a cubic polynomial?",
 "What did Isaac Asimov contribute to science fiction novels?",
 "What does a quantum bit store?",
-"What does an ivy vine wrap around to survive?"
+"What does an ivy vine wrap around to survive?",
+"What triggers the production of sleep spindles in the brain?",
+"Which Latin letter is the most frequently used?",
+"What is the main feature of Art Nouveau cat?",
+"What are the prime factors of 72?",
+"What record did a Japanese frog hold for leaping?"
 ],
 "answers": [
 "picasso",
@@ -3722,7 +3732,12 @@
 "third",
 "robots",
 "information",
-"tree trunks"
+"tree trunks",
+"delta waves",
+"e",
+"catlike features",
+"2 3",
+"longest leaping"
 ],
 "subjects": [
 "cubism",
@@ -4957,14 +4972,19 @@
 "cubic equation",
 "slinky",
 "quantum bit",
-"ivy vine"
+"ivy vine",
+"brain wave",
+"latin alphabet",
+"art nouveau cat",
+"prime factorization",
+"singing frog"
 ],
 "subtopics": {
 "World History": 34,
 "Business and Trade": 1,
-"Art and Painting": 34,
-"Mathematics": 137,
-"Languages and Alphabets": 45,
+"Art and Painting": 35,
+"Mathematics": 138,
+"Languages and Alphabets": 46,
 "Sports and Olympics": 69,
 "Chemistry": 23,
 "Oceans, Rivers and Mountains": 35,
@@ -4974,12 +4994,12 @@
 "Everyday Science": 22,
 "Famous Inventions": 35,
 "Food and Drinks": 46,
-"World Records": 68,
+"World Records": 69,
 "Weather and Climate": 45,
 "Music": 34,
 "Architecture and Landmarks": 45,
 "Animals and Wildlife": 46,
-"Human Body": 22,
+"Human Body": 23,
 "Technology and Computers": 46,
 "Famous Scientists": 34,
 "World Geography": 34,
@@ -4995,11 +5015,11 @@
 "cats": {
 "History": 137,
 "Finance": 1,
-"Pop Culture": 137,
-"Math": 137,
-"Food & Culture": 137,
-"Sports": 137,
-"Science": 136,
+"Pop Culture": 138,
+"Math": 138,
+"Food & Culture": 138,
+"Sports": 138,
+"Science": 137,
 "Geography": 137,
 "Nature": 137,
 "Technology": 137
