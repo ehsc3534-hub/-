@@ -1247,7 +1247,12 @@
 "9c98fb60a11f4f5bb1d455d39b981f4639082538",
 "e787c4bde9cf06cf836d4bd3031e6addda303502",
 "391ddac42c31f9dded94aa864eba1401574c5722",
-"f38c3cc461e37d1924873d0db8544ca939702e35"
+"f38c3cc461e37d1924873d0db8544ca939702e35",
+"b7ef3f9782b943cafccce33222efe5b0f833745a",
+"e4915bcd8dcdc60dc2287eda4271f3e2d6a73575",
+"03cfa3f97f08b0f440b8d78a69d16c8f30544980",
+"cae6f4407ba1af590e5c68996dd7dec8e5eed033",
+"f1d0a97ce3a6e1fbcccbc42d86ee09b77426c009"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2497,7 +2502,12 @@
 "Which Latin letter is the most frequently used?",
 "What is the main feature of Art Nouveau cat?",
 "What are the prime factors of 72?",
-"What record did a Japanese frog hold for leaping?"
+"What record did a Japanese frog hold for leaping?",
+"What ancient Greek statue features a youthful Zeus?",
+"What country's parliament building has a clock tower named Big Ben?",
+"What do fireflies use to communicate with each other?",
+"Who proposed the heliocentric model of the solar system?",
+"What causes hail formation in clouds?"
 ],
 "answers": [
 "picasso",
@@ -3737,7 +3747,12 @@
 "e",
 "catlike features",
 "2 3",
-"longest leaping"
+"longest leaping",
+"kouros",
+"united kingdom",
+"chemical light",
+"copernicus",
+"ice crystal growth"
 ],
 "subjects": [
 "cubism",
@@ -4977,7 +4992,12 @@
 "latin alphabet",
 "art nouveau cat",
 "prime factorization",
-"singing frog"
+"singing frog",
+"statue zeus",
+"parliament building",
+"firefly",
+"copernicus heliocentrism",
+"hail"
 ],
 "subtopics": {
 "World History": 34,
@@ -4991,21 +5011,21 @@
 "Plants and Trees": 46,
 "Transport and Vehicles": 46,
 "Currencies and Flags": 34,
-"Everyday Science": 22,
+"Everyday Science": 23,
 "Famous Inventions": 35,
 "Food and Drinks": 46,
 "World Records": 69,
-"Weather and Climate": 45,
+"Weather and Climate": 46,
 "Music": 34,
-"Architecture and Landmarks": 45,
+"Architecture and Landmarks": 46,
 "Animals and Wildlife": 46,
 "Human Body": 23,
 "Technology and Computers": 46,
-"Famous Scientists": 34,
+"Famous Scientists": 35,
 "World Geography": 34,
 "Literature and Authors": 35,
 "Mythology": 46,
-"Countries and Capitals": 34,
+"Countries and Capitals": 35,
 "Movies and Cinema (general)": 34,
 "Ancient Civilizations": 34,
 "Space and Astronomy": 23,
@@ -5013,15 +5033,15 @@
 "Biology": 23
 },
 "cats": {
-"History": 137,
+"History": 138,
 "Finance": 1,
 "Pop Culture": 138,
 "Math": 138,
 "Food & Culture": 138,
 "Sports": 138,
-"Science": 137,
-"Geography": 137,
-"Nature": 137,
-"Technology": 137
+"Science": 138,
+"Geography": 138,
+"Nature": 138,
+"Technology": 138
 }
 }
