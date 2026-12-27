@@ -1282,7 +1282,12 @@
 "fd131b1f4143d2e2ed04c87e710a4e0a5ba999e0",
 "22fcd8ff5003549c3d9ba326eaf0d37599819e30",
 "9defa62dc74b519abde8b7c3e2b59f816e59fd51",
-"7ac6aea5a851d2c72e6963963f819875c5952fd1"
+"7ac6aea5a851d2c72e6963963f819875c5952fd1",
+"fd4b0e15b9487b443ff7dad02aa25f1c2ac6f3c1",
+"80adc1dbf820725797a0824bfcfa5ef2f690dec7",
+"9e1464f0e71cbd2f66e6756d28077c9849eac43b",
+"dbe61bdb3660834bb795a121e1a8b6779d419aa9",
+"8b3accf34c15de3c08a3305b03b4ce4c001dcb5c"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2567,7 +2572,12 @@
 "Who was Zeus's primary lightning target in Greek mythology?",
 "What class of trees is Picea?",
 "What country borders the Sierra Nevada range?",
-"What animal lives in hydrothermal vents?"
+"What animal lives in hydrothermal vents?",
+"What did William Gilbert's most famous work explore?",
+"Which note is used in the first bar of Darth Vader's theme?",
+"What tree is over 4,000 years old?",
+"What ancient symbol is represented by a 'U' in modern Nordic languages?",
+"What does a 3-4-5 right triangle's hypotenuse squared equal?"
 ],
 "answers": [
 "picasso",
@@ -3842,7 +3852,12 @@
 "poseidon",
 "conifers",
 "usa",
-"crab"
+"crab",
+"electromagnetism",
+"a",
+"yew tree",
+"s",
+"25"
 ],
 "subjects": [
 "cubism",
@@ -5117,14 +5132,19 @@
 "zeus lightning",
 "boreal forest",
 "sierra nevada",
-"ocean floor"
+"ocean floor",
+"william gilbert",
+"darth vaders theme",
+"worlds oldest tree",
+"old norse runes",
+"newtons apple"
 ],
 "subtopics": {
 "World History": 36,
 "Business and Trade": 1,
 "Art and Painting": 35,
-"Mathematics": 141,
-"Languages and Alphabets": 47,
+"Mathematics": 142,
+"Languages and Alphabets": 48,
 "Sports and Olympics": 71,
 "Chemistry": 23,
 "Oceans, Rivers and Mountains": 36,
@@ -5134,14 +5154,14 @@
 "Everyday Science": 23,
 "Famous Inventions": 35,
 "Food and Drinks": 47,
-"World Records": 70,
+"World Records": 71,
 "Weather and Climate": 47,
-"Music": 35,
+"Music": 36,
 "Architecture and Landmarks": 47,
 "Animals and Wildlife": 48,
 "Human Body": 24,
 "Technology and Computers": 47,
-"Famous Scientists": 35,
+"Famous Scientists": 36,
 "World Geography": 35,
 "Literature and Authors": 36,
 "Mythology": 47,
@@ -5153,12 +5173,12 @@
 "Biology": 24
 },
 "cats": {
-"History": 141,
+"History": 142,
 "Finance": 1,
-"Pop Culture": 141,
-"Math": 141,
-"Food & Culture": 141,
-"Sports": 141,
+"Pop Culture": 142,
+"Math": 142,
+"Food & Culture": 142,
+"Sports": 142,
 "Science": 142,
 "Geography": 142,
 "Nature": 142,
