@@ -1272,7 +1272,12 @@
 "f8e8e5b86f3972e2fe3f9e4fce1089ae3acc289a",
 "658364db80d1cdee462682cc7a2f1cb7c1e2bec8",
 "7ce1bf378e8aac6d96691b7b1af3d4a0d79f41d0",
-"04315878aa7b972bd2f8267ff2310fead8f7a88a"
+"04315878aa7b972bd2f8267ff2310fead8f7a88a",
+"2968a8f38514bc9c46b13900d73dee6761ce461b",
+"9ac74b4e919caf9ea42061722272241b22a3308d",
+"54d211729b2f9d2af7a34c8f3a828757e7c9458d",
+"fae4297da2e061d05b4da81b892fdfa30062adb3",
+"a3bbafb19c31dfc57c01889cbbb6032af2e0409a"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2547,7 +2552,12 @@
 "What shape is a billiard ball's surface?",
 "What did the Incas call the Inca Trail?",
 "What did Chedi Apsokhum temples represent?",
-"What does Mount Kilimanjaro's peak consist of?"
+"What does Mount Kilimanjaro's peak consist of?",
+"What team won the first German FIFA World Cup?",
+"What part of the body is the sternoclavicular joint located between?",
+"Who is the author of 'Stranger in a Strange Land'?",
+"What does a boa constrictor do to kill its prey?",
+"What did Lincoln's Emancipation Proclamation do?"
 ],
 "answers": [
 "picasso",
@@ -3812,7 +3822,12 @@
 "sphere",
 "sacred way",
 "power and royalty",
-"igneous rock"
+"igneous rock",
+"germany",
+"shoulder",
+"robert a heinlein",
+"squeezes",
+"free slaves"
 ],
 "subjects": [
 "cubism",
@@ -5077,15 +5092,20 @@
 "billiards physics",
 "inca trail",
 "chedi apsokhum",
-"mount kilimanjaro"
+"mount kilimanjaro",
+"football germany",
+"renaissance statue",
+"kafka stranger in a strange land",
+"boa constrictor",
+"abraham lincoln"
 ],
 "subtopics": {
-"World History": 35,
+"World History": 36,
 "Business and Trade": 1,
 "Art and Painting": 35,
 "Mathematics": 140,
 "Languages and Alphabets": 47,
-"Sports and Olympics": 70,
+"Sports and Olympics": 71,
 "Chemistry": 23,
 "Oceans, Rivers and Mountains": 36,
 "Plants and Trees": 47,
@@ -5098,12 +5118,12 @@
 "Weather and Climate": 47,
 "Music": 35,
 "Architecture and Landmarks": 47,
-"Animals and Wildlife": 46,
-"Human Body": 23,
+"Animals and Wildlife": 47,
+"Human Body": 24,
 "Technology and Computers": 47,
 "Famous Scientists": 35,
 "World Geography": 35,
-"Literature and Authors": 35,
+"Literature and Authors": 36,
 "Mythology": 46,
 "Countries and Capitals": 35,
 "Movies and Cinema (general)": 35,
@@ -5113,15 +5133,15 @@
 "Biology": 23
 },
 "cats": {
-"History": 140,
+"History": 141,
 "Finance": 1,
-"Pop Culture": 140,
+"Pop Culture": 141,
 "Math": 140,
 "Food & Culture": 140,
-"Sports": 140,
-"Science": 140,
+"Sports": 141,
+"Science": 141,
 "Geography": 141,
-"Nature": 140,
+"Nature": 141,
 "Technology": 141
 }
 }
