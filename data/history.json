@@ -1277,7 +1277,12 @@
 "9ac74b4e919caf9ea42061722272241b22a3308d",
 "54d211729b2f9d2af7a34c8f3a828757e7c9458d",
 "fae4297da2e061d05b4da81b892fdfa30062adb3",
-"a3bbafb19c31dfc57c01889cbbb6032af2e0409a"
+"a3bbafb19c31dfc57c01889cbbb6032af2e0409a",
+"59004afba3ef6aa54fe3c8bc2742a5ee5405ba78",
+"fd131b1f4143d2e2ed04c87e710a4e0a5ba999e0",
+"22fcd8ff5003549c3d9ba326eaf0d37599819e30",
+"9defa62dc74b519abde8b7c3e2b59f816e59fd51",
+"7ac6aea5a851d2c72e6963963f819875c5952fd1"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2557,7 +2562,12 @@
 "What part of the body is the sternoclavicular joint located between?",
 "Who is the author of 'Stranger in a Strange Land'?",
 "What does a boa constrictor do to kill its prey?",
-"What did Lincoln's Emancipation Proclamation do?"
+"What did Lincoln's Emancipation Proclamation do?",
+"What number does Caesar's cipher shift?",
+"Who was Zeus's primary lightning target in Greek mythology?",
+"What class of trees is Picea?",
+"What country borders the Sierra Nevada range?",
+"What animal lives in hydrothermal vents?"
 ],
 "answers": [
 "picasso",
@@ -3827,7 +3837,12 @@
 "shoulder",
 "robert a heinlein",
 "squeezes",
-"free slaves"
+"free slaves",
+"3",
+"poseidon",
+"conifers",
+"usa",
+"crab"
 ],
 "subjects": [
 "cubism",
@@ -5097,13 +5112,18 @@
 "renaissance statue",
 "kafka stranger in a strange land",
 "boa constrictor",
-"abraham lincoln"
+"abraham lincoln",
+"caesar cipher",
+"zeus lightning",
+"boreal forest",
+"sierra nevada",
+"ocean floor"
 ],
 "subtopics": {
 "World History": 36,
 "Business and Trade": 1,
 "Art and Painting": 35,
-"Mathematics": 140,
+"Mathematics": 141,
 "Languages and Alphabets": 47,
 "Sports and Olympics": 71,
 "Chemistry": 23,
@@ -5118,30 +5138,30 @@
 "Weather and Climate": 47,
 "Music": 35,
 "Architecture and Landmarks": 47,
-"Animals and Wildlife": 47,
+"Animals and Wildlife": 48,
 "Human Body": 24,
 "Technology and Computers": 47,
 "Famous Scientists": 35,
 "World Geography": 35,
 "Literature and Authors": 36,
-"Mythology": 46,
-"Countries and Capitals": 35,
+"Mythology": 47,
+"Countries and Capitals": 36,
 "Movies and Cinema (general)": 35,
 "Ancient Civilizations": 35,
 "Space and Astronomy": 24,
 "Physics": 24,
-"Biology": 23
+"Biology": 24
 },
 "cats": {
 "History": 141,
 "Finance": 1,
 "Pop Culture": 141,
-"Math": 140,
-"Food & Culture": 140,
+"Math": 141,
+"Food & Culture": 141,
 "Sports": 141,
-"Science": 141,
-"Geography": 141,
-"Nature": 141,
+"Science": 142,
+"Geography": 142,
+"Nature": 142,
 "Technology": 141
 }
 }
