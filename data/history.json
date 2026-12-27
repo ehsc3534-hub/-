@@ -1267,7 +1267,12 @@
 "9bd9c0019c885509a2a046bec07cc97418dc5598",
 "151ab62f5c4e193160b517568b689547c106ce8f",
 "5ffc7879f4a354e0c9faeda935442e15b7fd69ee",
-"ed959033a5023566530dcde56bd79783809b4f81"
+"ed959033a5023566530dcde56bd79783809b4f81",
+"6803ad55093dcaec53da0649aeed2905ff57cee9",
+"f8e8e5b86f3972e2fe3f9e4fce1089ae3acc289a",
+"658364db80d1cdee462682cc7a2f1cb7c1e2bec8",
+"7ce1bf378e8aac6d96691b7b1af3d4a0d79f41d0",
+"04315878aa7b972bd2f8267ff2310fead8f7a88a"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2537,7 +2542,12 @@
 "What causes the dry winds in the Sahara?",
 "What material is used to build a taxi rank?",
 "What does the Polar Express hold for the fastest train journey distance?",
-"What country uses dollar stamps?"
+"What country uses dollar stamps?",
+"What type of cinema is Cineplex?",
+"What shape is a billiard ball's surface?",
+"What did the Incas call the Inca Trail?",
+"What did Chedi Apsokhum temples represent?",
+"What does Mount Kilimanjaro's peak consist of?"
 ],
 "answers": [
 "picasso",
@@ -3797,7 +3807,12 @@
 "desert breezes",
 "concrete",
 "600 miles",
-"united states"
+"united states",
+"megaplex",
+"sphere",
+"sacred way",
+"power and royalty",
+"igneous rock"
 ],
 "subjects": [
 "cubism",
@@ -5057,17 +5072,22 @@
 "monotone sky",
 "taxi rank",
 "polar express",
-"dollar stamp"
+"dollar stamp",
+"cineplex",
+"billiards physics",
+"inca trail",
+"chedi apsokhum",
+"mount kilimanjaro"
 ],
 "subtopics": {
-"World History": 34,
+"World History": 35,
 "Business and Trade": 1,
 "Art and Painting": 35,
-"Mathematics": 139,
+"Mathematics": 140,
 "Languages and Alphabets": 47,
 "Sports and Olympics": 70,
 "Chemistry": 23,
-"Oceans, Rivers and Mountains": 35,
+"Oceans, Rivers and Mountains": 36,
 "Plants and Trees": 47,
 "Transport and Vehicles": 47,
 "Currencies and Flags": 35,
@@ -5077,7 +5097,7 @@
 "World Records": 70,
 "Weather and Climate": 47,
 "Music": 35,
-"Architecture and Landmarks": 46,
+"Architecture and Landmarks": 47,
 "Animals and Wildlife": 46,
 "Human Body": 23,
 "Technology and Computers": 47,
@@ -5086,22 +5106,22 @@
 "Literature and Authors": 35,
 "Mythology": 46,
 "Countries and Capitals": 35,
-"Movies and Cinema (general)": 34,
+"Movies and Cinema (general)": 35,
 "Ancient Civilizations": 35,
 "Space and Astronomy": 24,
 "Physics": 24,
 "Biology": 23
 },
 "cats": {
-"History": 139,
+"History": 140,
 "Finance": 1,
-"Pop Culture": 139,
-"Math": 139,
+"Pop Culture": 140,
+"Math": 140,
 "Food & Culture": 140,
 "Sports": 140,
 "Science": 140,
-"Geography": 140,
+"Geography": 141,
 "Nature": 140,
-"Technology": 140
+"Technology": 141
 }
 }
