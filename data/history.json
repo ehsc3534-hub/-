@@ -1287,7 +1287,12 @@
 "80adc1dbf820725797a0824bfcfa5ef2f690dec7",
 "9e1464f0e71cbd2f66e6756d28077c9849eac43b",
 "dbe61bdb3660834bb795a121e1a8b6779d419aa9",
-"8b3accf34c15de3c08a3305b03b4ce4c001dcb5c"
+"8b3accf34c15de3c08a3305b03b4ce4c001dcb5c",
+"12337d8ac0eef5fc153c813441afa056075826a8",
+"6fa2acf8d64721308a779f9fd17da9fcb034232a",
+"804a120a657b1913b7f3d7b17f9b439d1ac61923",
+"345011f59b041ebba2563774175877bec3bba01a",
+"2c07cf5d8946f20406a3881d3afee3d2f9ac3194"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2577,7 +2582,12 @@
 "Which note is used in the first bar of Darth Vader's theme?",
 "What tree is over 4,000 years old?",
 "What ancient symbol is represented by a 'U' in modern Nordic languages?",
-"What does a 3-4-5 right triangle's hypotenuse squared equal?"
+"What does a 3-4-5 right triangle's hypotenuse squared equal?",
+"What does the Xuanyuan Liuxiang symbolize in the Forbidden City?",
+"What property do Fermat points share with the centroid?",
+"What formation is Uluru?",
+"Which cult classic features a giant lobster mascot?",
+"What did eunuchs do in ancient China?"
 ],
 "answers": [
 "picasso",
@@ -3857,7 +3867,12 @@
 "a",
 "yew tree",
 "s",
-"25"
+"25",
+"compass",
+"orthocenter",
+"rocky outcrop",
+"jurassic hooker",
+"serve the emperor"
 ],
 "subjects": [
 "cubism",
@@ -5137,13 +5152,18 @@
 "darth vaders theme",
 "worlds oldest tree",
 "old norse runes",
-"newtons apple"
+"newtons apple",
+"forbidden city",
+"fermat points",
+"uluru",
+"cult movies",
+"eunuchs"
 ],
 "subtopics": {
 "World History": 36,
 "Business and Trade": 1,
 "Art and Painting": 35,
-"Mathematics": 142,
+"Mathematics": 143,
 "Languages and Alphabets": 48,
 "Sports and Olympics": 71,
 "Chemistry": 23,
@@ -5157,31 +5177,31 @@
 "World Records": 71,
 "Weather and Climate": 47,
 "Music": 36,
-"Architecture and Landmarks": 47,
+"Architecture and Landmarks": 48,
 "Animals and Wildlife": 48,
 "Human Body": 24,
 "Technology and Computers": 47,
 "Famous Scientists": 36,
-"World Geography": 35,
+"World Geography": 36,
 "Literature and Authors": 36,
 "Mythology": 47,
 "Countries and Capitals": 36,
-"Movies and Cinema (general)": 35,
-"Ancient Civilizations": 35,
+"Movies and Cinema (general)": 36,
+"Ancient Civilizations": 36,
 "Space and Astronomy": 24,
 "Physics": 24,
 "Biology": 24
 },
 "cats": {
-"History": 142,
+"History": 143,
 "Finance": 1,
-"Pop Culture": 142,
-"Math": 142,
+"Pop Culture": 143,
+"Math": 143,
 "Food & Culture": 142,
 "Sports": 142,
 "Science": 142,
-"Geography": 142,
+"Geography": 143,
 "Nature": 142,
-"Technology": 141
+"Technology": 142
 }
 }
