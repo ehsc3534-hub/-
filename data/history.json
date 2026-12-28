@@ -1302,7 +1302,12 @@
 "955380335efa8793fd714108c4b41eccbb20a13e",
 "059ced1b282cb01b3d339a0db7f95ea6e462070a",
 "2f5113b92b0fd845ed1d4932bf71f95eb40d6ff4",
-"d07c1e6d9f2541c1f5aebb5261e4969f8faa61cf"
+"d07c1e6d9f2541c1f5aebb5261e4969f8faa61cf",
+"c1ce022a3f204f97c820ed2c725a25c5b75a3823",
+"9d9f2435f9055afaee5e242e0d939aef38b55af0",
+"c94114dbe8f7a8771e6cfda7e59e125e544c621c",
+"383b368d603780f0c321d9a5aa40f8ca0f23099d",
+"73738c3f090705239e7fb4b7f687272cca27c137"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2607,7 +2612,12 @@
 "What does a trolley bus use to generate power?",
 "What did Cassini discover during its mission?",
 "What mythological creature wore the Gorgon's Unseeing Cap to protect against what?",
-"What does mercury cause in the human body?"
+"What does mercury cause in the human body?",
+"What type of flower is camellia related to?",
+"What distance can an Australian kangaroo jump?",
+"What hieroglyph symbolizes the pharaoh?",
+"What did the peseta coin replace in Spain?",
+"Who invented the first practical crayon?"
 ],
 "answers": [
 "picasso",
@@ -3902,7 +3912,12 @@
 "electricity",
 "rings of saturn",
 "serpent",
-"poisoning"
+"poisoning",
+"camellia flower",
+"10 meters",
+"ph",
+"euros",
+"nicolaibas fabri"
 ],
 "subjects": [
 "cubism",
@@ -5197,24 +5212,29 @@
 "trolley bus",
 "cassini mission",
 "gorgons unseeing cap",
-"mercury poisoning"
+"mercury poisoning",
+"camellia",
+"australian kangaroo jump",
+"egyptian hieroglyph",
+"peseta coin",
+"crayon"
 ],
 "subtopics": {
 "World History": 36,
 "Business and Trade": 1,
-"Art and Painting": 35,
+"Art and Painting": 36,
 "Mathematics": 144,
 "Languages and Alphabets": 48,
 "Sports and Olympics": 72,
 "Chemistry": 24,
 "Oceans, Rivers and Mountains": 36,
-"Plants and Trees": 47,
+"Plants and Trees": 48,
 "Transport and Vehicles": 48,
-"Currencies and Flags": 35,
+"Currencies and Flags": 36,
 "Everyday Science": 24,
-"Famous Inventions": 36,
+"Famous Inventions": 37,
 "Food and Drinks": 48,
-"World Records": 71,
+"World Records": 72,
 "Weather and Climate": 48,
 "Music": 36,
 "Architecture and Landmarks": 48,
@@ -5233,15 +5253,15 @@
 "Biology": 24
 },
 "cats": {
-"History": 144,
+"History": 145,
 "Finance": 1,
-"Pop Culture": 143,
+"Pop Culture": 144,
 "Math": 144,
 "Food & Culture": 144,
-"Sports": 143,
+"Sports": 144,
 "Science": 144,
-"Geography": 143,
-"Nature": 143,
+"Geography": 144,
+"Nature": 144,
 "Technology": 144
 }
 }
