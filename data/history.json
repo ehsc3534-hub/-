@@ -1297,7 +1297,12 @@
 "d0ad69d17c4ed1feed36d0e2c13b97b8e3c925f5",
 "85d41b17d66f410fc09013bca0cddcb5ca76adb6",
 "ff27578d9fd4101319111e49526d166e2cfa1d19",
-"ce208a1bad5c6cef55618e1ab41d0c1f1edc8ef0"
+"ce208a1bad5c6cef55618e1ab41d0c1f1edc8ef0",
+"6e7d803dcafc0452be0203792ebdbd7dfcb27b89",
+"955380335efa8793fd714108c4b41eccbb20a13e",
+"059ced1b282cb01b3d339a0db7f95ea6e462070a",
+"2f5113b92b0fd845ed1d4932bf71f95eb40d6ff4",
+"d07c1e6d9f2541c1f5aebb5261e4969f8faa61cf"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2597,7 +2602,12 @@
 "What type of aircraft are fighter jets?",
 "What sweet treat is traditionally made by a pâtissier?",
 "What causes the rain shadow effect on mountainous areas?",
-"What does Bitcoin mining require?"
+"What does Bitcoin mining require?",
+"What shape is a circle divided into by Pi?",
+"What does a trolley bus use to generate power?",
+"What did Cassini discover during its mission?",
+"What mythological creature wore the Gorgon's Unseeing Cap to protect against what?",
+"What does mercury cause in the human body?"
 ],
 "answers": [
 "picasso",
@@ -3887,7 +3897,12 @@
 "airplanes",
 "cupcake",
 "cooler temperatures",
-"computing power"
+"computing power",
+"sector",
+"electricity",
+"rings of saturn",
+"serpent",
+"poisoning"
 ],
 "subjects": [
 "cubism",
@@ -5177,22 +5192,27 @@
 "pilots",
 "ptissier",
 "rain shadow effect",
-"bitcoin mining"
+"bitcoin mining",
+"pi",
+"trolley bus",
+"cassini mission",
+"gorgons unseeing cap",
+"mercury poisoning"
 ],
 "subtopics": {
 "World History": 36,
 "Business and Trade": 1,
 "Art and Painting": 35,
-"Mathematics": 143,
+"Mathematics": 144,
 "Languages and Alphabets": 48,
 "Sports and Olympics": 72,
-"Chemistry": 23,
+"Chemistry": 24,
 "Oceans, Rivers and Mountains": 36,
 "Plants and Trees": 47,
-"Transport and Vehicles": 47,
+"Transport and Vehicles": 48,
 "Currencies and Flags": 35,
 "Everyday Science": 24,
-"Famous Inventions": 35,
+"Famous Inventions": 36,
 "Food and Drinks": 48,
 "World Records": 71,
 "Weather and Climate": 48,
@@ -5204,7 +5224,7 @@
 "Famous Scientists": 36,
 "World Geography": 36,
 "Literature and Authors": 36,
-"Mythology": 47,
+"Mythology": 48,
 "Countries and Capitals": 36,
 "Movies and Cinema (general)": 36,
 "Ancient Civilizations": 36,
@@ -5213,15 +5233,15 @@
 "Biology": 24
 },
 "cats": {
-"History": 143,
+"History": 144,
 "Finance": 1,
 "Pop Culture": 143,
-"Math": 143,
-"Food & Culture": 143,
+"Math": 144,
+"Food & Culture": 144,
 "Sports": 143,
-"Science": 143,
+"Science": 144,
 "Geography": 143,
 "Nature": 143,
-"Technology": 143
+"Technology": 144
 }
 }
