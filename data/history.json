@@ -1312,7 +1312,12 @@
 "b9c58e56d8f43c3c4558db8f42117e0f7902d5e7",
 "dfd15dcebbb5e638ca49e1fcf83917dfa6bbdcf5",
 "6e080ec23bd3131cfcfe23411d74805eef4503f9",
-"a8842b6ffe7864d4945f6c6257913e7c1c4dc842"
+"a8842b6ffe7864d4945f6c6257913e7c1c4dc842",
+"75b7a6c4005ad2e3d45de8e27aa82251547ead39",
+"4b8b0e7d1875b7fdf852f7fe304747367bcdab44",
+"b84b1632fe6d372a841477ca5b96daa466c75b6b",
+"a179d1c5b06fb3f6e2022ef38e48b53530605d5b",
+"e09879f8b032a12a15bd69b031b8ac69fe4fc064"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2627,7 +2632,12 @@
 "What is the origin of Indian tabla music?",
 "What plant uses its roots to absorb water during drought?",
 "What do entangled particles remain connected despite distance?",
-"What mathematical concept did Tagore contribute to?"
+"What mathematical concept did Tagore contribute to?",
+"What does a lobster roll contain primarily?",
+"What do horses do when they clear a jump in jumping?",
+"How many columns are in the dome of St. Peter's Basilica?",
+"Who led the Warsaw Pact during the Cold War?",
+"What shape is a fire hydrant nozzle designed to spray water?"
 ],
 "answers": [
 "picasso",
@@ -3932,7 +3942,12 @@
 "north india",
 "cactus",
 "quantum entanglement",
-"calculus"
+"calculus",
+"crustacean meat",
+"take off",
+"88",
+"moscow",
+"cone"
 ],
 "subjects": [
 "cubism",
@@ -5237,27 +5252,32 @@
 "indian tabla",
 "green thumb",
 "quantum teleportation",
-"rabindranath tagore"
+"rabindranath tagore",
+"lobster roll",
+"equestrian jumping",
+"st peters basilica",
+"cold war",
+"fire hydrant"
 ],
 "subtopics": {
-"World History": 36,
+"World History": 37,
 "Business and Trade": 1,
 "Art and Painting": 36,
 "Mathematics": 145,
 "Languages and Alphabets": 48,
-"Sports and Olympics": 72,
+"Sports and Olympics": 73,
 "Chemistry": 24,
 "Oceans, Rivers and Mountains": 37,
 "Plants and Trees": 49,
 "Transport and Vehicles": 48,
 "Currencies and Flags": 36,
-"Everyday Science": 24,
+"Everyday Science": 25,
 "Famous Inventions": 37,
-"Food and Drinks": 48,
+"Food and Drinks": 49,
 "World Records": 72,
 "Weather and Climate": 48,
 "Music": 37,
-"Architecture and Landmarks": 48,
+"Architecture and Landmarks": 49,
 "Animals and Wildlife": 48,
 "Human Body": 24,
 "Technology and Computers": 48,
@@ -5273,15 +5293,15 @@
 "Biology": 24
 },
 "cats": {
-"History": 145,
+"History": 146,
 "Finance": 1,
 "Pop Culture": 145,
 "Math": 145,
-"Food & Culture": 144,
-"Sports": 144,
-"Science": 145,
+"Food & Culture": 145,
+"Sports": 145,
+"Science": 146,
 "Geography": 145,
 "Nature": 145,
-"Technology": 144
+"Technology": 145
 }
 }
