@@ -1292,7 +1292,12 @@
 "6fa2acf8d64721308a779f9fd17da9fcb034232a",
 "804a120a657b1913b7f3d7b17f9b439d1ac61923",
 "345011f59b041ebba2563774175877bec3bba01a",
-"2c07cf5d8946f20406a3881d3afee3d2f9ac3194"
+"2c07cf5d8946f20406a3881d3afee3d2f9ac3194",
+"ddddbcd9585e3760197de17b676130c3433200cb",
+"d0ad69d17c4ed1feed36d0e2c13b97b8e3c925f5",
+"85d41b17d66f410fc09013bca0cddcb5ca76adb6",
+"ff27578d9fd4101319111e49526d166e2cfa1d19",
+"ce208a1bad5c6cef55618e1ab41d0c1f1edc8ef0"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2587,7 +2592,12 @@
 "What property do Fermat points share with the centroid?",
 "What formation is Uluru?",
 "Which cult classic features a giant lobster mascot?",
-"What did eunuchs do in ancient China?"
+"What did eunuchs do in ancient China?",
+"What event is held at Athens Aquatics Center?",
+"What type of aircraft are fighter jets?",
+"What sweet treat is traditionally made by a pâtissier?",
+"What causes the rain shadow effect on mountainous areas?",
+"What does Bitcoin mining require?"
 ],
 "answers": [
 "picasso",
@@ -3872,7 +3882,12 @@
 "orthocenter",
 "rocky outcrop",
 "jurassic hooker",
-"serve the emperor"
+"serve the emperor",
+"swimming competitions",
+"airplanes",
+"cupcake",
+"cooler temperatures",
+"computing power"
 ],
 "subjects": [
 "cubism",
@@ -5157,7 +5172,12 @@
 "fermat points",
 "uluru",
 "cult movies",
-"eunuchs"
+"eunuchs",
+"athens aquatics",
+"pilots",
+"ptissier",
+"rain shadow effect",
+"bitcoin mining"
 ],
 "subtopics": {
 "World History": 36,
@@ -5165,22 +5185,22 @@
 "Art and Painting": 35,
 "Mathematics": 143,
 "Languages and Alphabets": 48,
-"Sports and Olympics": 71,
+"Sports and Olympics": 72,
 "Chemistry": 23,
 "Oceans, Rivers and Mountains": 36,
 "Plants and Trees": 47,
 "Transport and Vehicles": 47,
 "Currencies and Flags": 35,
-"Everyday Science": 23,
+"Everyday Science": 24,
 "Famous Inventions": 35,
-"Food and Drinks": 47,
+"Food and Drinks": 48,
 "World Records": 71,
-"Weather and Climate": 47,
+"Weather and Climate": 48,
 "Music": 36,
 "Architecture and Landmarks": 48,
 "Animals and Wildlife": 48,
 "Human Body": 24,
-"Technology and Computers": 47,
+"Technology and Computers": 48,
 "Famous Scientists": 36,
 "World Geography": 36,
 "Literature and Authors": 36,
@@ -5197,11 +5217,11 @@
 "Finance": 1,
 "Pop Culture": 143,
 "Math": 143,
-"Food & Culture": 142,
-"Sports": 142,
-"Science": 142,
+"Food & Culture": 143,
+"Sports": 143,
+"Science": 143,
 "Geography": 143,
-"Nature": 142,
-"Technology": 142
+"Nature": 143,
+"Technology": 143
 }
 }
