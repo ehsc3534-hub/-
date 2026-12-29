@@ -1327,7 +1327,12 @@
 "f4d1d07e698d1e2660b3f3e8796355bedd765f11",
 "f96238a75552bfddd9320272ae8293a4224fb354",
 "31ed8d42344a1ceafa7027478183228d9c2391a9",
-"d8190b3822643c9911a408d18dfe1871155f8cac"
+"d8190b3822643c9911a408d18dfe1871155f8cac",
+"588f5d71eecd68c9fe93037b9be878b64811c8c8",
+"d149edc44fa351044f0eee7a96b47d515ffe2b85",
+"76de2c7d5c35bef9eed413492dba22a47638e6bf",
+"a0c696eb1b5615d9b7770267fcfb5fb86b1fe3e6",
+"76bb8f84534785eefe4f68c9f218fdeaecf8c879"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2657,7 +2662,12 @@
 "What does dy/dx represent in differential equations?",
 "What does the crown bill fly?",
 "What did Odysseus use to outsmart the Cyclops?",
-"Which jet engine produces the most thrust?"
+"Which jet engine produces the most thrust?",
+"Who wrote 'The Tell-Tale Heart'?",
+"What is the main mineral in ancient Chinese jade?",
+"What causes mineralization in rocks?",
+"What is the name of the field where Polo games are played?",
+"What causes icebergs to break off?"
 ],
 "answers": [
 "picasso",
@@ -3977,7 +3987,12 @@
 "rate of change",
 "pine tree",
 "pillowtalk",
-"rollsroyce olympus"
+"rollsroyce olympus",
+"horace walpole",
+"mineral jadeite",
+"water movement",
+"polo field",
+"calving"
 ],
 "subjects": [
 "cubism",
@@ -5297,7 +5312,12 @@
 "differential equations",
 "crown bill",
 "odysseus sea",
-"jet engine"
+"jet engine",
+"enigmatic ghost story",
+"ancient chinese jade",
+"mineralization",
+"polo field",
+"iceberg calving"
 ],
 "subtopics": {
 "World History": 37,
@@ -5305,8 +5325,8 @@
 "Art and Painting": 37,
 "Mathematics": 146,
 "Languages and Alphabets": 49,
-"Sports and Olympics": 73,
-"Chemistry": 24,
+"Sports and Olympics": 74,
+"Chemistry": 25,
 "Oceans, Rivers and Mountains": 37,
 "Plants and Trees": 49,
 "Transport and Vehicles": 49,
@@ -5315,7 +5335,7 @@
 "Famous Inventions": 37,
 "Food and Drinks": 49,
 "World Records": 73,
-"Weather and Climate": 48,
+"Weather and Climate": 49,
 "Music": 37,
 "Architecture and Landmarks": 49,
 "Animals and Wildlife": 49,
@@ -5323,25 +5343,25 @@
 "Technology and Computers": 49,
 "Famous Scientists": 36,
 "World Geography": 37,
-"Literature and Authors": 36,
+"Literature and Authors": 37,
 "Mythology": 49,
 "Countries and Capitals": 36,
 "Movies and Cinema (general)": 36,
-"Ancient Civilizations": 36,
+"Ancient Civilizations": 37,
 "Space and Astronomy": 24,
 "Physics": 25,
 "Biology": 24
 },
 "cats": {
-"History": 146,
+"History": 147,
 "Finance": 1,
-"Pop Culture": 146,
+"Pop Culture": 147,
 "Math": 146,
 "Food & Culture": 147,
-"Sports": 146,
-"Science": 146,
+"Sports": 147,
+"Science": 147,
 "Geography": 147,
-"Nature": 146,
+"Nature": 147,
 "Technology": 147
 }
 }
