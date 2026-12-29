@@ -1332,7 +1332,12 @@
 "d149edc44fa351044f0eee7a96b47d515ffe2b85",
 "76de2c7d5c35bef9eed413492dba22a47638e6bf",
 "a0c696eb1b5615d9b7770267fcfb5fb86b1fe3e6",
-"76bb8f84534785eefe4f68c9f218fdeaecf8c879"
+"76bb8f84534785eefe4f68c9f218fdeaecf8c879",
+"87fa78a47020374bcb1477e247a53eba811ad8fc",
+"8f5553eacd079fc8ccfc5e16019bd727e88bff6c",
+"f0aca709c02f9d098cb53b1168aa27211a17734c",
+"d4289c1aeacd2f5c0b7c5f713a3e7d913eb88cc8",
+"e80fc5c0b9b98b63a8dc8406f03bbb8b6aac8de4"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2667,7 +2672,12 @@
 "What is the main mineral in ancient Chinese jade?",
 "What causes mineralization in rocks?",
 "What is the name of the field where Polo games are played?",
-"What causes icebergs to break off?"
+"What causes icebergs to break off?",
+"What does a circle represent in Euclidean geometry?",
+"What causes nerve damage?",
+"What did the shaman drum used by the Ainu people measure?",
+"What did Odin sacrifice to the Jotuns for his beard?",
+"What do manta rays use to filter food from the water?"
 ],
 "answers": [
 "picasso",
@@ -3992,7 +4002,12 @@
 "mineral jadeite",
 "water movement",
 "polo field",
-"calving"
+"calving",
+"pi",
+"injury",
+"temperatures",
+"an eye",
+"bristletooth"
 ],
 "subjects": [
 "cubism",
@@ -5317,13 +5332,18 @@
 "ancient chinese jade",
 "mineralization",
 "polo field",
-"iceberg calving"
+"iceberg calving",
+"newtons theory",
+"nerve damage",
+"shamans drum",
+"odins beard",
+"manta ray"
 ],
 "subtopics": {
 "World History": 37,
 "Business and Trade": 1,
 "Art and Painting": 37,
-"Mathematics": 146,
+"Mathematics": 147,
 "Languages and Alphabets": 49,
 "Sports and Olympics": 74,
 "Chemistry": 25,
@@ -5334,17 +5354,17 @@
 "Everyday Science": 25,
 "Famous Inventions": 37,
 "Food and Drinks": 49,
-"World Records": 73,
+"World Records": 74,
 "Weather and Climate": 49,
 "Music": 37,
 "Architecture and Landmarks": 49,
-"Animals and Wildlife": 49,
-"Human Body": 24,
+"Animals and Wildlife": 50,
+"Human Body": 25,
 "Technology and Computers": 49,
 "Famous Scientists": 36,
 "World Geography": 37,
 "Literature and Authors": 37,
-"Mythology": 49,
+"Mythology": 50,
 "Countries and Capitals": 36,
 "Movies and Cinema (general)": 36,
 "Ancient Civilizations": 37,
@@ -5356,12 +5376,12 @@
 "History": 147,
 "Finance": 1,
 "Pop Culture": 147,
-"Math": 146,
-"Food & Culture": 147,
-"Sports": 147,
-"Science": 147,
+"Math": 147,
+"Food & Culture": 148,
+"Sports": 148,
+"Science": 148,
 "Geography": 147,
-"Nature": 147,
+"Nature": 148,
 "Technology": 147
 }
 }
