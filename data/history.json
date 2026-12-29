@@ -1337,7 +1337,12 @@
 "8f5553eacd079fc8ccfc5e16019bd727e88bff6c",
 "f0aca709c02f9d098cb53b1168aa27211a17734c",
 "d4289c1aeacd2f5c0b7c5f713a3e7d913eb88cc8",
-"e80fc5c0b9b98b63a8dc8406f03bbb8b6aac8de4"
+"e80fc5c0b9b98b63a8dc8406f03bbb8b6aac8de4",
+"4818e593c0eb93b97a8b84509a13ad0049f9ab49",
+"dbb6f9933c11c52419078da718c9b6c31eb4a4d4",
+"7fb7fe627600cc7922e99baeaefb6506d36722fe",
+"7f39f3955d33dfe3f52972bb638756beb6ac93f8",
+"45acbac3bdae4a3e1b8d1d809b55d05bbd4b84e4"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2677,7 +2682,12 @@
 "What causes nerve damage?",
 "What did the shaman drum used by the Ainu people measure?",
 "What did Odin sacrifice to the Jotuns for his beard?",
-"What do manta rays use to filter food from the water?"
+"What do manta rays use to filter food from the water?",
+"What does China silk primarily contain?",
+"What does an IoT sensor do when it measures temperature?",
+"What property does Cantor's diagonal have?",
+"What does a zoom lens do?",
+"What was the name of Marie Curie's daughter?"
 ],
 "answers": [
 "picasso",
@@ -4007,7 +4017,12 @@
 "injury",
 "temperatures",
 "an eye",
-"bristletooth"
+"bristletooth",
+"silk protein",
+"reads data",
+"uniqueness",
+"magnifies",
+"ve"
 ],
 "subjects": [
 "cubism",
@@ -5337,13 +5352,18 @@
 "nerve damage",
 "shamans drum",
 "odins beard",
-"manta ray"
+"manta ray",
+"china silk",
+"iot sensor",
+"cantors diagonal",
+"cinematic technique",
+"marie curie daughter"
 ],
 "subtopics": {
 "World History": 37,
 "Business and Trade": 1,
 "Art and Painting": 37,
-"Mathematics": 147,
+"Mathematics": 148,
 "Languages and Alphabets": 49,
 "Sports and Olympics": 74,
 "Chemistry": 25,
@@ -5360,28 +5380,28 @@
 "Architecture and Landmarks": 49,
 "Animals and Wildlife": 50,
 "Human Body": 25,
-"Technology and Computers": 49,
-"Famous Scientists": 36,
+"Technology and Computers": 50,
+"Famous Scientists": 37,
 "World Geography": 37,
 "Literature and Authors": 37,
 "Mythology": 50,
-"Countries and Capitals": 36,
-"Movies and Cinema (general)": 36,
+"Countries and Capitals": 37,
+"Movies and Cinema (general)": 37,
 "Ancient Civilizations": 37,
 "Space and Astronomy": 24,
 "Physics": 25,
 "Biology": 24
 },
 "cats": {
-"History": 147,
+"History": 148,
 "Finance": 1,
-"Pop Culture": 147,
-"Math": 147,
+"Pop Culture": 148,
+"Math": 148,
 "Food & Culture": 148,
 "Sports": 148,
 "Science": 148,
-"Geography": 147,
+"Geography": 148,
 "Nature": 148,
-"Technology": 147
+"Technology": 148
 }
 }
