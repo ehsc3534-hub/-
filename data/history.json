@@ -1322,7 +1322,12 @@
 "74beca0555a2177659949643f43af7fddaf4a6f3",
 "d403035107fc3b4dbee42d728d6c7f83f33ef2e1",
 "641c9a4367701541ef3b5ee862d2088e0a7c281b",
-"deab3433c02a3ad464c93e77d086e3614a73b69a"
+"deab3433c02a3ad464c93e77d086e3614a73b69a",
+"e0374adbe902d2a0100cc485255ccbd87eda3a22",
+"f4d1d07e698d1e2660b3f3e8796355bedd765f11",
+"f96238a75552bfddd9320272ae8293a4224fb354",
+"31ed8d42344a1ceafa7027478183228d9c2391a9",
+"d8190b3822643c9911a408d18dfe1871155f8cac"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2647,7 +2652,12 @@
 "What Chinese zodiac animal follows the Rat?",
 "What does a web server do?",
 "What do great white sharks do in the Great White Migration?",
-"What animal is endemic to the Galápagos Islands?"
+"What animal is endemic to the Galápagos Islands?",
+"Who painted 'The Persistence of Memory'?",
+"What does dy/dx represent in differential equations?",
+"What does the crown bill fly?",
+"What did Odysseus use to outsmart the Cyclops?",
+"Which jet engine produces the most thrust?"
 ],
 "answers": [
 "picasso",
@@ -3962,7 +3972,12 @@
 "rabbit",
 "serves web pages",
 "migrate",
-"galpagos penguin"
+"galpagos penguin",
+"salvador dal",
+"rate of change",
+"pine tree",
+"pillowtalk",
+"rollsroyce olympus"
 ],
 "subjects": [
 "cubism",
@@ -5277,20 +5292,25 @@
 "chinese zodiac",
 "web server",
 "great white migration",
-"galpagos islands"
+"galpagos islands",
+"surrealism art",
+"differential equations",
+"crown bill",
+"odysseus sea",
+"jet engine"
 ],
 "subtopics": {
 "World History": 37,
 "Business and Trade": 1,
-"Art and Painting": 36,
-"Mathematics": 145,
+"Art and Painting": 37,
+"Mathematics": 146,
 "Languages and Alphabets": 49,
 "Sports and Olympics": 73,
 "Chemistry": 24,
 "Oceans, Rivers and Mountains": 37,
 "Plants and Trees": 49,
-"Transport and Vehicles": 48,
-"Currencies and Flags": 36,
+"Transport and Vehicles": 49,
+"Currencies and Flags": 37,
 "Everyday Science": 25,
 "Famous Inventions": 37,
 "Food and Drinks": 49,
@@ -5304,7 +5324,7 @@
 "Famous Scientists": 36,
 "World Geography": 37,
 "Literature and Authors": 36,
-"Mythology": 48,
+"Mythology": 49,
 "Countries and Capitals": 36,
 "Movies and Cinema (general)": 36,
 "Ancient Civilizations": 36,
@@ -5315,13 +5335,13 @@
 "cats": {
 "History": 146,
 "Finance": 1,
-"Pop Culture": 145,
-"Math": 145,
-"Food & Culture": 146,
+"Pop Culture": 146,
+"Math": 146,
+"Food & Culture": 147,
 "Sports": 146,
 "Science": 146,
-"Geography": 146,
+"Geography": 147,
 "Nature": 146,
-"Technology": 146
+"Technology": 147
 }
 }
