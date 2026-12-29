@@ -1317,7 +1317,12 @@
 "4b8b0e7d1875b7fdf852f7fe304747367bcdab44",
 "b84b1632fe6d372a841477ca5b96daa466c75b6b",
 "a179d1c5b06fb3f6e2022ef38e48b53530605d5b",
-"e09879f8b032a12a15bd69b031b8ac69fe4fc064"
+"e09879f8b032a12a15bd69b031b8ac69fe4fc064",
+"47a791142a5061319b25230b501161c17256df62",
+"74beca0555a2177659949643f43af7fddaf4a6f3",
+"d403035107fc3b4dbee42d728d6c7f83f33ef2e1",
+"641c9a4367701541ef3b5ee862d2088e0a7c281b",
+"deab3433c02a3ad464c93e77d086e3614a73b69a"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2637,7 +2642,12 @@
 "What do horses do when they clear a jump in jumping?",
 "How many columns are in the dome of St. Peter's Basilica?",
 "Who led the Warsaw Pact during the Cold War?",
-"What shape is a fire hydrant nozzle designed to spray water?"
+"What shape is a fire hydrant nozzle designed to spray water?",
+"How many Javan Rhinoceros are thought to exist?",
+"What Chinese zodiac animal follows the Rat?",
+"What does a web server do?",
+"What do great white sharks do in the Great White Migration?",
+"What animal is endemic to the Galápagos Islands?"
 ],
 "answers": [
 "picasso",
@@ -3947,7 +3957,12 @@
 "take off",
 "88",
 "moscow",
-"cone"
+"cone",
+"fewer than 88",
+"rabbit",
+"serves web pages",
+"migrate",
+"galpagos penguin"
 ],
 "subjects": [
 "cubism",
@@ -5257,14 +5272,19 @@
 "equestrian jumping",
 "st peters basilica",
 "cold war",
-"fire hydrant"
+"fire hydrant",
+"javan rhinoceros",
+"chinese zodiac",
+"web server",
+"great white migration",
+"galpagos islands"
 ],
 "subtopics": {
 "World History": 37,
 "Business and Trade": 1,
 "Art and Painting": 36,
 "Mathematics": 145,
-"Languages and Alphabets": 48,
+"Languages and Alphabets": 49,
 "Sports and Olympics": 73,
 "Chemistry": 24,
 "Oceans, Rivers and Mountains": 37,
@@ -5274,15 +5294,15 @@
 "Everyday Science": 25,
 "Famous Inventions": 37,
 "Food and Drinks": 49,
-"World Records": 72,
+"World Records": 73,
 "Weather and Climate": 48,
 "Music": 37,
 "Architecture and Landmarks": 49,
-"Animals and Wildlife": 48,
+"Animals and Wildlife": 49,
 "Human Body": 24,
-"Technology and Computers": 48,
+"Technology and Computers": 49,
 "Famous Scientists": 36,
-"World Geography": 36,
+"World Geography": 37,
 "Literature and Authors": 36,
 "Mythology": 48,
 "Countries and Capitals": 36,
@@ -5297,11 +5317,11 @@
 "Finance": 1,
 "Pop Culture": 145,
 "Math": 145,
-"Food & Culture": 145,
-"Sports": 145,
+"Food & Culture": 146,
+"Sports": 146,
 "Science": 146,
-"Geography": 145,
-"Nature": 145,
-"Technology": 145
+"Geography": 146,
+"Nature": 146,
+"Technology": 146
 }
 }
