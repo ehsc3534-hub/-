@@ -1342,7 +1342,12 @@
 "dbb6f9933c11c52419078da718c9b6c31eb4a4d4",
 "7fb7fe627600cc7922e99baeaefb6506d36722fe",
 "7f39f3955d33dfe3f52972bb638756beb6ac93f8",
-"45acbac3bdae4a3e1b8d1d809b55d05bbd4b84e4"
+"45acbac3bdae4a3e1b8d1d809b55d05bbd4b84e4",
+"f17ccd27230efc8175f1a0c7ed7720e33a21f188",
+"802b83027d0572876fa5f138410b7cb708836669",
+"05a508bc4b7d7c9a7d1506086c36c74c88625354",
+"2e2f11a0282f9970174143d980dbff7e4b914610",
+"7808e95e3a7c39468de68e6d59c410c1a1502f73"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2687,7 +2692,12 @@
 "What does an IoT sensor do when it measures temperature?",
 "What property does Cantor's diagonal have?",
 "What does a zoom lens do?",
-"What was the name of Marie Curie's daughter?"
+"What was the name of Marie Curie's daughter?",
+"Who invented the telephone?",
+"What does butterfly eye pattern resemble?",
+"What creates the narrow valleys of Norway Fjords?",
+"How many tiers did the Roman Coliseum have?",
+"What event in Russian Gymnastics did Svetlana Khorkina win?"
 ],
 "answers": [
 "picasso",
@@ -4022,7 +4032,12 @@
 "reads data",
 "uniqueness",
 "magnifies",
-"ve"
+"ve",
+"alexander graham bell",
+"eye spots",
+"glaciers",
+"80",
+"gymnastics olympics"
 ],
 "subjects": [
 "cubism",
@@ -5357,7 +5372,12 @@
 "iot sensor",
 "cantors diagonal",
 "cinematic technique",
-"marie curie daughter"
+"marie curie daughter",
+"telephone",
+"butterfly eye",
+"norway fjords",
+"roman coliseum",
+"russian gymnastics"
 ],
 "subtopics": {
 "World History": 37,
@@ -5365,19 +5385,19 @@
 "Art and Painting": 37,
 "Mathematics": 148,
 "Languages and Alphabets": 49,
-"Sports and Olympics": 74,
+"Sports and Olympics": 75,
 "Chemistry": 25,
-"Oceans, Rivers and Mountains": 37,
+"Oceans, Rivers and Mountains": 38,
 "Plants and Trees": 49,
 "Transport and Vehicles": 49,
 "Currencies and Flags": 37,
 "Everyday Science": 25,
-"Famous Inventions": 37,
+"Famous Inventions": 38,
 "Food and Drinks": 49,
 "World Records": 74,
 "Weather and Climate": 49,
 "Music": 37,
-"Architecture and Landmarks": 49,
+"Architecture and Landmarks": 50,
 "Animals and Wildlife": 50,
 "Human Body": 25,
 "Technology and Computers": 50,
@@ -5390,18 +5410,18 @@
 "Ancient Civilizations": 37,
 "Space and Astronomy": 24,
 "Physics": 25,
-"Biology": 24
+"Biology": 25
 },
 "cats": {
-"History": 148,
+"History": 149,
 "Finance": 1,
 "Pop Culture": 148,
 "Math": 148,
 "Food & Culture": 148,
-"Sports": 148,
-"Science": 148,
-"Geography": 148,
+"Sports": 149,
+"Science": 149,
+"Geography": 149,
 "Nature": 148,
-"Technology": 148
+"Technology": 149
 }
 }
