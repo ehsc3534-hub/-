@@ -1347,7 +1347,12 @@
 "802b83027d0572876fa5f138410b7cb708836669",
 "05a508bc4b7d7c9a7d1506086c36c74c88625354",
 "2e2f11a0282f9970174143d980dbff7e4b914610",
-"7808e95e3a7c39468de68e6d59c410c1a1502f73"
+"7808e95e3a7c39468de68e6d59c410c1a1502f73",
+"1f36b518beaeff2bd338d97a649de6f4a371b35b",
+"4d2f249af12bc6729cd7495864c1a198f7db6927",
+"c650ae8a27f7a289f1d24814892300b0df3cc05f",
+"bae989edb7b7a6a77c3b93454f839e3f795f0215",
+"96abe3cc86343b91d310b21efb3e36ac970b8edc"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2697,7 +2702,12 @@
 "What does butterfly eye pattern resemble?",
 "What creates the narrow valleys of Norway Fjords?",
 "How many tiers did the Roman Coliseum have?",
-"What event in Russian Gymnastics did Svetlana Khorkina win?"
+"What event in Russian Gymnastics did Svetlana Khorkina win?",
+"What type of bread is Panini?",
+"What property of magnets is called Curie point?",
+"What does the eye of a hurricane lack in terms of wind circulation?",
+"What does Cinderella's pumpkin turn into at midnight?",
+"What octopus trick has the longest duration?"
 ],
 "answers": [
 "picasso",
@@ -4037,7 +4047,12 @@
 "eye spots",
 "glaciers",
 "80",
-"gymnastics olympics"
+"gymnastics olympics",
+"garlic bread",
+"curie temperature",
+"doubled",
+"carriage",
+"pumping bloodless arms"
 ],
 "subjects": [
 "cubism",
@@ -5377,13 +5392,18 @@
 "butterfly eye",
 "norway fjords",
 "roman coliseum",
-"russian gymnastics"
+"russian gymnastics",
+"panini bread",
+"curie point",
+"hurricane eye",
+"cinderella pumpkin",
+"octopus trick"
 ],
 "subtopics": {
 "World History": 37,
 "Business and Trade": 1,
 "Art and Painting": 37,
-"Mathematics": 148,
+"Mathematics": 149,
 "Languages and Alphabets": 49,
 "Sports and Olympics": 75,
 "Chemistry": 25,
@@ -5393,9 +5413,9 @@
 "Currencies and Flags": 37,
 "Everyday Science": 25,
 "Famous Inventions": 38,
-"Food and Drinks": 49,
-"World Records": 74,
-"Weather and Climate": 49,
+"Food and Drinks": 50,
+"World Records": 75,
+"Weather and Climate": 50,
 "Music": 37,
 "Architecture and Landmarks": 50,
 "Animals and Wildlife": 50,
@@ -5406,7 +5426,7 @@
 "Literature and Authors": 37,
 "Mythology": 50,
 "Countries and Capitals": 37,
-"Movies and Cinema (general)": 37,
+"Movies and Cinema (general)": 38,
 "Ancient Civilizations": 37,
 "Space and Astronomy": 24,
 "Physics": 25,
@@ -5415,13 +5435,13 @@
 "cats": {
 "History": 149,
 "Finance": 1,
-"Pop Culture": 148,
-"Math": 148,
-"Food & Culture": 148,
-"Sports": 149,
+"Pop Culture": 149,
+"Math": 149,
+"Food & Culture": 149,
+"Sports": 150,
 "Science": 149,
 "Geography": 149,
-"Nature": 148,
+"Nature": 149,
 "Technology": 149
 }
 }
