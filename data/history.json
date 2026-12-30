@@ -1357,7 +1357,12 @@
 "57da68baf5f8ed734f0d9feb2f48bac4a2ca44fb",
 "e613c97dd22c3f29e2bad42b993602cb348aa1b0",
 "bcdd30ed4f627b08b5479127b792fd5a905e5549",
-"9ab4f44f028c6f0385ab1684422c9d89a1b7d362"
+"9ab4f44f028c6f0385ab1684422c9d89a1b7d362",
+"e38d4deda3151a90e3a9fd7ca7da6d4b82a69df2",
+"db92ec9b54214507defa0861ce72e6e6cf62cf12",
+"fd722140af2a19f996f0c6c418e8cad06445c5e5",
+"28f6f346abce972224ae4d55362b23006e7912c2",
+"4a06dc06ddd3913167be8933809fb693cd8dca50"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2717,7 +2722,12 @@
 "What causes submarines to dive?",
 "Which ancient city lies at the center of the Fertile Crescent?",
 "What design feature is associated with Baroque arches?",
-"What causes Jupiter's auroras?"
+"What causes Jupiter's auroras?",
+"What is the maximum number of real solutions for a quadratic equation?",
+"Which Thaana script character is used for the letter 'A'?",
+"What theory did Darwin propose regarding biological evolution?",
+"What do German autobahns primarily use for speed limits?",
+"What do mushrooms need to grow in a forest?"
 ],
 "answers": [
 "picasso",
@@ -4067,7 +4077,12 @@
 "pressure",
 "ur",
 "oblong openings",
-"magnetosphere interaction"
+"magnetosphere interaction",
+"2",
+"aah",
+"natural selection",
+"kmsh",
+"humidity"
 ],
 "subjects": [
 "cubism",
@@ -5417,19 +5432,24 @@
 "submarine dive",
 "fertile crescent",
 "baroque architecture",
-"jupiter aurora"
+"jupiter aurora",
+"quadratic equations",
+"thaana script",
+"charles darwin",
+"autobahn",
+"mushroom forest"
 ],
 "subtopics": {
 "World History": 37,
 "Business and Trade": 1,
 "Art and Painting": 38,
-"Mathematics": 149,
-"Languages and Alphabets": 49,
+"Mathematics": 150,
+"Languages and Alphabets": 50,
 "Sports and Olympics": 75,
 "Chemistry": 25,
 "Oceans, Rivers and Mountains": 38,
-"Plants and Trees": 50,
-"Transport and Vehicles": 50,
+"Plants and Trees": 51,
+"Transport and Vehicles": 51,
 "Currencies and Flags": 37,
 "Everyday Science": 25,
 "Famous Inventions": 38,
@@ -5441,7 +5461,7 @@
 "Animals and Wildlife": 50,
 "Human Body": 25,
 "Technology and Computers": 50,
-"Famous Scientists": 37,
+"Famous Scientists": 38,
 "World Geography": 37,
 "Literature and Authors": 37,
 "Mythology": 50,
@@ -5453,15 +5473,15 @@
 "Biology": 25
 },
 "cats": {
-"History": 149,
+"History": 150,
 "Finance": 1,
 "Pop Culture": 150,
-"Math": 149,
-"Food & Culture": 149,
+"Math": 150,
+"Food & Culture": 150,
 "Sports": 150,
 "Science": 150,
 "Geography": 150,
-"Nature": 150,
-"Technology": 150
+"Nature": 151,
+"Technology": 151
 }
 }
