@@ -1382,7 +1382,12 @@
 "8cc1657fc7fdb5a985a17f5cd91e44a9b0b7b407",
 "82eb7cacb9867bffc42a276c10cc5b2dd555852a",
 "ed129e44a5e269c8272fe412aeea8214f15b06c8",
-"3a833cdd6f4504c7248017da6772bfbe21094013"
+"3a833cdd6f4504c7248017da6772bfbe21094013",
+"b5f3dcf220dfb236068aaef44204e0bda020d5ac",
+"774e248448f3c887d1f0a2ebf1e8e5beac78873b",
+"79637b7c9015a5171f2e962bd70239b77cce688d",
+"bc7e70eb6138f3a53a8f1a0312ebe3166cab508f",
+"62117932c55fff93014627d553e702a4ec32444b"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2767,7 +2772,12 @@
 "What do Antarctic ice caps form from?",
 "What material was Mount Fuji's summit made of in ancient times?",
 "What property of functions does the Laplace transform preserve?",
-"What cupcake record does King Cake hold in New Orleans?"
+"What cupcake record does King Cake hold in New Orleans?",
+"What causes the heat island effect in cities?",
+"What did Incas use charqui for?",
+"Which group of plants grows along the Amazon River?",
+"What does 京 represent in Chinese characters?",
+"Who wrote 'Snow White' in 1812?"
 ],
 "answers": [
 "picasso",
@@ -4142,7 +4152,12 @@
 "water vapor",
 "granite",
 "linearity",
-"pie crust"
+"pie crust",
+"urban heat islands",
+"meat jerky",
+"flowers",
+"capital beijing",
+"diego de la calle"
 ],
 "subjects": [
 "cubism",
@@ -5517,17 +5532,22 @@
 "antarctic ice cap",
 "mount fuji",
 "laplace transform",
-"cupcake"
+"cupcake",
+"heat island",
+"inca charqui",
+"amazon river",
+"mandarin characters",
+"grimm fairy tale"
 ],
 "subtopics": {
 "World History": 38,
 "Business and Trade": 1,
 "Art and Painting": 38,
 "Mathematics": 153,
-"Languages and Alphabets": 50,
+"Languages and Alphabets": 51,
 "Sports and Olympics": 76,
 "Chemistry": 26,
-"Oceans, Rivers and Mountains": 38,
+"Oceans, Rivers and Mountains": 39,
 "Plants and Trees": 51,
 "Transport and Vehicles": 51,
 "Currencies and Flags": 38,
@@ -5535,7 +5555,7 @@
 "Famous Inventions": 38,
 "Food and Drinks": 51,
 "World Records": 77,
-"Weather and Climate": 50,
+"Weather and Climate": 51,
 "Music": 38,
 "Architecture and Landmarks": 51,
 "Animals and Wildlife": 51,
@@ -5543,25 +5563,25 @@
 "Technology and Computers": 51,
 "Famous Scientists": 38,
 "World Geography": 38,
-"Literature and Authors": 38,
+"Literature and Authors": 39,
 "Mythology": 51,
 "Countries and Capitals": 38,
 "Movies and Cinema (general)": 38,
-"Ancient Civilizations": 38,
+"Ancient Civilizations": 39,
 "Space and Astronomy": 25,
 "Physics": 25,
 "Biology": 26
 },
 "cats": {
-"History": 152,
+"History": 153,
 "Finance": 1,
-"Pop Culture": 152,
+"Pop Culture": 153,
 "Math": 153,
-"Food & Culture": 152,
+"Food & Culture": 153,
 "Sports": 153,
 "Science": 153,
-"Geography": 152,
-"Nature": 152,
+"Geography": 153,
+"Nature": 153,
 "Technology": 153
 }
 }
