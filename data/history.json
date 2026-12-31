@@ -1377,7 +1377,12 @@
 "4f5a64281b85834d37d3818d4498eedb6fef510e",
 "771fce97dd40b9591b7b1d0d83967156cedbd42b",
 "4feb551f3a7e95438d5bc4641898cd99e4d8ef5c",
-"b689c95d3443a4052765ae1b8314b050fcce2aaa"
+"b689c95d3443a4052765ae1b8314b050fcce2aaa",
+"2fd6cd8d3973f3f5bdee7a622a2eae22dac0ce92",
+"8cc1657fc7fdb5a985a17f5cd91e44a9b0b7b407",
+"82eb7cacb9867bffc42a276c10cc5b2dd555852a",
+"ed129e44a5e269c8272fe412aeea8214f15b06c8",
+"3a833cdd6f4504c7248017da6772bfbe21094013"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2757,7 +2762,12 @@
 "What component does a breadboard lack?",
 "Who wrote the poem 'Sonnet 116'?",
 "Who is recognized as the 3rd Dalai Lama?",
-"What is the acceleration when force is doubled?"
+"What is the acceleration when force is doubled?",
+"What did Apollo's bolt strike in Greek mythology?",
+"What do Antarctic ice caps form from?",
+"What material was Mount Fuji's summit made of in ancient times?",
+"What property of functions does the Laplace transform preserve?",
+"What cupcake record does King Cake hold in New Orleans?"
 ],
 "answers": [
 "picasso",
@@ -4127,7 +4137,12 @@
 "jumper wires",
 "william shakespeare",
 "sera rinchen",
-"2fm"
+"2fm",
+"trophes",
+"water vapor",
+"granite",
+"linearity",
+"pie crust"
 ],
 "subjects": [
 "cubism",
@@ -5497,13 +5512,18 @@
 "adafruit kits",
 "romeo balcony",
 "tibetan buddha",
-"newtons second law"
+"newtons second law",
+"apollo lightning bolt",
+"antarctic ice cap",
+"mount fuji",
+"laplace transform",
+"cupcake"
 ],
 "subtopics": {
 "World History": 38,
 "Business and Trade": 1,
 "Art and Painting": 38,
-"Mathematics": 152,
+"Mathematics": 153,
 "Languages and Alphabets": 50,
 "Sports and Olympics": 76,
 "Chemistry": 26,
@@ -5514,34 +5534,34 @@
 "Everyday Science": 25,
 "Famous Inventions": 38,
 "Food and Drinks": 51,
-"World Records": 76,
+"World Records": 77,
 "Weather and Climate": 50,
 "Music": 38,
-"Architecture and Landmarks": 50,
+"Architecture and Landmarks": 51,
 "Animals and Wildlife": 51,
 "Human Body": 26,
 "Technology and Computers": 51,
 "Famous Scientists": 38,
 "World Geography": 38,
 "Literature and Authors": 38,
-"Mythology": 50,
+"Mythology": 51,
 "Countries and Capitals": 38,
 "Movies and Cinema (general)": 38,
 "Ancient Civilizations": 38,
 "Space and Astronomy": 25,
 "Physics": 25,
-"Biology": 25
+"Biology": 26
 },
 "cats": {
 "History": 152,
 "Finance": 1,
 "Pop Culture": 152,
-"Math": 152,
-"Food & Culture": 151,
-"Sports": 152,
-"Science": 152,
+"Math": 153,
+"Food & Culture": 152,
+"Sports": 153,
+"Science": 153,
 "Geography": 152,
 "Nature": 152,
-"Technology": 152
+"Technology": 153
 }
 }
