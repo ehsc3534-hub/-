@@ -1372,7 +1372,12 @@
 "3794e48b6dbd03f6572cd3a93b91b44ff277499f",
 "ab3b8ed4da10b9f9d64175e48b2c1c6a4682dd8e",
 "5cf7150e624df5875eee19f73ae91055c208e668",
-"53f85cfcd6016e4ce714b10b20b3f9115131666f"
+"53f85cfcd6016e4ce714b10b20b3f9115131666f",
+"66d757014e3b3209ca601ce8397b28d3ac13ee81",
+"4f5a64281b85834d37d3818d4498eedb6fef510e",
+"771fce97dd40b9591b7b1d0d83967156cedbd42b",
+"4feb551f3a7e95438d5bc4641898cd99e4d8ef5c",
+"b689c95d3443a4052765ae1b8314b050fcce2aaa"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2747,7 +2752,12 @@
 "What is the most common way to prepare salmon?",
 "What currency symbol represents 'bills fold'?",
 "What does the T-Rex skull lack that other theropods have?",
-"How many acres did Queen Elizabeth II own?"
+"How many acres did Queen Elizabeth II own?",
+"What does sodium ion contribute to?",
+"What component does a breadboard lack?",
+"Who wrote the poem 'Sonnet 116'?",
+"Who is recognized as the 3rd Dalai Lama?",
+"What is the acceleration when force is doubled?"
 ],
 "answers": [
 "picasso",
@@ -4112,7 +4122,12 @@
 "grilled",
 "gbp",
 "no frills",
-"3000000"
+"3000000",
+"cations",
+"jumper wires",
+"william shakespeare",
+"sera rinchen",
+"2fm"
 ],
 "subjects": [
 "cubism",
@@ -5477,16 +5492,21 @@
 "smoked salmon",
 "bills fold",
 "trex skull",
-"queen elizabeth ii"
+"queen elizabeth ii",
+"sodium ion",
+"adafruit kits",
+"romeo balcony",
+"tibetan buddha",
+"newtons second law"
 ],
 "subtopics": {
-"World History": 37,
+"World History": 38,
 "Business and Trade": 1,
 "Art and Painting": 38,
-"Mathematics": 151,
+"Mathematics": 152,
 "Languages and Alphabets": 50,
 "Sports and Olympics": 76,
-"Chemistry": 25,
+"Chemistry": 26,
 "Oceans, Rivers and Mountains": 38,
 "Plants and Trees": 51,
 "Transport and Vehicles": 51,
@@ -5500,10 +5520,10 @@
 "Architecture and Landmarks": 50,
 "Animals and Wildlife": 51,
 "Human Body": 26,
-"Technology and Computers": 50,
+"Technology and Computers": 51,
 "Famous Scientists": 38,
 "World Geography": 38,
-"Literature and Authors": 37,
+"Literature and Authors": 38,
 "Mythology": 50,
 "Countries and Capitals": 38,
 "Movies and Cinema (general)": 38,
@@ -5513,15 +5533,15 @@
 "Biology": 25
 },
 "cats": {
-"History": 151,
+"History": 152,
 "Finance": 1,
-"Pop Culture": 151,
-"Math": 151,
+"Pop Culture": 152,
+"Math": 152,
 "Food & Culture": 151,
 "Sports": 152,
-"Science": 151,
+"Science": 152,
 "Geography": 152,
 "Nature": 152,
-"Technology": 151
+"Technology": 152
 }
 }
