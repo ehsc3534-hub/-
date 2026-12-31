@@ -1387,7 +1387,12 @@
 "774e248448f3c887d1f0a2ebf1e8e5beac78873b",
 "79637b7c9015a5171f2e962bd70239b77cce688d",
 "bc7e70eb6138f3a53a8f1a0312ebe3166cab508f",
-"62117932c55fff93014627d553e702a4ec32444b"
+"62117932c55fff93014627d553e702a4ec32444b",
+"19d14bcfac01fc7ba1bafa73abd383f3cfcc07b1",
+"f14f2289dcf83c9dc60b72c0f2ea6f545a0af033",
+"f0dbcfa4e45a82b4dbc2938f460664e161812a87",
+"78ef0fa57899f56d41679a7028e423ff179dcf7a",
+"db2aca355c58dc9098346d037c7f166c5fcec35d"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2777,7 +2782,12 @@
 "What did Incas use charqui for?",
 "Which group of plants grows along the Amazon River?",
 "What does 京 represent in Chinese characters?",
-"Who wrote 'Snow White' in 1812?"
+"Who wrote 'Snow White' in 1812?",
+"What swim event did Michael Phelps win the most?",
+"What did the Mona Lisa's lips appear to be made of?",
+"What do pulsars emit?",
+"Which language uses the panda as its emblem?",
+"What polynomial's roots can Vieta's formula calculate?"
 ],
 "answers": [
 "picasso",
@@ -4157,7 +4167,12 @@
 "meat jerky",
 "flowers",
 "capital beijing",
-"diego de la calle"
+"diego de la calle",
+"23",
+"vaseline",
+"pulses",
+"chinese",
+"quadratic"
 ],
 "subjects": [
 "cubism",
@@ -5537,15 +5552,20 @@
 "inca charqui",
 "amazon river",
 "mandarin characters",
-"grimm fairy tale"
+"grimm fairy tale",
+"michael phelps",
+"pointillism technique",
+"pulsar",
+"giant pandas",
+"vietas formula"
 ],
 "subtopics": {
 "World History": 38,
 "Business and Trade": 1,
-"Art and Painting": 38,
-"Mathematics": 153,
-"Languages and Alphabets": 51,
-"Sports and Olympics": 76,
+"Art and Painting": 39,
+"Mathematics": 154,
+"Languages and Alphabets": 52,
+"Sports and Olympics": 77,
 "Chemistry": 26,
 "Oceans, Rivers and Mountains": 39,
 "Plants and Trees": 51,
@@ -5568,18 +5588,18 @@
 "Countries and Capitals": 38,
 "Movies and Cinema (general)": 38,
 "Ancient Civilizations": 39,
-"Space and Astronomy": 25,
+"Space and Astronomy": 26,
 "Physics": 25,
 "Biology": 26
 },
 "cats": {
 "History": 153,
 "Finance": 1,
-"Pop Culture": 153,
-"Math": 153,
-"Food & Culture": 153,
-"Sports": 153,
-"Science": 153,
+"Pop Culture": 154,
+"Math": 154,
+"Food & Culture": 154,
+"Sports": 154,
+"Science": 154,
 "Geography": 153,
 "Nature": 153,
 "Technology": 153
