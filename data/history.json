@@ -1367,7 +1367,12 @@
 "d1d09c4f683ec897232b5ea2c91f65bb2492efd2",
 "f5b75f9344e8ca55d80eebc04f32bd6d17fb1beb",
 "69b1cf5ffcf6a96b037f90d317dc372dbd05ca1c",
-"71005b0eb0aecca0475c7c7814bf879c8dcc6498"
+"71005b0eb0aecca0475c7c7814bf879c8dcc6498",
+"0bc1a36192efd1dccc52e3af4a3924b4236d5485",
+"3794e48b6dbd03f6572cd3a93b91b44ff277499f",
+"ab3b8ed4da10b9f9d64175e48b2c1c6a4682dd8e",
+"5cf7150e624df5875eee19f73ae91055c208e668",
+"53f85cfcd6016e4ce714b10b20b3f9115131666f"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2737,7 +2742,12 @@
 "What material was used in early football goals?",
 "What causes epilepsy in a patient?",
 "What type of fur do Arctic foxes have in winter?",
-"What rhythm is used in Flamenco Canti?"
+"What rhythm is used in Flamenco Canti?",
+"What did the Aztec Warrior wear on their head?",
+"What is the most common way to prepare salmon?",
+"What currency symbol represents 'bills fold'?",
+"What does the T-Rex skull lack that other theropods have?",
+"How many acres did Queen Elizabeth II own?"
 ],
 "answers": [
 "picasso",
@@ -4097,7 +4107,12 @@
 "linings",
 "electrolytes imbalance",
 "white",
-"34"
+"34",
+"cauliflor crown",
+"grilled",
+"gbp",
+"no frills",
+"3000000"
 ],
 "subjects": [
 "cubism",
@@ -5457,7 +5472,12 @@
 "football goal",
 "electric shock therapy",
 "arctic fox",
-"spanish flamenco"
+"spanish flamenco",
+"aztec warrior",
+"smoked salmon",
+"bills fold",
+"trex skull",
+"queen elizabeth ii"
 ],
 "subtopics": {
 "World History": 37,
@@ -5470,15 +5490,15 @@
 "Oceans, Rivers and Mountains": 38,
 "Plants and Trees": 51,
 "Transport and Vehicles": 51,
-"Currencies and Flags": 37,
+"Currencies and Flags": 38,
 "Everyday Science": 25,
 "Famous Inventions": 38,
-"Food and Drinks": 50,
-"World Records": 75,
+"Food and Drinks": 51,
+"World Records": 76,
 "Weather and Climate": 50,
 "Music": 38,
 "Architecture and Landmarks": 50,
-"Animals and Wildlife": 50,
+"Animals and Wildlife": 51,
 "Human Body": 26,
 "Technology and Computers": 50,
 "Famous Scientists": 38,
@@ -5487,21 +5507,21 @@
 "Mythology": 50,
 "Countries and Capitals": 38,
 "Movies and Cinema (general)": 38,
-"Ancient Civilizations": 37,
+"Ancient Civilizations": 38,
 "Space and Astronomy": 25,
 "Physics": 25,
 "Biology": 25
 },
 "cats": {
-"History": 150,
+"History": 151,
 "Finance": 1,
 "Pop Culture": 151,
 "Math": 151,
-"Food & Culture": 150,
-"Sports": 151,
+"Food & Culture": 151,
+"Sports": 152,
 "Science": 151,
-"Geography": 151,
-"Nature": 151,
+"Geography": 152,
+"Nature": 152,
 "Technology": 151
 }
 }
