@@ -1397,7 +1397,12 @@
 "1f16ad5dd1f577dc6aed8b07a7810db52e4c838c",
 "35488768652d319e74368677432bd78830656e32",
 "5916c443abccf94db15587ed550354e3d24fa32a",
-"09f7bd69210fcb18662244cae17d78a4fc4021e8"
+"09f7bd69210fcb18662244cae17d78a4fc4021e8",
+"3854d8ed8bda93b868e860c5b11f1e26385f8b7a",
+"aac1666ec000851b8c34dfb290a96695d33d17ae",
+"d23d77d16ccee1a1e017e250b7c7fc1040766be4",
+"2ddb2fa724bbebe84a04f8c4f40b7505b4793b6d",
+"7cc7235efcdec466ce3c97e2b211768253298cfc"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2797,7 +2802,12 @@
 "What type of ecosystem do clownfish live in?",
 "What does Flutter use for app bar icons?",
 "What did the First Continental Congress meet to discuss?",
-"What does an electromagnetic field do in Kamchatka's volcanoes?"
+"What does an electromagnetic field do in Kamchatka's volcanoes?",
+"What did William Markwick discover?",
+"What connects Istanbul to Ankara under the Marmaray Tunnel?",
+"What grows on poppy seeds?",
+"What varietal does Shaoxing wine primarily use?",
+"Which James Cameron film features a pod racer?"
 ],
 "answers": [
 "picasso",
@@ -4187,7 +4197,12 @@
 "tropical reef",
 "vector icons",
 "taxation",
-"fuels eruptions"
+"fuels eruptions",
+"vitamin d",
+"underground railways",
+"poppies",
+"muskateller",
+"alien vs predator"
 ],
 "subjects": [
 "cubism",
@@ -5577,7 +5592,12 @@
 "tropical reef",
 "flutter sdk",
 "american revolution",
-"kamchatka peninsula"
+"kamchatka peninsula",
+"william markwick",
+"marmaray tunnel",
+"poppy seed",
+"shaoxing wine",
+"james cameron"
 ],
 "subtopics": {
 "World History": 39,
@@ -5588,12 +5608,12 @@
 "Sports and Olympics": 77,
 "Chemistry": 26,
 "Oceans, Rivers and Mountains": 39,
-"Plants and Trees": 51,
+"Plants and Trees": 52,
 "Transport and Vehicles": 51,
 "Currencies and Flags": 38,
 "Everyday Science": 25,
 "Famous Inventions": 38,
-"Food and Drinks": 51,
+"Food and Drinks": 52,
 "World Records": 77,
 "Weather and Climate": 51,
 "Music": 38,
@@ -5601,27 +5621,27 @@
 "Animals and Wildlife": 52,
 "Human Body": 26,
 "Technology and Computers": 52,
-"Famous Scientists": 38,
-"World Geography": 38,
+"Famous Scientists": 39,
+"World Geography": 39,
 "Literature and Authors": 39,
 "Mythology": 51,
 "Countries and Capitals": 39,
-"Movies and Cinema (general)": 38,
+"Movies and Cinema (general)": 39,
 "Ancient Civilizations": 39,
 "Space and Astronomy": 26,
 "Physics": 26,
 "Biology": 26
 },
 "cats": {
-"History": 154,
+"History": 155,
 "Finance": 1,
-"Pop Culture": 154,
+"Pop Culture": 155,
 "Math": 154,
-"Food & Culture": 154,
+"Food & Culture": 155,
 "Sports": 154,
 "Science": 155,
-"Geography": 154,
-"Nature": 154,
+"Geography": 155,
+"Nature": 155,
 "Technology": 154
 }
 }
