@@ -1402,7 +1402,12 @@
 "aac1666ec000851b8c34dfb290a96695d33d17ae",
 "d23d77d16ccee1a1e017e250b7c7fc1040766be4",
 "2ddb2fa724bbebe84a04f8c4f40b7505b4793b6d",
-"7cc7235efcdec466ce3c97e2b211768253298cfc"
+"7cc7235efcdec466ce3c97e2b211768253298cfc",
+"66d64e2c6b5682c6e7beb5b2b5e882d8de9ff8b0",
+"7faf6dba17f4f18973bc9d9c43a4c1f966360e89",
+"b5d6062f1f2321a803fca7fe8160bf63d8cf6089",
+"389c5e404457d0b7a6ec1a06eaa561100eaad1a3",
+"e3b13dfa16a14bde30da7b429cab133c0e81d6c4"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2807,7 +2812,12 @@
 "What connects Istanbul to Ankara under the Marmaray Tunnel?",
 "What grows on poppy seeds?",
 "What varietal does Shaoxing wine primarily use?",
-"Which James Cameron film features a pod racer?"
+"Which James Cameron film features a pod racer?",
+"What travels through subway tunnels?",
+"What number is 4 more than 10?",
+"What do Nepalese yaks grow to?",
+"What causes black ice on icy roads?",
+"What key was used in the first hybrid car prototype?"
 ],
 "answers": [
 "picasso",
@@ -4202,7 +4212,12 @@
 "underground railways",
 "poppies",
 "muskateller",
-"alien vs predator"
+"alien vs predator",
+"people",
+"14",
+"65 meters tall",
+"low temperatures",
+"b"
 ],
 "subjects": [
 "cubism",
@@ -5597,25 +5612,30 @@
 "marmaray tunnel",
 "poppy seed",
 "shaoxing wine",
-"james cameron"
+"james cameron",
+"subway tunnel",
+"zestimate calculator",
+"nepalese yak",
+"icy roads",
+"hybrid car"
 ],
 "subtopics": {
 "World History": 39,
 "Business and Trade": 1,
 "Art and Painting": 39,
-"Mathematics": 154,
+"Mathematics": 155,
 "Languages and Alphabets": 52,
 "Sports and Olympics": 77,
 "Chemistry": 26,
 "Oceans, Rivers and Mountains": 39,
 "Plants and Trees": 52,
-"Transport and Vehicles": 51,
+"Transport and Vehicles": 52,
 "Currencies and Flags": 38,
 "Everyday Science": 25,
-"Famous Inventions": 38,
+"Famous Inventions": 39,
 "Food and Drinks": 52,
-"World Records": 77,
-"Weather and Climate": 51,
+"World Records": 78,
+"Weather and Climate": 52,
 "Music": 38,
 "Architecture and Landmarks": 51,
 "Animals and Wildlife": 52,
@@ -5633,15 +5653,15 @@
 "Biology": 26
 },
 "cats": {
-"History": 155,
+"History": 156,
 "Finance": 1,
 "Pop Culture": 155,
-"Math": 154,
+"Math": 155,
 "Food & Culture": 155,
-"Sports": 154,
+"Sports": 155,
 "Science": 155,
 "Geography": 155,
-"Nature": 155,
-"Technology": 154
+"Nature": 156,
+"Technology": 155
 }
 }
