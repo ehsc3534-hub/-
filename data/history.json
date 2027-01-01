@@ -1392,7 +1392,12 @@
 "f14f2289dcf83c9dc60b72c0f2ea6f545a0af033",
 "f0dbcfa4e45a82b4dbc2938f460664e161812a87",
 "78ef0fa57899f56d41679a7028e423ff179dcf7a",
-"db2aca355c58dc9098346d037c7f166c5fcec35d"
+"db2aca355c58dc9098346d037c7f166c5fcec35d",
+"a3cb1d93e3c0ece37c19d25f510c4a3a18b49675",
+"1f16ad5dd1f577dc6aed8b07a7810db52e4c838c",
+"35488768652d319e74368677432bd78830656e32",
+"5916c443abccf94db15587ed550354e3d24fa32a",
+"09f7bd69210fcb18662244cae17d78a4fc4021e8"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2787,7 +2792,12 @@
 "What did the Mona Lisa's lips appear to be made of?",
 "What do pulsars emit?",
 "Which language uses the panda as its emblem?",
-"What polynomial's roots can Vieta's formula calculate?"
+"What polynomial's roots can Vieta's formula calculate?",
+"What country has Santorini as a major island?",
+"What type of ecosystem do clownfish live in?",
+"What does Flutter use for app bar icons?",
+"What did the First Continental Congress meet to discuss?",
+"What does an electromagnetic field do in Kamchatka's volcanoes?"
 ],
 "answers": [
 "picasso",
@@ -4172,7 +4182,12 @@
 "vaseline",
 "pulses",
 "chinese",
-"quadratic"
+"quadratic",
+"greece",
+"tropical reef",
+"vector icons",
+"taxation",
+"fuels eruptions"
 ],
 "subjects": [
 "cubism",
@@ -5557,10 +5572,15 @@
 "pointillism technique",
 "pulsar",
 "giant pandas",
-"vietas formula"
+"vietas formula",
+"santorini",
+"tropical reef",
+"flutter sdk",
+"american revolution",
+"kamchatka peninsula"
 ],
 "subtopics": {
-"World History": 38,
+"World History": 39,
 "Business and Trade": 1,
 "Art and Painting": 39,
 "Mathematics": 154,
@@ -5578,30 +5598,30 @@
 "Weather and Climate": 51,
 "Music": 38,
 "Architecture and Landmarks": 51,
-"Animals and Wildlife": 51,
+"Animals and Wildlife": 52,
 "Human Body": 26,
-"Technology and Computers": 51,
+"Technology and Computers": 52,
 "Famous Scientists": 38,
 "World Geography": 38,
 "Literature and Authors": 39,
 "Mythology": 51,
-"Countries and Capitals": 38,
+"Countries and Capitals": 39,
 "Movies and Cinema (general)": 38,
 "Ancient Civilizations": 39,
 "Space and Astronomy": 26,
-"Physics": 25,
+"Physics": 26,
 "Biology": 26
 },
 "cats": {
-"History": 153,
+"History": 154,
 "Finance": 1,
 "Pop Culture": 154,
 "Math": 154,
 "Food & Culture": 154,
 "Sports": 154,
-"Science": 154,
-"Geography": 153,
-"Nature": 153,
-"Technology": 153
+"Science": 155,
+"Geography": 154,
+"Nature": 154,
+"Technology": 154
 }
 }
