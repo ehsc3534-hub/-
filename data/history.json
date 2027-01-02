@@ -1432,7 +1432,12 @@
 "627d7d80a0349a54c87b82911b55e94512542b86",
 "97c341cdc8230d793f160aa42ad1fd6052ab3eef",
 "f82ab05ee6731e501ba918ab8a08b932c5f712f3",
-"593a6f0686eb43220531d261fc57b0c8143b4c5d"
+"593a6f0686eb43220531d261fc57b0c8143b4c5d",
+"2db9bd0f5b347a3f890b8b0066fd801ab18fec5d",
+"77d56cddb01b188a2304de2cf1791666a2caaec0",
+"8bb9bdf7d0cee09a5cf97168e951a2b0fa9ff8ac",
+"5400facaa5acb3ba6b21f26f8c71cf116bfdb8c8",
+"b4f714db198f390f6ac5ceb91aa3f4cf51a7d3e1"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2867,7 +2872,12 @@
 "What is the Sierpinski triangle's construction pattern?",
 "What type of wood is shikon used for in Asian legends?",
 "Which baroque artist painted the Ecstasy of St. Teresa?",
-"What does TensorFlow do?"
+"What does TensorFlow do?",
+"Who built the Hera throne?",
+"What do cuyes eat primarily in Peru?",
+"What did Japanese use matcha for traditionally before the ceremony?",
+"What causes Sirius to appear brighter than most stars?",
+"What material conducts electricity without resistance?"
 ],
 "answers": [
 "picasso",
@@ -4292,7 +4302,12 @@
 "triangular recursion",
 "buddhist",
 "velazquez",
-"train models"
+"train models",
+"ancient greeks",
+"carnitas",
+"drinking",
+"its companion star",
+"superconductors"
 ],
 "subjects": [
 "cubism",
@@ -5717,7 +5732,12 @@
 "sierpinski triangle",
 "shikon wood",
 "baroque art style",
-"deep learning frameworks"
+"deep learning frameworks",
+"hera throne",
+"latin america",
+"japanese tea ceremony",
+"sirius binary star",
+"superconductivity"
 ],
 "subtopics": {
 "World History": 39,
@@ -5726,7 +5746,7 @@
 "Mathematics": 158,
 "Languages and Alphabets": 53,
 "Sports and Olympics": 79,
-"Chemistry": 26,
+"Chemistry": 27,
 "Oceans, Rivers and Mountains": 40,
 "Plants and Trees": 53,
 "Transport and Vehicles": 53,
@@ -5734,17 +5754,17 @@
 "Everyday Science": 27,
 "Famous Inventions": 39,
 "Food and Drinks": 53,
-"World Records": 79,
-"Weather and Climate": 52,
+"World Records": 80,
+"Weather and Climate": 53,
 "Music": 40,
 "Architecture and Landmarks": 52,
 "Animals and Wildlife": 53,
 "Human Body": 26,
 "Technology and Computers": 53,
 "Famous Scientists": 40,
-"World Geography": 39,
+"World Geography": 40,
 "Literature and Authors": 39,
-"Mythology": 52,
+"Mythology": 53,
 "Countries and Capitals": 39,
 "Movies and Cinema (general)": 39,
 "Ancient Civilizations": 40,
@@ -5757,11 +5777,11 @@
 "Finance": 1,
 "Pop Culture": 158,
 "Math": 158,
-"Food & Culture": 158,
-"Sports": 158,
-"Science": 158,
-"Geography": 158,
-"Nature": 158,
+"Food & Culture": 159,
+"Sports": 159,
+"Science": 159,
+"Geography": 159,
+"Nature": 159,
 "Technology": 158
 }
 }
