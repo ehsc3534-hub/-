@@ -1417,7 +1417,12 @@
 "351dda4465ed279f713661a94aee3918e6796515",
 "da096b5a54798569dd1572f610548edf2788105f",
 "9211ee72bfee0537da2d1eba8a2a4ce18ccabab4",
-"2ca091aae07341b534fefe70574fa8682acb6185"
+"2ca091aae07341b534fefe70574fa8682acb6185",
+"8239dce07210fdcf1a0165240825764196595222",
+"49006b95b9044ee1c82b2c06fbff041c4a04deda",
+"a4ea0a53f001326f9c155e60583b63daf06ca3e3",
+"fbfcb64038505b6765443755373378507fc1dcbc",
+"ddc1c10372b3377c14c08d0324a1ba9d1db707eb"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2837,7 +2842,12 @@
 "How many stripes are on the U.S. flag?",
 "What language is the German Chancellor's title in?",
 "Who discovered the law of universal gravitation?",
-"What currency uses a digital representation of the US dollar?"
+"What currency uses a digital representation of the US dollar?",
+"What English city hosted the 2018 FIFA World Cup final?",
+"What do tigers do before they pounce?",
+"What key signature does a saxophone in Bb play in?",
+"What did the Exxon Valdez spill into?",
+"What is the top speed of a Ferrari Berlinetta?"
 ],
 "answers": [
 "picasso",
@@ -4247,7 +4257,12 @@
 "13",
 "deutsch",
 "isaac newton",
-"digital dollar"
+"digital dollar",
+"london",
+"crouch",
+"bb",
+"ocean",
+"201 mph"
 ],
 "subjects": [
 "cubism",
@@ -5657,7 +5672,12 @@
 "football field",
 "german chancellor",
 "newton gravitation",
-"digital dollar"
+"digital dollar",
+"soccer england",
+"tiger crouch",
+"saxophone",
+"oil spill",
+"ferrari berlinetta"
 ],
 "subtopics": {
 "World History": 39,
@@ -5665,20 +5685,20 @@
 "Art and Painting": 39,
 "Mathematics": 156,
 "Languages and Alphabets": 53,
-"Sports and Olympics": 78,
+"Sports and Olympics": 79,
 "Chemistry": 26,
 "Oceans, Rivers and Mountains": 39,
 "Plants and Trees": 52,
-"Transport and Vehicles": 52,
+"Transport and Vehicles": 53,
 "Currencies and Flags": 40,
-"Everyday Science": 26,
+"Everyday Science": 27,
 "Famous Inventions": 39,
 "Food and Drinks": 52,
 "World Records": 78,
 "Weather and Climate": 52,
-"Music": 39,
+"Music": 40,
 "Architecture and Landmarks": 52,
-"Animals and Wildlife": 52,
+"Animals and Wildlife": 53,
 "Human Body": 26,
 "Technology and Computers": 52,
 "Famous Scientists": 40,
@@ -5695,13 +5715,13 @@
 "cats": {
 "History": 157,
 "Finance": 1,
-"Pop Culture": 156,
+"Pop Culture": 157,
 "Math": 156,
 "Food & Culture": 157,
-"Sports": 156,
-"Science": 156,
+"Sports": 157,
+"Science": 157,
 "Geography": 157,
-"Nature": 156,
-"Technology": 156
+"Nature": 157,
+"Technology": 157
 }
 }
