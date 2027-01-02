@@ -1412,7 +1412,12 @@
 "e79b69a037bf7128a9e2ab331e8752c57beb90b8",
 "f4efceffceeaa8709b151b1d77c419a931438fab",
 "ae3c13c3dbc0be6a4a8073647bbd40cc95324142",
-"49f4fcb71b7b30ab984691529411a9dd098fc91f"
+"49f4fcb71b7b30ab984691529411a9dd098fc91f",
+"650ae417c4f54abb42d953b3c1ef53687389b25f",
+"351dda4465ed279f713661a94aee3918e6796515",
+"da096b5a54798569dd1572f610548edf2788105f",
+"9211ee72bfee0537da2d1eba8a2a4ce18ccabab4",
+"2ca091aae07341b534fefe70574fa8682acb6185"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2827,7 +2832,12 @@
 "What does Buddha's Footprint represent in Buddhism?",
 "What shape are airplane wings to reduce drag?",
 "Who composed 'The March of the Volunteers'?",
-"What mythological gate leads to the underworld?"
+"What mythological gate leads to the underworld?",
+"What does 'pâte feuilletée' mean?",
+"How many stripes are on the U.S. flag?",
+"What language is the German Chancellor's title in?",
+"Who discovered the law of universal gravitation?",
+"What currency uses a digital representation of the US dollar?"
 ],
 "answers": [
 "picasso",
@@ -4232,7 +4242,12 @@
 "symbol of enlightenment",
 "nshaped",
 "qin mingcheng",
-"ariadnes labyrinth"
+"ariadnes labyrinth",
+"pastry crust",
+"13",
+"deutsch",
+"isaac newton",
+"digital dollar"
 ],
 "subjects": [
 "cubism",
@@ -5637,21 +5652,26 @@
 "buddhas footprint",
 "fluid dynamics",
 "cultural revolution",
-"underworld gate"
+"underworld gate",
+"french pastry",
+"football field",
+"german chancellor",
+"newton gravitation",
+"digital dollar"
 ],
 "subtopics": {
 "World History": 39,
 "Business and Trade": 1,
 "Art and Painting": 39,
 "Mathematics": 156,
-"Languages and Alphabets": 52,
-"Sports and Olympics": 77,
+"Languages and Alphabets": 53,
+"Sports and Olympics": 78,
 "Chemistry": 26,
 "Oceans, Rivers and Mountains": 39,
 "Plants and Trees": 52,
 "Transport and Vehicles": 52,
-"Currencies and Flags": 39,
-"Everyday Science": 25,
+"Currencies and Flags": 40,
+"Everyday Science": 26,
 "Famous Inventions": 39,
 "Food and Drinks": 52,
 "World Records": 78,
@@ -5661,7 +5681,7 @@
 "Animals and Wildlife": 52,
 "Human Body": 26,
 "Technology and Computers": 52,
-"Famous Scientists": 39,
+"Famous Scientists": 40,
 "World Geography": 39,
 "Literature and Authors": 39,
 "Mythology": 52,
@@ -5673,14 +5693,14 @@
 "Biology": 26
 },
 "cats": {
-"History": 156,
+"History": 157,
 "Finance": 1,
 "Pop Culture": 156,
 "Math": 156,
-"Food & Culture": 156,
-"Sports": 155,
-"Science": 155,
-"Geography": 156,
+"Food & Culture": 157,
+"Sports": 156,
+"Science": 156,
+"Geography": 157,
 "Nature": 156,
 "Technology": 156
 }
