@@ -1437,7 +1437,12 @@
 "77d56cddb01b188a2304de2cf1791666a2caaec0",
 "8bb9bdf7d0cee09a5cf97168e951a2b0fa9ff8ac",
 "5400facaa5acb3ba6b21f26f8c71cf116bfdb8c8",
-"b4f714db198f390f6ac5ceb91aa3f4cf51a7d3e1"
+"b4f714db198f390f6ac5ceb91aa3f4cf51a7d3e1",
+"4f430cbdcc3c9e3d659afffa608fb66af852e8f5",
+"eb913480ce4afb485c45f6d7abcb60a67b20f54a",
+"b1b17f6f40aacb996e4a0286ce2ec80ffabe2d8a",
+"fb5d8f283b4d376f1d9032e6417d0378945062bf",
+"815a8ca8ef561c3a3ddd32a876d8d064a177ef29"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2877,7 +2882,12 @@
 "What do cuyes eat primarily in Peru?",
 "What did Japanese use matcha for traditionally before the ceremony?",
 "What causes Sirius to appear brighter than most stars?",
-"What material conducts electricity without resistance?"
+"What material conducts electricity without resistance?",
+"What movie used motion capture for an anthropomorphic snowman?",
+"What shape is the lune in the Quadrature of the lune problem?",
+"What do carbon fiber cars have that makes them lighter?",
+"Who designed Neuschwanstein Castle?",
+"What can tigers roar?"
 ],
 "answers": [
 "picasso",
@@ -4307,7 +4317,12 @@
 "carnitas",
 "drinking",
 "its companion star",
-"superconductors"
+"superconductors",
+"up",
+"circle",
+"stronger chassis",
+"ludwig ii of bavaria",
+"deep sounds"
 ],
 "subjects": [
 "cubism",
@@ -5737,13 +5752,18 @@
 "latin america",
 "japanese tea ceremony",
 "sirius binary star",
-"superconductivity"
+"superconductivity",
+"motion capture",
+"quadrature of the lune",
+"carbon fiber",
+"neuschwanstein castle",
+"tigre"
 ],
 "subtopics": {
 "World History": 39,
 "Business and Trade": 1,
 "Art and Painting": 40,
-"Mathematics": 158,
+"Mathematics": 159,
 "Languages and Alphabets": 53,
 "Sports and Olympics": 79,
 "Chemistry": 27,
@@ -5752,13 +5772,13 @@
 "Transport and Vehicles": 53,
 "Currencies and Flags": 40,
 "Everyday Science": 27,
-"Famous Inventions": 39,
+"Famous Inventions": 40,
 "Food and Drinks": 53,
 "World Records": 80,
 "Weather and Climate": 53,
 "Music": 40,
-"Architecture and Landmarks": 52,
-"Animals and Wildlife": 53,
+"Architecture and Landmarks": 53,
+"Animals and Wildlife": 54,
 "Human Body": 26,
 "Technology and Computers": 53,
 "Famous Scientists": 40,
@@ -5766,22 +5786,22 @@
 "Literature and Authors": 39,
 "Mythology": 53,
 "Countries and Capitals": 39,
-"Movies and Cinema (general)": 39,
+"Movies and Cinema (general)": 40,
 "Ancient Civilizations": 40,
 "Space and Astronomy": 26,
 "Physics": 27,
 "Biology": 26
 },
 "cats": {
-"History": 158,
+"History": 159,
 "Finance": 1,
-"Pop Culture": 158,
-"Math": 158,
+"Pop Culture": 159,
+"Math": 159,
 "Food & Culture": 159,
 "Sports": 159,
 "Science": 159,
 "Geography": 159,
-"Nature": 159,
-"Technology": 158
+"Nature": 160,
+"Technology": 159
 }
 }
