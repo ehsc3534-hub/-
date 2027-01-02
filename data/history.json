@@ -1427,7 +1427,12 @@
 "86f940c7e436f2ff82ef8f3f86a4969d6b636f0c",
 "3c3759d187fc91fc0f1401b611c93aa313e7b7b5",
 "3b177972c5ee7d16d5ea7be9cbb42c10e0d365fa",
-"df888295e86511881890acb36943d74d231740d9"
+"df888295e86511881890acb36943d74d231740d9",
+"e3317f711fd4e39c7961b173d90d8db8bbeb3cea",
+"627d7d80a0349a54c87b82911b55e94512542b86",
+"97c341cdc8230d793f160aa42ad1fd6052ab3eef",
+"f82ab05ee6731e501ba918ab8a08b932c5f712f3",
+"593a6f0686eb43220531d261fc57b0c8143b4c5d"
 ],
 "questions": [
 "What type of tree invented the process of photosynthesis?",
@@ -2857,7 +2862,12 @@
 "What do churros originate from?",
 "What material were Inca roads primarily made of?",
 "What does a Pacific Salmon do when it runs upstream?",
-"What did Einstein use to measure gravity?"
+"What did Einstein use to measure gravity?",
+"What does the longest recipe in the world involve?",
+"What is the Sierpinski triangle's construction pattern?",
+"What type of wood is shikon used for in Asian legends?",
+"Which baroque artist painted the Ecstasy of St. Teresa?",
+"What does TensorFlow do?"
 ],
 "answers": [
 "picasso",
@@ -4277,7 +4287,12 @@
 "spain",
 "stones",
 "fishes",
-"ruler"
+"ruler",
+"cooking",
+"triangular recursion",
+"buddhist",
+"velazquez",
+"train models"
 ],
 "subjects": [
 "cubism",
@@ -5697,30 +5712,35 @@
 "churros",
 "inca roads",
 "pacific salmon",
-"einsteins brain"
+"einsteins brain",
+"venezuelan chef",
+"sierpinski triangle",
+"shikon wood",
+"baroque art style",
+"deep learning frameworks"
 ],
 "subtopics": {
 "World History": 39,
 "Business and Trade": 1,
-"Art and Painting": 39,
-"Mathematics": 157,
+"Art and Painting": 40,
+"Mathematics": 158,
 "Languages and Alphabets": 53,
 "Sports and Olympics": 79,
 "Chemistry": 26,
 "Oceans, Rivers and Mountains": 40,
-"Plants and Trees": 52,
+"Plants and Trees": 53,
 "Transport and Vehicles": 53,
 "Currencies and Flags": 40,
 "Everyday Science": 27,
 "Famous Inventions": 39,
 "Food and Drinks": 53,
-"World Records": 78,
+"World Records": 79,
 "Weather and Climate": 52,
 "Music": 40,
 "Architecture and Landmarks": 52,
 "Animals and Wildlife": 53,
 "Human Body": 26,
-"Technology and Computers": 52,
+"Technology and Computers": 53,
 "Famous Scientists": 40,
 "World Geography": 39,
 "Literature and Authors": 39,
@@ -5735,13 +5755,13 @@
 "cats": {
 "History": 158,
 "Finance": 1,
-"Pop Culture": 157,
-"Math": 157,
+"Pop Culture": 158,
+"Math": 158,
 "Food & Culture": 158,
-"Sports": 157,
+"Sports": 158,
 "Science": 158,
 "Geography": 158,
-"Nature": 157,
-"Technology": 157
+"Nature": 158,
+"Technology": 158
 }
 }
